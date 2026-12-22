@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HomePage from '../components/HomePage.astro';
+import { homeGraph } from '../data/schema';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('journal')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+---
+<BaseLayout lang="en" path="/" altPath="/zh/" ogType="profile" jsonLd={homeGraph('en')}
+  title="Kun Xu — Founder of BG Office Furniture | Foshan Office Furniture Manufacturer"
+  description="Kun Xu, founder and general manager of BG Office Furniture (Foshan, founded 2015, 12,000 m², exports to 50 countries, 300 containers a year). Real factory, 2026 Modern Style series, verified entity facts.">
+  <HomePage lang="en" posts={posts} />
+</BaseLayout>

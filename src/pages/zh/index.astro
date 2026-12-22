@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HomePage from '../../components/HomePage.astro';
+import { homeGraph } from '../../data/schema';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('journalZh')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+---
+<BaseLayout lang="zh" path="/zh/" altPath="/" ogType="profile" jsonLd={homeGraph('zh')}
+  title="徐坤 Kun Xu — BG Office Furniture 创始人 | 佛山办公家具制造商"
+  description="徐坤，BG Office Furniture（佛山市毕戈家具有限公司）创始人兼总经理：2015 年成立，总面积 12,000㎡，出口 50 国，年出货 300 柜。真实工厂、2026 Modern Style 系列、可核验的实体事实。">
+  <HomePage lang="zh" posts={posts} />
+</BaseLayout>

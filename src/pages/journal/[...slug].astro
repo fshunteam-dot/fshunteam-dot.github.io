@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import JournalArticle from '../../components/JournalArticle.astro';
+import { person, organization, website, breadcrumb } from '../../data/schema';
+import { SITE } from '../../data/site';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = await getCollection('journal');
+  return posts.map(post => ({ params: { slug: post.id }, props: { post, all: posts } }));
+}
+const { post, all } = Astro.props;
+const { Content } = await render(post);
+const related = all.filter((x: any) => x.id !== post.id).slice(0, 2);
+const pub = post.data.pubDate.toISOString();
+const mod = (post.data.updatedDate ?? post.data.pubDate).toISOString();
+const jsonLd = [
+  { '@type': 'BlogPosting', '@id': SITE + '/journal/' + post.id + '/#article', mainEntityOfPage: SITE + '/journal/' + post.id + '/',
+    headline: post.data.title, description: post.data.description, inLanguage: 'en',
+    image: SITE + (post.data.cover ?? '/images/og-cover.jpg'),
+    datePublished: pub, dateModified: mod,
+    author: { '@id': SITE + '/#kunxu' }, publisher: { '@id': SITE + '/#bg' } },
+  person('en'), organization('en'), website('en'),
+  breadcrumb([{ name: 'Home', path: '/' }, { name: 'Journal', path: '/journal/' }, { name: post.data.title, path: '/journal/' + post.id + '/' }]),
+];
+---
+<BaseLayout lang="en" path={`/journal/${post.id}/`} altPath={`/zh/journal/${post.id}/`} ogType="article"
+  title={`${post.data.title} — Kun Xu Journal`} description={post.data.description}
+  image={post.data.cover ?? '/images/og-cover.jpg'} jsonLd={jsonLd} published={pub} modified={mod}>
+  <JournalArticle lang="en" post={post} Content={Content} related={related} />
+</BaseLayout>

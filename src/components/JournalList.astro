@@ -1,0 +1,25 @@
+---
+import type { Lang } from '../data/site';
+interface Props { lang: Lang; posts: any[] }
+const { lang, posts } = Astro.props;
+const zh = lang === 'zh';
+const p = zh ? '/zh' : '';
+---
+<div class="wrap"><section>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href={p + '/'}>{zh ? '首页' : 'Home'}</a> <span>›</span> <span aria-current="page">{zh ? '日记' : 'Journal'}</span></nav>
+  <p class="eyebrow">{zh ? '日记' : 'Journal'}</p>
+  <h1>{zh ? 'AI 与出海日记' : 'AI & export journal'}</h1>
+  <p class="lead">{zh ? '来自工厂一线的实录：佛山办公家具制造商如何用 AI、实体一致性与真实产品数据赢得出口订单，并让买家逐项核验。' : 'Field notes from the factory floor: how a Foshan office furniture manufacturer uses AI, entity consistency and real product data to win export orders — written so buyers can verify every claim.'}</p>
+  <div class="post-grid">
+    {posts.map(post => (
+      <article class="card">
+        {post.data.cover && <img src={post.data.cover} alt={post.data.coverAlt ?? post.data.title} width="800" height="500" loading="lazy" />}
+        <div class="body">
+          <p class="tag">{post.data.pubDate.toISOString().slice(0,10)} · {post.data.tags.join(' / ')}</p>
+          <h2 class="card-h"><a href={`${p}/journal/${post.id}/`}>{post.data.title}</a></h2>
+          <p class="muted">{post.data.description}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</section></div>

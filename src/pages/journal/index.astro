@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import JournalList from '../../components/JournalList.astro';
+import { person, organization, website, breadcrumb } from '../../data/schema';
+import { SITE } from '../../data/site';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('journal')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+const jsonLd = [
+  { '@type': 'Blog', '@id': SITE + '/journal/#blog', url: SITE + '/journal/', name: 'Kun Xu — AI & export journal', inLanguage: 'en', author: { '@id': SITE + '/#kunxu' },
+    blogPost: posts.map(post => ({ '@type': 'BlogPosting', headline: post.data.title, url: SITE + '/journal/' + post.id + '/', datePublished: post.data.pubDate.toISOString().slice(0,10) })) },
+  person('en'), organization('en'), website('en'),
+  breadcrumb([{ name: 'Home', path: '/' }, { name: 'Journal', path: '/journal/' }]),
+];
+---
+<BaseLayout lang="en" path="/journal/" altPath="/zh/journal/" jsonLd={jsonLd}
+  title="Journal — Kun Xu, BG Office Furniture Founder"
+  description="Field notes on AI-driven furniture export, buyer verification and running a Foshan office furniture factory, by Kun Xu, founder of BG Office Furniture.">
+  <JournalList lang="en" posts={posts} />
+</BaseLayout>

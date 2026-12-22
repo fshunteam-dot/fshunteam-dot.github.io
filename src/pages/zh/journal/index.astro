@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import JournalList from '../../../components/JournalList.astro';
+import { person, organization, website, breadcrumb } from '../../../data/schema';
+import { SITE } from '../../../data/site';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('journalZh')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+const jsonLd = [
+  { '@type': 'Blog', '@id': SITE + '/zh/journal/#blog', url: SITE + '/zh/journal/', name: '徐坤 — AI 与出海日记', inLanguage: 'zh-CN', author: { '@id': SITE + '/#kunxu' },
+    blogPost: posts.map(post => ({ '@type': 'BlogPosting', headline: post.data.title, url: SITE + '/zh/journal/' + post.id + '/', datePublished: post.data.pubDate.toISOString().slice(0,10) })) },
+  person('zh'), organization('zh'), website('zh'),
+  breadcrumb([{ name: '首页', path: '/zh/' }, { name: '日记', path: '/zh/journal/' }]),
+];
+---
+<BaseLayout lang="zh" path="/zh/journal/" altPath="/journal/" jsonLd={jsonLd}
+  title="AI 与出海日记 — 徐坤，BG Office Furniture 创始人"
+  description="来自工厂一线的实录：AI 驱动家具出口、买家核验方法与佛山办公家具工厂经营，作者徐坤，BG Office Furniture 创始人。">
+  <JournalList lang="zh" posts={posts} />
+</BaseLayout>

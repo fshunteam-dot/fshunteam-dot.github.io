@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import JournalArticle from '../../../components/JournalArticle.astro';
+import { person, organization, website, breadcrumb } from '../../../data/schema';
+import { SITE } from '../../../data/site';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = await getCollection('journalZh');
+  return posts.map(post => ({ params: { slug: post.id }, props: { post, all: posts } }));
+}
+const { post, all } = Astro.props;
+const { Content } = await render(post);
+const related = all.filter((x: any) => x.id !== post.id).slice(0, 2);
+const pub = post.data.pubDate.toISOString();
+const mod = (post.data.updatedDate ?? post.data.pubDate).toISOString();
+const jsonLd = [
+  { '@type': 'BlogPosting', '@id': SITE + '/zh/journal/' + post.id + '/#article', mainEntityOfPage: SITE + '/zh/journal/' + post.id + '/',
+    headline: post.data.title, description: post.data.description, inLanguage: 'zh-CN',
+    image: SITE + (post.data.cover ?? '/images/og-cover.jpg'),
+    datePublished: pub, dateModified: mod,
+    author: { '@id': SITE + '/#kunxu' }, publisher: { '@id': SITE + '/#bg' } },
+  person('zh'), organization('zh'), website('zh'),
+  breadcrumb([{ name: '首页', path: '/zh/' }, { name: '日记', path: '/zh/journal/' }, { name: post.data.title, path: '/zh/journal/' + post.id + '/' }]),
+];
+---
+<BaseLayout lang="zh" path={`/zh/journal/${post.id}/`} altPath={`/journal/${post.id}/`} ogType="article"
+  title={`${post.data.title} — 徐坤日记`} description={post.data.description}
+  image={post.data.cover ?? '/images/og-cover.jpg'} jsonLd={jsonLd} published={pub} modified={mod}>
+  <JournalArticle lang="zh" post={post} Content={Content} related={related} />
+</BaseLayout>

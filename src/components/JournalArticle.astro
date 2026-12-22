@@ -1,0 +1,26 @@
+---
+import { EMAIL, type Lang } from '../data/site';
+interface Props { lang: Lang; post: any; Content: any; related: any[] }
+const { lang, post, Content, related } = Astro.props;
+const zh = lang === 'zh';
+const p = zh ? '/zh' : '';
+---
+<div class="wrap"><section>
+  <article class="prose">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={p + '/'}>{zh ? '首页' : 'Home'}</a> <span>›</span>
+      <a href={p + '/journal/'}>{zh ? '日记' : 'Journal'}</a> <span>›</span>
+      <span aria-current="page">{post.data.title}</span>
+    </nav>
+    <p class="eyebrow">{post.data.pubDate.toISOString().slice(0,10)} · {post.data.tags.join(' / ')}</p>
+    <h1 class="article-h">{post.data.title}</h1>
+    {post.data.cover && <figure class="article-cover"><img src={post.data.cover} alt={post.data.coverAlt ?? post.data.title} width="1200" height="675" fetchpriority="high" loading="eager" /><figcaption>{post.data.coverAlt}</figcaption></figure>}
+    <Content />
+    <hr />
+    <p class="muted">{zh ? '徐坤 — BG Office Furniture 创始人兼总经理（佛山，2015 年成立）。询盘：' : 'Kun Xu — Founder & General Manager, BG Office Furniture (Foshan, founded 2015). Inquiry: '}<a href={`mailto:${EMAIL}`}>{EMAIL}</a> · <a href={p + '/verify/'}>{zh ? '资质核验' : 'Verify us'}</a> · <a href={p + '/#contact'}>{zh ? '联系表单' : 'Contact form'}</a></p>
+    {related.length > 0 && <>
+      <h2 class="sub-h">{zh ? '相关阅读' : 'Related reading'}</h2>
+      <ul class="related">{related.map(r => <li><a href={`${p}/journal/${r.id}/`}>{r.data.title}</a> <span class="muted">{r.data.pubDate.toISOString().slice(0,10)}</span></li>)}</ul>
+    </>}
+  </article>
+</section></div>

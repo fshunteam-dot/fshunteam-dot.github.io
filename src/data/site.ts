@@ -1,0 +1,86 @@
+export const SITE = 'https://www.bgxukun.com';
+export const EMAIL = 'kun@fsbige.com';
+export const WHATSAPP_DISPLAY = '+86 189 2856 2556';
+export const WHATSAPP_LINK = 'https://wa.me/8618928562556';
+export const USCC = '91440606MA4UKCYD6A';
+export const BV_LINE = 'Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026)';
+export const SOCIALS = [
+  { name: 'LinkedIn', url: 'https://www.linkedin.com/company/bg-office-furniture' },
+  { name: 'Facebook', url: 'https://www.facebook.com/BGofficefurniture' },
+  { name: 'YouTube', url: 'https://www.youtube.com/@bgofficefurniture3128' },
+];
+export const SAME_AS = [
+  'https://fsbige.com',
+  'https://bgofficefurniture.com',
+  ...SOCIALS.map(s => s.url),
+];
+
+export type Lang = 'en' | 'zh';
+export const prefix = (lang: Lang) => (lang === 'zh' ? '/zh' : '');
+
+export const products = [
+  {
+    img: '/images/executive-BG-2589L.webp', w: 1400, h: 765, model: 'BG-2589L',
+    en: { tag: 'Executive Desk · BG-2589L', title: 'Executive desk set', text: 'Flagship executive desk set from the 2026 Modern Style series, shown in warm wood-grain panel finish as pictured. Built for dealer container programmes and whole-office projects.', alt: 'BG-2589L executive desk set, 2026 catalogue render' },
+    zh: { tag: '老板桌 · BG-2589L', title: '老板桌套装', text: '2026 Modern Style 系列旗舰大班台套装，暖木纹板式饰面如图所示，面向经销整柜与整办公室项目。', alt: 'BG-2589L 老板桌套装，2026 目录渲染图' },
+    specs: ['E0 board', 'KD packing', 'Mixed container'],
+    specsZh: ['E0 板材', 'KD 拆装包装', '支持混柜'],
+  },
+  {
+    img: '/images/manager-BG-2589-1.webp', w: 1033, h: 720, model: 'BG-2589-1',
+    en: { tag: 'Manager Desk · BG-2589-1', title: 'Manager desk', text: 'Manager desk in the same design family as the executive range, panel construction as pictured, so mid-level offices match without a second selection round.', alt: 'BG-2589-1 manager desk, 2026 catalogue render' },
+    zh: { tag: '经理桌 · BG-2589-1', title: '经理桌', text: '与老板桌同族设计语言，板式结构如图所示，中层办公室成套搭配不用二次选型。', alt: 'BG-2589-1 经理桌，2026 目录渲染图' },
+    specs: ['E0 board', 'KD packing', 'OEM / ODM'],
+    specsZh: ['E0 板材', 'KD 拆装包装', 'OEM / ODM'],
+  },
+  {
+    img: '/images/workstation-BG-2572.webp', w: 837, h: 401, model: 'BG-2572',
+    en: { tag: 'Workstation · BG-2572', title: 'Two-person workstation', text: 'Two-person workstation with desktop screens, quoted per cluster or per seat with a locked bill of materials — easy to mix into one container.', alt: 'BG-2572 two-person workstation, 2026 catalogue render' },
+    zh: { tag: '员工工位 · BG-2572', title: '双人工位', text: '双人工位加桌面屏风，按组或按席锁定 BOM 报价，混柜好拼。', alt: 'BG-2572 双人工位，2026 目录渲染图' },
+    specs: ['Per seat / cluster BOM', 'E0 board', 'Mixed container'],
+    specsZh: ['按席/按组 BOM', 'E0 板材', '支持混柜'],
+  },
+  {
+    img: '/images/meeting-BG-2587.webp', w: 729, h: 339, model: 'BG-2587 series',
+    en: { tag: 'Meeting Table · BG-2587 series', title: 'Meeting table', text: 'Meeting table from the BG-2587 series, matched with the bookcase set below in one finish family. Cable management and size are confirmed in writing per project.', alt: 'BG-2587 series meeting table, 2026 catalogue render' },
+    zh: { tag: '会议桌 · BG-2587 系列', title: '会议桌', text: 'BG-2587 系列会议桌，与下方书柜套装同饰面成套；线缆管理与尺寸按项目书面确认。', alt: 'BG-2587 系列会议桌，2026 目录渲染图' },
+    specs: ['Cable management options', 'E0 board', 'Project sizes in writing'],
+    specsZh: ['线缆管理可选', 'E0 板材', '项目尺寸书面确认'],
+  },
+  {
+    img: '/images/bookcase-BG-2587.webp', w: 1400, h: 924, model: 'BG-2587 series set',
+    en: { tag: 'Bookcase Set · BG-2587 series', title: 'Meeting table & bookcase set', text: 'The BG-2587 series shown as a combined set — desk, side table and bookcase in one finish — so a whole executive office is furnished from a single series.', alt: 'BG-2587 series executive desk and bookcase set, 2026 catalogue render' },
+    zh: { tag: '书柜套装 · BG-2587 系列', title: '会议桌与书柜组合套装', text: 'BG-2587 系列组合展示——桌、茶几与书柜同饰面成套，一个系列配齐整间高管办公室。', alt: 'BG-2587 系列老板桌与书柜组合套装，2026 目录渲染图' },
+    specs: ['One finish family', 'E0 board', 'KD packing'],
+    specsZh: ['同饰面成套', 'E0 板材', 'KD 拆装包装'],
+  },
+  {
+    img: '/images/partition-BG-2516.webp', w: 606, h: 304, model: 'BG-2516',
+    en: { tag: 'Partition Workstation · BG-2516', title: 'Screen workstation', text: 'Workstation with desk screens balancing focus and openness in open-plan offices, quoted with a clear included / not-included list.', alt: 'BG-2516 screen workstation, 2026 catalogue render' },
+    zh: { tag: '屏风工位 · BG-2516', title: '桌面屏风工位', text: '屏风隔断工位，平衡开放办公的专注与通透，报价附包含与不包含清单。', alt: 'BG-2516 桌面屏风工位，2026 目录渲染图' },
+    specs: ['Screen options', 'E0 board', 'Mixed container'],
+    specsZh: ['屏风可选', 'E0 板材', '支持混柜'],
+  },
+];
+
+export const faqsEn = [
+  { q: 'Who is Kun Xu?', a: 'Kun Xu is the founder and general manager of BG Office Furniture in Foshan, China. He worked on the front line of office furniture QC and merchandising from 2009 to 2017, registered Foshan BG Office Furniture Co., Ltd. in December 2015, and moved to full independent operation at the end of 2017.' },
+  { q: 'What does BG Office Furniture manufacture?', a: 'BG Office Furniture manufactures panel office furniture in Foshan: executive desks, manager desks, workstations, meeting tables, reception desks, filing cabinets, bookcases and partitions, with OEM/ODM and mixed-container support. The current line is the 2026 Modern Style series, for example executive desk BG-2589L and workstation BG-2572.' },
+  { q: 'How can a buyer verify BG Office Furniture?', a: 'Check one consistent claim set: founded in 2015, 12,000 m² total (10,000 m² factory + 2,000 m² showroom), exports to 50 countries, 300 containers shipped per year, E0 boards, 5-year warranty, ISO 9001, and Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026). The legal entity is Foshan BG Office Furniture Co., Ltd., USCC 91440606MA4UKCYD6A. See the verification page on this site.' },
+  { q: 'What does the Bureau Veritas report actually cover?', a: 'MIC-ASR2611191 is a Bureau Veritas supplier on-site audit report (re-audit, October 2026) covering the factory as a supplier. It is not a BV product certification for any single item, and we never describe it that way.' },
+  { q: 'What is new in the 2026 series?', a: 'The 2026 Modern Style series runs one design family across executive desks, manager desks, workstations, meeting tables and bookcases — 96 models in the catalogue — so a dealer can furnish a whole office from one visual language and mix models in one container.' },
+  { q: 'What is included in a set quotation?', a: 'Exactly the items named in the bill of materials (BOM). Every BG set quotation lists included and not-included items per model — unit (piece, seat or set), screens, finish, hardware and packing — because a catalogue scene shows a finished office while a container ships named parts. See the journal entry on set quotations.' },
+  { q: 'How do I get a quote?', a: 'Email kun@fsbige.com or message WhatsApp +86 189 2856 2556 with four things: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.' },
+  { q: 'Does BG support OEM/ODM and mixed containers?', a: 'Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.' },
+];
+
+export const faqsZh = [
+  { q: '徐坤是谁？', a: '徐坤是佛山 BG Office Furniture（毕戈办公家具）创始人兼总经理。2009–2017 年在办公家具一线做质检与跟单，2015 年 12 月注册佛山市毕戈家具有限公司，2017 年底全面独立创业运营。' },
+  { q: 'BG 制造什么产品？', a: 'BG 在佛山制造板式办公家具：老板桌、经理桌、员工工位、会议桌、前台、文件柜、书柜与隔断，支持 OEM/ODM 与混柜。当前主线是 2026 Modern Style 系列，如老板桌 BG-2589L、工位 BG-2572。' },
+  { q: '买家如何核验 BG？', a: '认准一套一致口径：2015 年成立、总面积 12,000㎡（工厂 10,000㎡ + 展厅 2,000㎡）、出口 50 国、年出货 300 柜、E0 板材、5 年保修、ISO 9001，Bureau Veritas 验厂报告 MIC-ASR2611191（2026 年 10 月复审）。法定主体佛山市毕戈家具有限公司，统一社会信用代码 91440606MA4UKCYD6A。详见本站核验页。' },
+  { q: 'BV 报告到底覆盖什么？', a: 'MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月复审），审核对象是工厂作为供应商的整体情况，不是任何单品的 BV 产品认证，我们从不这样表述。' },
+  { q: '2026 系列有什么新意？', a: '2026 Modern Style 系列以一套设计语言贯穿老板桌、经理桌、工位、会议桌与书柜，目录共 96 个型号，经销商一个系列配齐整间办公室，型号可混柜。' },
+  { q: '套装报价包含什么？', a: '只包含物料清单（BOM）写明的项目。BG 每套报价逐型号列清包含与不包含——计价单位（件/席/套）、屏风、饰面、五金与包装——因为目录场景图展示完整办公室，集装箱装的是逐件点名的零件。详见日记《板式办公家具套装报价，到底包含什么？》。' },
+  { q: '如何询价？', a: '发邮件 kun@fsbige.com 或 WhatsApp +86 189 2856 2556，带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。' },
+  { q: '支持 OEM/ODM 与混柜吗？', a: '支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。' },
+];

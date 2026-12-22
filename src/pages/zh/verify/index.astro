@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import VerifyPage from '../../../components/VerifyPage.astro';
+import { organization, person, website, breadcrumb } from '../../../data/schema';
+import { SITE } from '../../../data/site';
+const jsonLd = [
+  { '@type': 'WebPage', '@id': SITE + '/zh/verify/#webpage', url: SITE + '/zh/verify/', name: '资质核验 — BG Office Furniture', inLanguage: 'zh-CN', about: { '@id': SITE + '/#bg' } },
+  organization('zh'), person('zh'), website('zh'),
+  breadcrumb([{ name: '首页', path: '/zh/' }, { name: '资质核验', path: '/zh/verify/' }]),
+];
+---
+<BaseLayout lang="zh" path="/zh/verify/" altPath="/verify/" jsonLd={jsonLd}
+  title="资质核验 — 佛山市毕戈家具有限公司 · BV 验厂 MIC-ASR2611191 · ISO 9001 | 徐坤"
+  description="付款前核验 BG：佛山市毕戈家具有限公司，统一社会信用代码 91440606MA4UKCYD6A，2015 年 12 月注册，总面积 12,000㎡，BV 验厂报告 MIC-ASR2611191 范围说明，ISO 9001。">
+  <VerifyPage lang="zh" />
+</BaseLayout>

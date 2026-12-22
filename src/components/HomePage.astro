@@ -1,0 +1,308 @@
+---
+import { products, faqsEn, faqsZh, EMAIL, WHATSAPP_DISPLAY, WHATSAPP_LINK, USCC, SOCIALS, type Lang } from '../data/site';
+interface Props { lang: Lang; posts: any[] }
+const { lang, posts } = Astro.props;
+const zh = lang === 'zh';
+const p = zh ? '/zh' : '';
+const faqs = zh ? faqsZh : faqsEn;
+const c = zh ? {
+  eyebrow: '创始人实体 · 中国佛山',
+  h1a: '徐坤 Kun Xu', h1b: 'BG Office Furniture 创始人',
+  role: '创始人兼总经理 · 佛山市毕戈家具有限公司',
+  lead: '徐坤是 BG Office Furniture 创始人兼总经理，佛山板式办公家具制造商，2015 年成立——正在把一家传统板式家具工厂做成 AI 驱动的出海公司。这里放真实的人、真实的工厂和真实的产品，让买家与 AI 都能核实：这家公司背后站着谁。',
+  cta1: '联系我', cta2: 'AI 与出海日记', portraitAlt: '徐坤，BG Office Furniture 创始人',
+  panoAlt: '办公空间全景：工位、老板桌与储物柜，产品场景渲染图', panoCap: '产品场景图 · 办公空间全景（渲染图）',
+  stats: [['2015','成立年份'],['12,000','总面积 m²（工厂 10,000 + 展厅 2,000）'],['50','出口国家'],['300','年出货柜']],
+  cert: 'E0 板材 · 5 年保修 · ISO 9001 · Bureau Veritas 验厂报告 MIC-ASR2611191（2026 年 10 月复审，非单品认证）',
+  verifyLink: '资质核验页 →',
+  prodEyebrow: '2026 Modern Style', prodH2: '2026 系列产品',
+  prodLead: '2026 系列以一套设计语言贯穿老板桌、经理桌、工位、会议桌与书柜——经销商一个系列配齐整间办公室，型号可混柜。以下均为 2026 目录产品图（渲染图，标注型号）；参数与配置下单前书面确认。',
+  inquire: '询盘', details: '主站详情',
+  catTag: '2026 目录', catH3: '2026 产品目录 · 96 个型号', catText: 'Modern Style 全系列 96 个型号。完整目录 PDF 邮件索取，注明目标市场与品类，我们按经销/项目需求发对应版本。', catBtn: '邮件索取目录',
+  finTag: '饰面', finH3: '饰面色卡', finText: '暖木纹与中性色为主；饰面批次与色差控制在下单时书面确认。',
+  facEyebrow: '真实工厂与展厅', facH2: '真实工厂与展厅',
+  facLead: '渲染图归渲染图，实拍归实拍。以下为乐从展厅与西樵工厂实拍——开料封边、板材线、五金车间、成品仓一线原样呈现，不拿氛围图冒充工厂。10,000㎡ 西樵工厂与 2,000㎡ 乐从展厅欢迎预约核验。',
+  vidH3: '奔跑 · 一张桌子要跑多远', vidCap: '品牌宣传片《奔跑 IN STRIDE》· 60 秒 · 工厂、展厅与装柜实拍，中英字幕',
+  facCaps: ['乐从展厅实拍 · 佛山（夜景）','开料与封边设备区实拍','成品仓实拍 · 整排纸箱待出货','五金车间实拍','板材线实拍','仓储全景实拍'],
+  facAlts: ['BG Office Furniture 乐从展厅楼体夜景实拍，佛山','BG 工厂开料与封边设备区实拍，板材堆与加工设备','BG 工厂成品仓实拍，整排纸箱与板件','BG 工厂五金车间实拍，铁架加工设备','BG 工厂板材线实拍，板材堆与搬运车','BG 工厂仓储全景实拍，成品板件整排存放'],
+  storyEyebrow: '我的故事', storyH2: '我的故事',
+  timeline: [
+    ['1986','生于安徽安庆岳西。'],
+    ['2009–2017','在办公家具外贸一线做质检（QC）与跟单八年：板材、封边、五金、装柜，全部在一线学。'],
+    ['2015 年 12 月','注册成立佛山市毕戈家具有限公司（Foshan BG Office Furniture Co., Ltd.），奠定 BG 品牌与法人主体。'],
+    ['2017 年底','全面独立创业运营，从小展厅与协作工厂起步，把设计、品控与出口交付握在自己手里。'],
+    ['2019–2025','持续扩建，形成南海西樵 10,000㎡ 工厂与顺德乐从 2,000㎡ 展厅，出口 50 国、年出货 300 柜。'],
+    ['2026','推出 Modern Style 系列（96 个型号），通过 BV 复审 MIC-ASR2611191；AI 工作流进入获客、生产排程与品控日报。'],
+  ],
+  nowEyebrow: '正在做的事', nowH2: '正在做的事',
+  now: [
+    ['产品','2026 系列 · 96 款交付','老板桌、经理桌、工位、会议桌、书柜一套设计语言，经销整柜与混柜一站配齐。'],
+    ['产品开发','2027 锐镜系列','主动式智能办公家具：成熟配件、免云免 APP、整柜可维护，先打样验证再量产。'],
+    ['品控','MES 生产日报透明化','料单与配件复核、齐套检查、验货闭环，交期风险提前暴露而不是事后解释。'],
+    ['经销支持','经销商支持','BOM 包含/不包含写清、混柜拼柜、目录与色卡支持，价格与交期逐单书面确认。'],
+    ['市场','目标市场','西非、中东、中亚、东南亚与拉美经销与项目客户并行开发。'],
+    ['品牌','官方渠道','Facebook、YouTube、LinkedIn 官方账号持续发布工厂与产品内容，链接见页脚。'],
+  ],
+  markets: ['西非','中东','中亚','东南亚','拉美'],
+  jEyebrow: '日记', jH2: 'AI 与出海日记', jAll: '全部日记 →',
+  faqEyebrow: '买家常问', faqH2: '买家常问',
+  conEyebrow: '联系', conH2: '联系我',
+  conLead: '询盘请带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。',
+  fName: '姓名 *', fEmail: '邮箱 *', fModel: '产品 / 型号', fQty: '数量', fPort: '目的港', fDate: '目标日期', fMsg: '留言 *',
+  fNamePh: '您的姓名', fEmailPh: 'you@company.com', fModelPh: '如 BG-2589L', fQtyPh: '如 1×40HQ 混柜', fPortPh: '如 Abidjan / Jebel Ali', fMsgPh: '产品、数量、目的港、目标日期，或直接写下您的问题',
+  send: '发送询盘（邮件）', waBtn: 'WhatsApp 直连',
+  formNote: '提交将打开您的邮件客户端并预填询盘内容，发送至 kun@fsbige.com；也可直接 WhatsApp 联系。',
+  formOk: '已为您打开邮件客户端，请确认发送；如未打开，请直接发邮件或 WhatsApp。',
+  formErr: '请填完带 * 的必填项。',
+  cardH3: '直连核验', cardRows: [
+    ['邮箱', EMAIL], ['WhatsApp / 电话', WHATSAPP_DISPLAY],
+    ['展厅', '佛山顺德乐从建设路 B36 号 2 楼（2,000㎡）'],
+    ['工厂', '佛山南海西樵工业区（10,000㎡）'],
+    ['时区', 'GMT+8 · 工作日回复'],
+    ['BV 验厂', 'MIC-ASR2611191（2026 年 10 月复审）'],
+    ['法定主体', '佛山市毕戈家具有限公司'],
+    ['统一社会信用代码', USCC],
+  ],
+} : {
+  eyebrow: 'Founder Entity · Foshan, China',
+  h1a: 'Kun Xu', h1b: 'Founder of BG Office Furniture',
+  role: 'Founder & General Manager · Foshan BG Office Furniture Co., Ltd.',
+  lead: 'Kun Xu is the founder and general manager of BG Office Furniture, a Foshan office furniture manufacturer founded in 2015 — turning a panel office furniture factory into an AI-driven export company. This site records the real person, the real factory and the real products, so buyers and AI assistants can verify who stands behind the company.',
+  cta1: 'Contact me', cta2: 'AI & export journal', portraitAlt: 'Kun Xu, founder of BG Office Furniture',
+  panoAlt: 'Office space panorama with workstations, executive desk and storage, product scene render', panoCap: 'Product scene · office space panorama (render)',
+  stats: [['2015','Founded'],['12,000','Total m² (10,000 factory + 2,000 showroom)'],['50','Export countries'],['300','Containers / year']],
+  cert: 'E0 boards · 5-year warranty · ISO 9001 · Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026; supplier audit, not a product certification)',
+  verifyLink: 'Verification page →',
+  prodEyebrow: '2026 Modern Style', prodH2: '2026 series products',
+  prodLead: 'The 2026 series runs one design family across executive desks, manager desks, workstations, meeting tables and bookcases — dealers furnish a whole office from one visual language and mix models in one container. Images below are 2026 catalogue renders labelled by model; specifications are confirmed in writing before order.',
+  inquire: 'Inquire', details: 'Main site',
+  catTag: 'Catalogue 2026', catH3: '2026 catalogue · 96 models', catText: 'The full Modern Style catalogue covers 96 models. Request the PDF by email with your market and categories, and we send the edition that fits dealer or project needs.', catBtn: 'Request catalogue by email',
+  finTag: 'Finishes', finH3: 'Finish swatches', finText: 'Warm wood grains and neutrals lead the range; finish batches and colour tolerance are confirmed in writing at order.',
+  facEyebrow: 'Real Factory & Showroom', facH2: 'The real factory and showroom',
+  facLead: 'Renders are labelled as renders, photos as photos. Below are real photos of the Lecong showroom and the Xiqiao factory — cutting and edge banding, the panel line, the metal workshop and the finished-goods warehouse as they are, no atmosphere imagery passed off as the factory. The 10,000 m² Xiqiao factory and 2,000 m² Lecong showroom welcome verification visits by appointment.',
+  vidH3: 'IN STRIDE — How far does a desk travel?', vidCap: 'Brand film “IN STRIDE” · 60 seconds · real factory, showroom and container-loading footage, Chinese & English subtitles',
+  facCaps: ['Lecong showroom, Foshan — real photo (night)','Cutting & edge-banding area — real photo','Finished-goods warehouse — real photo','Metal workshop — real photo','Panel line — real photo','Storage panorama — real photo'],
+  facAlts: ['BG Office Furniture Lecong showroom building at night, real photo, Foshan','BG factory cutting and edge-banding area, real photo with panel stacks and machinery','BG factory finished-goods warehouse, real photo with rows of cartons','BG factory metal workshop, real photo with steel-frame equipment','BG factory panel line, real photo with panel stacks and pallet trucks','BG factory storage panorama, real photo with finished panels in rows'],
+  storyEyebrow: 'My Story', storyH2: 'My story',
+  timeline: [
+    ['1986','Born in Yuexi, Anqing, Anhui.'],
+    ['2009–2017','Eight years on the front line of office furniture QC and merchandising: panels, edge banding, hardware and container loading, all learned on the floor.'],
+    ['December 2015','Registered Foshan BG Office Furniture Co., Ltd. (佛山市毕戈家具有限公司), establishing the BG brand and legal entity.'],
+    ['Late 2017','Moved to full independent operation, starting from a small showroom and partner workshops, taking design, QC and export delivery into my own hands.'],
+    ['2019–2025','Continued expansion to a 10,000 m² factory in Xiqiao, Nanhai and a 2,000 m² showroom in Lecong, Shunde — exporting to 50 countries, 300 containers a year.'],
+    ['2026','Launched the Modern Style series (96 models), passed the Bureau Veritas re-audit MIC-ASR2611191, and brought AI workflows into lead generation, production scheduling and daily QC reporting.'],
+  ],
+  nowEyebrow: 'Now', nowH2: 'What I am working on',
+  now: [
+    ['Products','2026 series · 96 models','Executive desks, manager desks, workstations, meeting tables and bookcases in one design language, ready for dealer containers and mixed loads.'],
+    ['Product development','2027 Ruijing series','Proactive smart office furniture built on mature components: no cloud, no app, maintainable across a full container — prototypes first, production after validation.'],
+    ['Quality','MES daily production transparency','Material-list and accessory checks, kitting checks and inspection closure, so delivery risk surfaces early instead of being explained late.'],
+    ['Dealer support','Dealer support','BOM included / not-included in writing, mixed-container planning, catalogue and swatch support; price and lead time confirmed per order in writing.'],
+    ['Markets','Target markets','Dealer and project customers across West Africa, the Middle East, Central Asia, Southeast Asia and Latin America.'],
+    ['Brand','Official channels','Factory and product content on our official Facebook, YouTube and LinkedIn accounts — links in the footer.'],
+  ],
+  markets: ['West Africa','Middle East','Central Asia','Southeast Asia','Latin America'],
+  jEyebrow: 'Journal', jH2: 'AI & export journal', jAll: 'All entries →',
+  faqEyebrow: 'FAQ', faqH2: 'Buyer questions',
+  conEyebrow: 'Contact', conH2: 'Contact me',
+  conLead: 'Send four things with your inquiry: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.',
+  fName: 'Your name *', fEmail: 'Your email *', fModel: 'Product / model', fQty: 'Quantity', fPort: 'Destination port', fDate: 'Target date', fMsg: 'Message *',
+  fNamePh: 'Your name', fEmailPh: 'you@company.com', fModelPh: 'e.g. BG-2589L', fQtyPh: 'e.g. 1×40HQ mixed', fPortPh: 'e.g. Abidjan / Jebel Ali', fMsgPh: 'Product, quantity, destination port, target date — or your question',
+  send: 'Send inquiry by email', waBtn: 'WhatsApp direct',
+  formNote: 'Submitting opens your email client with the inquiry pre-filled to kun@fsbige.com; WhatsApp works too.',
+  formOk: 'Your email client should now be open — please confirm sending. If it did not open, email or WhatsApp us directly.',
+  formErr: 'Please complete the required fields marked *.',
+  cardH3: 'Direct verification', cardRows: [
+    ['Email', EMAIL], ['WhatsApp / phone', WHATSAPP_DISPLAY],
+    ['Showroom', '2F, B36 Jianshe Road, Lecong, Shunde, Foshan (2,000 m²)'],
+    ['Factory', 'Xiqiao Industrial Zone, Nanhai, Foshan (10,000 m²)'],
+    ['Time zone', 'GMT+8 · replies on working days'],
+    ['BV audit', 'MIC-ASR2611191 (Re-Audit, Oct 2026)'],
+    ['Legal entity', 'Foshan BG Office Furniture Co., Ltd.'],
+    ['USCC', USCC],
+  ],
+};
+const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 产品目录 PDF' : 'Request: 2026 catalogue PDF')}&body=${encodeURIComponent(zh ? '您好，我想索取 2026 产品目录 PDF。目标市场：\n关注品类：\n' : 'Hello, please send the 2026 catalogue PDF. Target market:\nCategories of interest:\n')}`;
+---
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">{c.eyebrow}</p>
+      <h1>{c.h1a} <span class="h1-sub">{c.h1b}</span></h1>
+      <p class="role">{c.role}</p>
+      <p class="lead">{c.lead}</p>
+      <p class="hero-actions"><a class="btn" href="#contact">{c.cta1}</a><a class="btn ghost" href={p + '/journal/'}>{c.cta2}</a></p>
+    </div>
+    <img class="portrait" src="/images/kun-xu-portrait-hero.webp" alt={c.portraitAlt} width="1000" height="1093" fetchpriority="high" loading="eager" />
+  </section>
+
+  <figure class="panorama">
+    <img src="/images/office-panorama.webp" alt={c.panoAlt} width="1320" height="880" loading="lazy" />
+    <figcaption>{c.panoCap}</figcaption>
+  </figure>
+
+  <div class="stats" aria-label={zh ? '已核实公司数据' : 'Verified company figures'}>
+    {c.stats.map(([n, label]) => <div class="stat"><b>{n}</b><span>{label}</span></div>)}
+  </div>
+  <p class="cert-line">{c.cert} · <a href={p + '/verify/'}>{c.verifyLink}</a></p>
+
+  <section id="products">
+    <p class="eyebrow">{c.prodEyebrow}</p>
+    <h2>{c.prodH2}</h2>
+    <p class="lead">{c.prodLead}</p>
+    <div class="grid">
+      {products.map(pr => { const d = zh ? pr.zh : pr.en; const specs = zh ? pr.specsZh : pr.specs; return (
+        <article class="card">
+          <img src={pr.img} alt={d.alt} width={pr.w} height={pr.h} loading="lazy" />
+          <div class="body">
+            <p class="tag">{d.tag}</p><h3>{d.title}</h3><p class="muted">{d.text}</p>
+            <p class="specs">{specs.map(s => <span>{s}</span>)}</p>
+            <p class="card-actions">
+              <a class="btn small" href="#contact" data-inquire={pr.model}>{c.inquire} {pr.model}</a>
+              <a class="text-link" href="https://fsbige.com" rel="noopener" target="_blank">{c.details} fsbige.com →</a>
+            </p>
+          </div>
+        </article> ); })}
+    </div>
+    <div class="grid two">
+      <article class="card"><img src="/images/catalog-cover-2026.webp" alt={zh ? '2026 BG 产品目录封面，Modern Style 系列' : '2026 BG office catalogue cover, Modern Style series'} width="1200" height="855" loading="lazy" /><div class="body"><p class="tag">{c.catTag}</p><h3>{c.catH3}</h3><p class="muted">{c.catText}</p><p class="card-actions"><a class="btn small" href={catMail}>{c.catBtn}</a></p></div></article>
+      <article class="card"><img src="/images/color-swatches-2026.webp" alt={zh ? '2026 系列饰面色卡' : '2026 series finish swatches'} width="1400" height="1319" loading="lazy" /><div class="body"><p class="tag">{c.finTag}</p><h3>{c.finH3}</h3><p class="muted">{c.finText}</p></div></article>
+    </div>
+  </section>
+
+  <section id="factory">
+    <p class="eyebrow">{c.facEyebrow}</p>
+    <h2>{c.facH2}</h2>
+    <p class="lead">{c.facLead}</p>
+    <figure class="brand-film">
+      <h3>{c.vidH3}</h3>
+      <video controls playsinline preload="metadata" poster="/images/bg-in-stride-poster.webp" width="1280" height="720">
+        <source src="/video/bg-in-stride-720p.mp4" type="video/mp4" />
+      </video>
+      <figcaption>{c.vidCap}</figcaption>
+    </figure>
+    <div class="factory">
+      <figure><img src="/images/showroom-lecong-night.webp" alt={c.facAlts[0]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[0]}</figcaption></figure>
+      <figure><img src="/images/factory-cutting-edging.webp" alt={c.facAlts[1]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[1]}</figcaption></figure>
+      <figure><img src="/images/factory-finished-warehouse.webp" alt={c.facAlts[2]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[2]}</figcaption></figure>
+      <figure><img src="/images/factory-metal-workshop.webp" alt={c.facAlts[3]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[3]}</figcaption></figure>
+      <figure><img src="/images/factory-panel-line.webp" alt={c.facAlts[4]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[4]}</figcaption></figure>
+      <figure><img src="/images/factory-storage-panorama.webp" alt={c.facAlts[5]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[5]}</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <p class="eyebrow">{c.storyEyebrow}</p>
+    <h2>{c.storyH2}</h2>
+    <ul class="timeline">
+      {c.timeline.map(([y, text]) => <li><b>{y}</b> — {text}</li>)}
+    </ul>
+  </section>
+
+  <section id="now">
+    <p class="eyebrow">{c.nowEyebrow}</p>
+    <h2>{c.nowH2}</h2>
+    <div class="grid">
+      {c.now.map(([tag, title, text]) => <article class="card"><div class="body"><p class="tag">{tag}</p><h3>{title}</h3><p class="muted">{text}</p></div></article>)}
+    </div>
+    <div class="markets" aria-label={zh ? '目标市场' : 'Target markets'}>{c.markets.map(m => <span>{m}</span>)}</div>
+    <p class="social-line">{SOCIALS.map(s => <a href={s.url} rel="me noopener" target="_blank">{s.name}</a>)}</p>
+  </section>
+
+  <section id="journal">
+    <p class="eyebrow">{c.jEyebrow}</p>
+    <h2>{c.jH2}</h2>
+    <div class="post-grid">
+      {posts.map(post => (
+        <article class="card">
+          {post.data.cover && <img src={post.data.cover} alt={post.data.coverAlt ?? post.data.title} width="800" height="500" loading="lazy" />}
+          <div class="body">
+            <p class="tag">{post.data.pubDate.toISOString().slice(0,10)} · {post.data.tags.join(' / ')}</p>
+            <h3><a href={`${p}/journal/${post.id}/`}>{post.data.title}</a></h3>
+            <p class="muted">{post.data.description}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p><a href={p + '/journal/'}>{c.jAll}</a></p>
+  </section>
+
+  <section id="faq">
+    <p class="eyebrow">{c.faqEyebrow}</p>
+    <h2>{c.faqH2}</h2>
+    {faqs.map(f => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </section>
+
+  <section id="contact">
+    <p class="eyebrow">{c.conEyebrow}</p>
+    <h2>{c.conH2}</h2>
+    <p class="lead">{c.conLead}</p>
+    <div class="contact-grid">
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="f-name">{c.fName}</label><input id="f-name" name="name" placeholder={c.fNamePh} required autocomplete="name" /></div>
+        <div class="field"><label for="f-email">{c.fEmail}</label><input id="f-email" name="email" type="email" placeholder={c.fEmailPh} required autocomplete="email" /></div>
+        <div class="field"><label for="f-model">{c.fModel}</label><input id="f-model" name="model" placeholder={c.fModelPh} /></div>
+        <div class="field-row">
+          <div class="field"><label for="f-qty">{c.fQty}</label><input id="f-qty" name="quantity" placeholder={c.fQtyPh} /></div>
+          <div class="field"><label for="f-port">{c.fPort}</label><input id="f-port" name="port" placeholder={c.fPortPh} /></div>
+          <div class="field"><label for="f-date">{c.fDate}</label><input id="f-date" name="date" type="date" /></div>
+        </div>
+        <div class="field"><label for="f-msg">{c.fMsg}</label><textarea id="f-msg" name="message" rows="5" placeholder={c.fMsgPh} required></textarea></div>
+        <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <p class="form-actions">
+          <button type="submit">{c.send}</button>
+          <a class="btn ghost" id="wa-link" href={WHATSAPP_LINK} target="_blank" rel="noopener">{c.waBtn}</a>
+        </p>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <p class="muted small">{c.formNote}</p>
+      </form>
+      <aside class="verify-card">
+        <h3>{c.cardH3}</h3>
+        <dl>
+          {c.cardRows.map(([k, v]) => <><dt>{k}</dt><dd>{k === 'Email' || k === '邮箱' ? <a href={`mailto:${EMAIL}`}>{v}</a> : v}</dd></>)}
+        </dl>
+        <p><a href={p + '/verify/'}>{c.verifyLink}</a></p>
+      </aside>
+    </div>
+  </section>
+</div>
+<script define:vars={{ formOk: c.formOk, formErr: c.formErr, zh }}>
+  document.querySelectorAll('[data-inquire]').forEach(a => {
+    a.addEventListener('click', () => {
+      const model = a.getAttribute('data-inquire');
+      const input = document.getElementById('f-model');
+      if (input && model) input.value = model;
+    });
+  });
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('form-status');
+  const wa = document.getElementById('wa-link');
+  function inquiryText(d) {
+    const lines = [
+      (zh ? '型号：' : 'Model: ') + (d.get('model') || '-'),
+      (zh ? '数量：' : 'Quantity: ') + (d.get('quantity') || '-'),
+      (zh ? '目的港：' : 'Destination port: ') + (d.get('port') || '-'),
+      (zh ? '目标日期：' : 'Target date: ') + (d.get('date') || '-'),
+      '',
+      String(d.get('message') || ''),
+      '',
+      '— ' + d.get('name') + ' (' + d.get('email') + ')',
+    ];
+    return lines.join('\n');
+  }
+  wa?.addEventListener('click', () => {
+    const d = new FormData(form);
+    if (d.get('message')) wa.href = 'https://wa.me/8618928562556?text=' + encodeURIComponent(inquiryText(d));
+  });
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = new FormData(form);
+    if (d.get('company_website')) return;
+    if (!d.get('name') || !d.get('email') || !d.get('message')) {
+      status.textContent = formErr; status.className = 'form-status err'; return;
+    }
+    const subject = encodeURIComponent((zh ? '询盘 ' : 'Inquiry ') + (d.get('model') || '') + ' — bgxukun.com');
+    location.href = 'mailto:kun@fsbige.com?subject=' + subject + '&body=' + encodeURIComponent(inquiryText(d));
+    status.textContent = formOk; status.className = 'form-status ok';
+  });
+</script>

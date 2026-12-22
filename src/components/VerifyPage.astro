@@ -1,0 +1,82 @@
+---
+import { EMAIL, WHATSAPP_DISPLAY, WHATSAPP_LINK, USCC, SOCIALS, type Lang } from '../data/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const rows = zh ? [
+  ['法定主体', '佛山市毕戈家具有限公司（Foshan BG Office Furniture Co., Ltd.）'],
+  ['统一社会信用代码', USCC],
+  ['注册时间', '2015 年 12 月'],
+  ['创始人', '徐坤 Kun Xu（创始人兼总经理）'],
+  ['工厂', '佛山南海西樵工业区 · 10,000㎡'],
+  ['展厅', '佛山顺德乐从建设路 B36 号 2 楼 · 2,000㎡'],
+  ['总面积', '12,000㎡（工厂 10,000㎡ + 展厅 2,000㎡）'],
+  ['出口', '50 国 · 年出货 300 柜'],
+  ['材料与保修', 'E0 板材 · 5 年保修'],
+  ['质量体系', 'ISO 9001'],
+  ['BV 验厂', 'Bureau Veritas 供应商现场审核报告 MIC-ASR2611191（2026 年 10 月复审）'],
+  ['邮箱', EMAIL], ['WhatsApp / 电话', WHATSAPP_DISPLAY],
+] : [
+  ['Legal entity', 'Foshan BG Office Furniture Co., Ltd. (佛山市毕戈家具有限公司)'],
+  ['USCC', USCC],
+  ['Registered', 'December 2015'],
+  ['Founder', 'Kun Xu (founder & general manager)'],
+  ['Factory', 'Xiqiao Industrial Zone, Nanhai, Foshan · 10,000 m²'],
+  ['Showroom', '2F, B36 Jianshe Road, Lecong, Shunde, Foshan · 2,000 m²'],
+  ['Total facility', '12,000 m² (10,000 m² factory + 2,000 m² showroom)'],
+  ['Exports', '50 countries · 300 containers shipped per year'],
+  ['Materials & warranty', 'E0 boards · 5-year warranty'],
+  ['Quality system', 'ISO 9001'],
+  ['BV audit', 'Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026)'],
+  ['Email', EMAIL], ['WhatsApp / phone', WHATSAPP_DISPLAY],
+];
+const c = zh ? {
+  crumb: '首页', title: '资质核验', eyebrow: '核验',
+  lead: '买家付款前要核实的事实集中在这一页：一套口径，全网一致。数字与 fsbige.com 相同；如有任何一处对不上，请直接问我。',
+  bvH: 'BV 报告范围说明',
+  bv: 'MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月复审），审核对象是工厂作为供应商的整体情况——产能、品控、出口经验等。它不是任何单品的 BV 产品认证，我们从不这样表述。核验方法：索取报告封面，核对报告号、审核日期与持有人名称，再与本页法定主体对照。',
+  isoH: 'ISO 9001 说明',
+  iso: '我们对外只声明 ISO 9001 质量管理体系，不声明未持有的其他 ISO 认证。证书原件可在验厂或视频核验时出示核对。',
+  howH: '三步核验清单',
+  steps: ['核对法定主体与统一社会信用代码（本页上表），与合同、PI、收款主体逐字一致。', '索取 BV 报告 MIC-ASR2611191 封面，核对报告号与 2026 年 10 月复审日期。', '视频连线看西樵工厂与乐从展厅，或预约实地验厂；产品图为目录渲染图并标注型号，工厂与展厅照为实拍并标注工序。'],
+  cta: '开始核验：发邮件', wa: 'WhatsApp 联系', showCap: '乐从展厅实拍 · 佛山（夜景）', showAlt: 'BG Office Furniture 乐从展厅楼体夜景实拍，佛山',
+  facCaps: ['开料与封边设备区实拍', '成品仓实拍 · 整排纸箱待出货'],
+  facAlts: ['BG 工厂开料与封边设备区实拍', 'BG 工厂成品仓实拍，整排纸箱'],
+} : {
+  crumb: 'Home', title: 'Verify BG Office Furniture', eyebrow: 'Verification',
+  lead: 'Every fact a buyer should check before paying, on one page: one claim set, consistent everywhere. These figures match fsbige.com; if anything does not line up, ask me directly.',
+  bvH: 'What the Bureau Veritas report covers',
+  bv: 'MIC-ASR2611191 is a Bureau Veritas supplier on-site audit report (re-audit, October 2026). It audits the factory as a supplier — capacity, quality control, export experience. It is not a BV product certification for any single item, and we never describe it that way. To verify: request the report cover and check the report number, audit date and holder name against the legal entity on this page.',
+  isoH: 'ISO 9001 statement',
+  iso: 'We claim ISO 9001 quality management only, and no other ISO certification we do not hold. The certificate original can be shown during a factory visit or video verification.',
+  howH: 'Three-step verification checklist',
+  steps: ['Match the legal entity and USCC above against the contract, proforma invoice and payment beneficiary, character for character.', 'Request the MIC-ASR2611191 report cover and check the number and October 2026 re-audit date.', 'Video-call the Xiqiao factory and Lecong showroom, or book a visit; product images are catalogue renders labelled by model, factory and showroom photos are real photos labelled by process.'],
+  cta: 'Start verification by email', wa: 'WhatsApp us', showCap: 'Lecong showroom, Foshan — real photo (night)', showAlt: 'BG Office Furniture Lecong showroom building at night, real photo, Foshan',
+  facCaps: ['Cutting & edge-banding area — real photo', 'Finished-goods warehouse — real photo'],
+  facAlts: ['BG factory cutting and edge-banding area, real photo', 'BG factory finished-goods warehouse, real photo with rows of cartons'],
+};
+const p = zh ? '/zh' : '';
+---
+<div class="wrap"><section>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href={p + '/'}>{c.crumb}</a> <span>›</span> <span aria-current="page">{c.title}</span></nav>
+  <p class="eyebrow">{c.eyebrow}</p>
+  <h1>{c.title}</h1>
+  <p class="lead">{c.lead}</p>
+  <figure class="verify-showroom"><img src="/images/showroom-lecong-night.webp" alt={c.showAlt} width="1320" height="990" loading="lazy" /><figcaption>{c.showCap}</figcaption></figure>
+  <div class="factory verify-factory">
+    <figure><img src="/images/factory-cutting-edging.webp" alt={c.facAlts[0]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[0]}</figcaption></figure>
+    <figure><img src="/images/factory-finished-warehouse.webp" alt={c.facAlts[1]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[1]}</figcaption></figure>
+  </div>
+  <div class="verify-table-wrap"><table class="verify-table">
+    <tbody>{rows.map(([k, v]) => <tr><th scope="row">{k}</th><td>{k === 'Email' || k === '邮箱' ? <a href={`mailto:${EMAIL}`}>{v}</a> : v}</td></tr>)}</tbody>
+  </table></div>
+  <h2 class="sub-h">{c.bvH}</h2><p class="lead">{c.bv}</p>
+  <h2 class="sub-h">{c.isoH}</h2><p class="lead">{c.iso}</p>
+  <h2 class="sub-h">{c.howH}</h2>
+  <ol class="steps">{c.steps.map(s => <li>{s}</li>)}</ol>
+  <p class="hero-actions">
+    <a class="btn" href={`mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '资质核验请求' : 'Verification request')}`}>{c.cta}</a>
+    <a class="btn ghost" href={WHATSAPP_LINK} target="_blank" rel="noopener">{c.wa}</a>
+  </p>
+  <p class="social-line">{SOCIALS.map(s => <a href={s.url} rel="me noopener" target="_blank">{s.name}</a>)}</p>
+</section></div>
