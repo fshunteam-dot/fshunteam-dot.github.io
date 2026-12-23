@@ -44,6 +44,9 @@ The 2026 Modern Style series runs one design family across executive desks, mana
 ### What is included in a set quotation?
 Exactly the items named in the bill of materials (BOM). Every BG set quotation lists included and not-included items per model — unit (piece, seat or set), screens, finish, hardware and packing — because a catalogue scene shows a finished office while a container ships named parts. See the journal entry on set quotations.
 
+### Can I mix executive desks, workstations and cabinets in one 40HQ container?
+Yes. Mixed containers are core business at BG Office Furniture: executive desks, workstations, meeting tables and cabinets in one 40HQ, planned by model, bill of materials and packed volume, with the loading plan confirmed in writing per order. See the journal entry on mixed containers.
+
 ### How do I get a quote?
 Email kun@fsbige.com or message WhatsApp +86 189 2856 2556 with four things: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.
 
@@ -69,6 +72,9 @@ MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月�
 ### 套装报价包含什么？
 只包含物料清单（BOM）写明的项目。BG 每套报价逐型号列清包含与不包含——计价单位（件/席/套）、屏风、饰面、五金与包装——因为目录场景图展示完整办公室，集装箱装的是逐件点名的零件。详见日记《板式办公家具套装报价，到底包含什么？》。
 
+### 老板桌、工位和文件柜能混装一个 40HQ 吗？
+可以。混柜是 BG Office Furniture 的核心业务：老板桌、工位、会议桌与柜类装进一个 40HQ，按型号、BOM 与包装体积规划，装柜计划逐单书面确认。详见日记《老板桌、工位和文件柜，能混装一个 40HQ 集装箱吗？》。
+
 ### 如何询价？
 发邮件 kun@fsbige.com 或 WhatsApp +86 189 2856 2556，带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。
 
@@ -76,6 +82,53 @@ MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月�
 支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。
 
 ## Journal (English, full text)
+### Can I mix executive desks, workstations and cabinets in one 40HQ container? (https://www.bgxukun.com/journal/mixed-container-40hq-office-furniture/)
+Yes. Executive desks, workstations, meeting tables and cabinets can travel in one 40HQ container, and for most dealers that is the right way to buy: one shipment furnishes a whole office instead of a warehouse of a single model. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and mixed-container planning is core work in our export orders.
+
+The question is never whether mixing is allowed. It is whether the mix is planned by packed volume and a locked bill of materials, or guessed from catalogue photos.
+
+## Plan by model and BOM, not by scene
+
+A catalogue scene shows a finished office; a container ships named parts. So a mixed load starts as a model list — for example an executive desk set such as BG-2589L, workstations such as BG-2572, a meeting table from the BG-2587 series and bookcases — each with its included and not-included items written down. I explained that discipline in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/).
+
+When every model carries its own BOM, the container plan and the quotation describe the same goods. Nothing depends on what a scene photo happened to show.
+
+## Volume is packed volume, not floor area
+
+Panel furniture ships knocked down, so what fills a 40HQ is packed volume and weight, not the floor area of the finished office. Two mixes with the same number of desks can load very differently once screens, side cabinets, bookcases and packing are counted.
+
+That is why we confirm the loading plan in writing per order, after the configuration is locked: model by model, quantity by quantity. A buyer should expect that written plan — and should be cautious with any supplier who promises an exact fit before the configuration exists.
+
+## One design family makes mixing easier
+
+Mixing works best when the models belong to one design family, so finishes and proportions match across the executive office, the open plan and the meeting room. Our 2026 Modern Style series runs one language across executive desks, manager desks, workstations, meeting tables and bookcases, which is exactly the range a dealer mixes into a single container programme.
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The verification page collects these facts in one place: [the verification page](/verify/).
+
+## How to brief a mixed container
+
+Send four things: the models or categories you want, the quantity of each, your destination port and your target date. From that we return a model-level quotation with BOMs and a written loading plan for the container. Price, MOQ and lead time are confirmed in writing per order, because they follow the locked configuration — not the other way round.
+
+| Brief element | Why it matters |
+| --- | --- |
+| Models or categories | Defines the BOM for every line |
+| Quantity per model | Drives packed volume and weight |
+| Destination port | Sets the shipping route for the load |
+| Target date | Lets production and loading be planned backwards |
+
+## Questions buyers ask me
+
+**Can one container hold a whole office?**
+That is the normal dealer pattern: executive sets, workstations, a meeting table and storage in one 40HQ, planned by packed volume. The exact mix is confirmed in writing once models and quantities are locked.
+
+**Do mixed orders complicate quality checks?**
+No, if each model carries its own BOM. Inspection then checks named parts per model, the same list the quotation and the loading plan use.
+
+**What should I send first?**
+Your model list with quantities, destination port and target date, to [kun@fsbige.com](mailto:kun@fsbige.com). If you are still choosing models, send the categories and the office size and we will propose a mix from the current series.
+
+A mixed container is not a compromise. Planned properly, it is how a dealer turns one shipment into a complete, sellable office.
+
 ### How to verify a Foshan office furniture factory before paying a deposit? (https://www.bgxukun.com/journal/how-to-verify-a-foshan-office-furniture-factory/)
 Before paying a deposit to a Foshan office furniture factory, verify five things as one chain: the legal entity, the audit evidence, the physical facility, the product you are buying, and the payment beneficiary. If those five names and documents do not line up, pause and ask why. I am Kun Xu, founder and general manager of BG Office Furniture, and this is the check I would want a buyer to run on my own company.
 
@@ -358,6 +411,53 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 老板桌、工位和文件柜，能混装一个 40HQ 集装箱吗？ (https://www.bgxukun.com/zh/journal/mixed-container-40hq-office-furniture/)
+可以。老板桌、员工工位、会议桌和文件柜能装进同一个 40HQ 集装箱，而且对多数经销商来说这正是正确的采购方式：一柜配齐整间办公室，而不是仓库里堆满单一型号。我是 BG Office Furniture 创始人兼总经理徐坤，混柜规划是我们出口订单的核心工作之一。
+
+问题从来不是能不能混，而是这一柜是按包装体积和锁定的物料清单规划的，还是看着目录图猜的。
+
+## 按型号与 BOM 规划，不按场景图
+
+目录场景图展示的是装修好的办公室，集装箱装的是逐件点名的零件。所以混柜从型号清单开始——例如老板桌套装 BG-2589L、工位 BG-2572、BG-2587 系列会议桌与书柜——每个型号的包含与不包含逐项写清。这套纪律我写在日记[《板式办公家具套装报价，到底包含什么？》](/zh/journal/what-is-included-in-a-set-quotation/)里。
+
+每个型号自带 BOM 时，装柜计划和报价单描述的是同一批货，不依赖场景图恰好拍到了什么。
+
+## 体积是包装体积，不是占地面积
+
+板式家具拆装发货，决定 40HQ 装多少的是包装体积与重量，不是成品办公室的占地面积。桌子数量相同的两个混柜方案，加上屏风、侧柜、书柜与包装之后，装载结果可能差很多。
+
+所以我们的做法是配置锁定后逐单书面确认装柜计划：逐型号、逐数量。买家应该要求这份书面计划；任何供应商在配置还没定之前就承诺「刚好装满」，都值得谨慎。
+
+## 同一设计家族，混柜更容易
+
+混柜效果最好时，各型号属于同一设计家族，老板间、开放办公区和会议室的饰面与比例自然统一。我们的 2026 Modern Style 系列以一套设计语言贯穿老板桌、经理桌、工位、会议桌与书柜，正是经销商混进一个集装箱的完整品类。
+
+BG Office Furniture 2015 年成立于佛山，总面积 12,000㎡——西樵工厂 10,000㎡ 加乐从展厅 2,000㎡——出口 50 国、年出货 300 柜，E0 板材、5 年保修、ISO 9001。Bureau Veritas 验厂报告 MIC-ASR2611191（2026 年 10 月复审）是供应商现场审核报告，不是产品认证。这些事实集中在[核验页](/zh/verify/)一处，方便逐项核对。
+
+## 如何提混柜需求
+
+发四要素：想要的型号或品类、每个型号的数量、目的港、目标日期。我们据此返回逐型号带 BOM 的报价和书面装柜计划。价格、MOQ 与交期逐单书面确认，因为它们跟随锁定的配置，而不是反过来。
+
+| 需求要素 | 为什么重要 |
+| --- | --- |
+| 型号或品类 | 定义每一行的 BOM |
+| 每个型号的数量 | 决定包装体积与重量 |
+| 目的港 | 确定整柜的运输路线 |
+| 目标日期 | 让生产与装柜可以倒排 |
+
+## 买家常问我
+
+**一个集装箱能装下一整间办公室吗？**
+这正是经销商的常规模式：老板套装、工位、会议桌与收纳装进一个 40HQ，按包装体积规划。型号与数量锁定后，具体混柜方案书面确认。
+
+**混柜会让验货变复杂吗？**
+不会，前提是每个型号自带 BOM。验货按型号核对点名零件，与报价单、装柜计划用的是同一份清单。
+
+**第一次联系该发什么？**
+型号清单加数量、目的港与目标日期，发到 [kun@fsbige.com](mailto:kun@fsbige.com)。还在选型阶段的，发品类和办公室规模，我们从当前系列提出混柜方案。
+
+混柜不是将就。规划得当，它是经销商把一柜货变成一间完整、可售办公室的方法。
+
 ### 付定金前，如何核验一家佛山办公家具工厂？ (https://www.bgxukun.com/zh/journal/how-to-verify-a-foshan-office-furniture-factory/)
 付定金给一家佛山办公家具工厂之前，请把五件事作为一条链核对：法人主体、审核证据、实体厂房、你要买的产品、收款主体。这五处的名字与文件对不上，就先停下来问清原因。我是 BG Office Furniture 创始人兼总经理徐坤，这也是我希望买家对我自己公司做的核验。
 
