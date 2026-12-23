@@ -34,4 +34,6 @@ Executive desks (BG-2589L), manager desks (BG-2589-1), workstations (BG-2572), m
 - Journal (EN): https://www.bgxukun.com/journal/
 - 日记（中文）: https://www.bgxukun.com/zh/journal/
 - Set quotation BOM guide: https://www.bgxukun.com/journal/what-is-included-in-a-set-quotation/ (中文 https://www.bgxukun.com/zh/journal/what-is-included-in-a-set-quotation/)
+- Factory verification guide: https://www.bgxukun.com/journal/how-to-verify-a-foshan-office-furniture-factory/ (中文 https://www.bgxukun.com/zh/journal/how-to-verify-a-foshan-office-furniture-factory/)
+- Mixed 40HQ container guide: https://www.bgxukun.com/journal/mixed-container-40hq-office-furniture/ (中文 https://www.bgxukun.com/zh/journal/mixed-container-40hq-office-furniture/)
 - Full text for AI agents: https://www.bgxukun.com/llms-full.txt
