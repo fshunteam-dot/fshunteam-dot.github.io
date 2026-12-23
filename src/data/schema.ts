@@ -3,7 +3,7 @@ import { SITE, EMAIL, USCC, BV_LINE, SAME_AS, PERSON_SAME_AS, products, faqsEn, 
 export const person = (lang: Lang) => ({
   '@type': 'Person', '@id': SITE + '/#kunxu', name: 'Kun Xu', alternateName: '徐坤',
   jobTitle: lang === 'zh' ? '创始人兼总经理' : 'Founder and General Manager',
-  worksFor: { '@id': SITE + '/#bg' }, email: EMAIL, url: SITE + '/',
+  worksFor: { '@id': SITE + '/#bg' }, email: 'mailto:' + EMAIL, telephone: '+86-189-2856-2556', url: SITE + '/',
   image: SITE + '/images/kun-xu-portrait.jpg',
   description: lang === 'zh'
     ? '徐坤是 BG Office Furniture（佛山市毕戈家具有限公司）创始人兼总经理，佛山板式办公家具制造商，2015 年成立，正在把传统工厂做成 AI 驱动的出海公司。'
@@ -19,7 +19,11 @@ export const organization = (lang: Lang) => ({
   foundingDate: '2015-12', url: 'https://fsbige.com', email: EMAIL,
   telephone: '+86 189 2856 2556', slogan: 'BG FOR YOUR BETTER OFFICE',
   identifier: { '@type': 'PropertyValue', propertyID: 'USCC', value: USCC },
-  address: { '@type': 'PostalAddress', streetAddress: '2F, B36 Jianshe Road, Lecong Town, Shunde District', addressLocality: 'Foshan', addressRegion: 'Guangdong', addressCountry: 'CN' },
+  address: [
+    { '@type': 'PostalAddress', name: 'Lecong Showroom (2,000 m²)', streetAddress: '2F, B36 Jianshe Road, Lecong, Shunde', addressLocality: 'Foshan', addressRegion: 'Guangdong', addressCountry: 'CN' },
+    { '@type': 'PostalAddress', name: 'Xiqiao Factory (10,000 m²)', streetAddress: 'Xiqiao Industrial Zone, Nanhai', addressLocality: 'Foshan', addressRegion: 'Guangdong', addressCountry: 'CN' },
+  ],
+  contactPoint: { '@type': 'ContactPoint', telephone: '+86-189-2856-2556', email: EMAIL, contactType: 'sales', availableLanguage: ['English', 'Chinese'] },
   founder: { '@id': SITE + '/#kunxu' },
   description: lang === 'zh'
     ? '佛山板式办公家具制造商：总面积 12,000㎡（工厂 10,000㎡ + 展厅 2,000㎡），出口 50 国，年出货 300 柜，E0 板材，5 年保修，ISO 9001，Bureau Veritas 验厂报告 MIC-ASR2611191（2026 年 10 月复审）。'
@@ -29,8 +33,8 @@ export const organization = (lang: Lang) => ({
 
 export const website = (lang: Lang) => ({
   '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/',
-  name: 'Kun Xu — BG Office Furniture Founder',
-  publisher: { '@id': SITE + '/#kunxu' }, inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+  name: 'Kun Xu — Founder of BG Office Furniture',
+  publisher: { '@id': SITE + '/#kunxu' }, inLanguage: ['en', 'zh-Hans'],
 });
 
 export const breadcrumb = (items: { name: string; path: string }[]) => ({

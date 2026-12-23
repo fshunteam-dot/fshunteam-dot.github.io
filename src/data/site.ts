@@ -22,7 +22,6 @@ export const PERSON_SAME_AS = [
 // Organization entity: company sites + company social accounts.
 export const SAME_AS = [
   'https://fsbige.com',
-  'https://bgofficefurniture.com',
   'https://www.linkedin.com/company/bg-office-furniture',
   'https://www.facebook.com/BGofficefurniture',
   'https://www.youtube.com/@bgofficefurniture3128',
@@ -81,7 +80,7 @@ export const faqsEn = [
   { q: 'What does BG Office Furniture manufacture?', a: 'BG Office Furniture manufactures panel office furniture in Foshan: executive desks, manager desks, workstations, meeting tables, reception desks, filing cabinets, bookcases and partitions, with OEM/ODM and mixed-container support. The current line is the 2026 Modern Style series, for example executive desk BG-2589L and workstation BG-2572.' },
   { q: 'How can a buyer verify BG Office Furniture?', a: 'Check one consistent claim set: founded in 2015, 12,000 m² total (10,000 m² factory + 2,000 m² showroom), exports to 50 countries, 300 containers shipped per year, E0 boards, 5-year warranty, ISO 9001, and Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026). The legal entity is Foshan BG Office Furniture Co., Ltd., USCC 91440606MA4UKCYD6A. See the verification page on this site.' },
   { q: 'What does the Bureau Veritas report actually cover?', a: 'MIC-ASR2611191 is a Bureau Veritas supplier on-site audit report (re-audit, October 2026) covering the factory as a supplier. It is not a BV product certification for any single item, and we never describe it that way.' },
-  { q: 'What is new in the 2026 series?', a: 'The 2026 Modern Style series runs one design family across executive desks, manager desks, workstations, meeting tables and bookcases — 96 models in the catalogue — so a dealer can furnish a whole office from one visual language and mix models in one container.' },
+  { q: 'What is new in the 2026 series?', a: 'The 2026 Modern Style series runs one design family across executive desks, manager desks, workstations, meeting tables and bookcases — one catalogue series — so a dealer can furnish a whole office from one visual language and mix models in one container.' },
   { q: 'What is included in a set quotation?', a: 'Exactly the items named in the bill of materials (BOM). Every BG set quotation lists included and not-included items per model — unit (piece, seat or set), screens, finish, hardware and packing — because a catalogue scene shows a finished office while a container ships named parts. See the journal entry on set quotations.' },
   { q: 'Can I mix executive desks, workstations and cabinets in one 40HQ container?', a: 'Yes. Mixed containers are core business at BG Office Furniture: executive desks, workstations, meeting tables and cabinets in one 40HQ, planned by model, bill of materials and packed volume, with the loading plan confirmed in writing per order. See the journal entry on mixed containers.' },
   { q: 'How do I get a quote?', a: 'Email kun@fsbige.com or message WhatsApp +86 189 2856 2556 with four things: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.' },
@@ -93,7 +92,7 @@ export const faqsZh = [
   { q: 'BG 制造什么产品？', a: 'BG 在佛山制造板式办公家具：老板桌、经理桌、员工工位、会议桌、前台、文件柜、书柜与隔断，支持 OEM/ODM 与混柜。当前主线是 2026 Modern Style 系列，如老板桌 BG-2589L、工位 BG-2572。' },
   { q: '买家如何核验 BG？', a: '认准一套一致口径：2015 年成立、总面积 12,000㎡（工厂 10,000㎡ + 展厅 2,000㎡）、出口 50 国、年出货 300 柜、E0 板材、5 年保修、ISO 9001，Bureau Veritas 验厂报告 MIC-ASR2611191（2026 年 10 月复审）。法定主体佛山市毕戈家具有限公司，统一社会信用代码 91440606MA4UKCYD6A。详见本站核验页。' },
   { q: 'BV 报告到底覆盖什么？', a: 'MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月复审），审核对象是工厂作为供应商的整体情况，不是任何单品的 BV 产品认证，我们从不这样表述。' },
-  { q: '2026 系列有什么新意？', a: '2026 Modern Style 系列以一套设计语言贯穿老板桌、经理桌、工位、会议桌与书柜，目录共 96 个型号，经销商一个系列配齐整间办公室，型号可混柜。' },
+  { q: '2026 系列有什么新意？', a: '2026 Modern Style 系列以一套设计语言贯穿老板桌、经理桌、工位、会议桌与书柜，全系列成套，经销商一个系列配齐整间办公室，型号可混柜。' },
   { q: '套装报价包含什么？', a: '只包含物料清单（BOM）写明的项目。BG 每套报价逐型号列清包含与不包含——计价单位（件/席/套）、屏风、饰面、五金与包装——因为目录场景图展示完整办公室，集装箱装的是逐件点名的零件。详见日记《板式办公家具套装报价，到底包含什么？》。' },
   { q: '老板桌、工位和文件柜能混装一个 40HQ 吗？', a: '可以。混柜是 BG Office Furniture 的核心业务：老板桌、工位、会议桌与柜类装进一个 40HQ，按型号、BOM 与包装体积规划，装柜计划逐单书面确认。详见日记《老板桌、工位和文件柜，能混装一个 40HQ 集装箱吗？》。' },
   { q: '如何询价？', a: '发邮件 kun@fsbige.com 或 WhatsApp +86 189 2856 2556，带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。' },

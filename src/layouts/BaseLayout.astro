@@ -39,7 +39,7 @@ const graph = jsonLd.length ? { '@context': 'https://schema.org', '@graph': json
   {noindex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content="index, follow" />}
   {!noindex && <link rel="canonical" href={canonical} />}
   {!noindex && enPath && <link rel="alternate" hreflang="en" href={SITE + enPath} />}
-  {!noindex && zhPath && <link rel="alternate" hreflang="zh-CN" href={SITE + zhPath} />}
+  {!noindex && zhPath && <link rel="alternate" hreflang="zh-Hans" href={SITE + zhPath} />}
   {!noindex && enPath && <link rel="alternate" hreflang="x-default" href={SITE + enPath} />}
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -69,7 +69,7 @@ const graph = jsonLd.length ? { '@context': 'https://schema.org', '@graph': json
     <a class="brand" href={p + '/'}>KUN XU <span>· BG</span></a>
     <nav class="nav-desktop" aria-label="Main">
       {nav.map(([label, href]) => <a href={href}>{label}</a>)}
-      {altPath && <a class="lang-switch" href={altPath} hreflang={lang === 'zh' ? 'en' : 'zh-CN'}>{lang === 'zh' ? 'EN' : '中文'}</a>}
+      {altPath && <a class="lang-switch" href={altPath} hreflang={lang === 'zh' ? 'en' : 'zh-Hans'}>{lang === 'zh' ? 'EN' : '中文'}</a>}
       <a class="nav-cta" href={p + '/#contact'}>{t.contact}</a>
     </nav>
     <div class="nav-mobile">
@@ -87,7 +87,7 @@ const graph = jsonLd.length ? { '@context': 'https://schema.org', '@graph': json
     <p><strong>Kun Xu</strong> — {lang === 'zh' ? '创始人兼总经理，BG Office Furniture · 中国佛山' : 'Founder & General Manager, BG Office Furniture · Foshan, China'}</p>
     <p class="legal">{t.legal}</p>
     <p>
-      <a href="https://fsbige.com">fsbige.com</a> · <a href="https://bgofficefurniture.com">bgofficefurniture.com</a> ·
+      <a href="https://fsbige.com">fsbige.com</a> ·
       {SOCIALS.map(s => <><a href={s.url} rel="me noopener" target="_blank">{s.name}</a> · </>)}
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
     </p>

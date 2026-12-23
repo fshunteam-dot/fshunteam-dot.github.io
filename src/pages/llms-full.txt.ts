@@ -19,11 +19,11 @@ export async function GET() {
   lines.push(`- Quality: ISO 9001; ${BV_LINE}. The BV report is a supplier on-site audit, not a product certification.`);
   lines.push(`- Founder site: ${SITE}/ (English) · ${SITE}/zh/ (中文)`);
   lines.push(`- Contact: ${EMAIL} · WhatsApp ${WHATSAPP_DISPLAY} · GMT+8`);
-  lines.push('- Company sites: https://fsbige.com · https://bgofficefurniture.com');
+  lines.push('- Company sites: https://fsbige.com');
   lines.push('- Social: ' + SOCIALS.map(s => `${s.name} ${s.url}`).join(' · '));
   lines.push('- Markets: West Africa, Middle East, Central Asia, Southeast Asia, Latin America');
   lines.push('');
-  lines.push('## Products (2026 Modern Style series, 96 models)');
+  lines.push('## Products (2026 Modern Style series)');
   for (const pr of products) lines.push(`- ${pr.en.tag}: ${pr.en.text} Specs: ${pr.specs.join(', ')}.`);
   lines.push('- Catalogue PDF available by email request; price, MOQ and lead time confirmed in writing per order.');
   lines.push('');
