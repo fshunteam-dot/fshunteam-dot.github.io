@@ -1,4 +1,4 @@
-import { SITE, EMAIL, USCC, BV_LINE, SAME_AS, products, faqsEn, faqsZh, type Lang } from './site';
+import { SITE, EMAIL, USCC, BV_LINE, SAME_AS, PERSON_SAME_AS, products, faqsEn, faqsZh, type Lang } from './site';
 
 export const person = (lang: Lang) => ({
   '@type': 'Person', '@id': SITE + '/#kunxu', name: 'Kun Xu', alternateName: '徐坤',
@@ -9,7 +9,7 @@ export const person = (lang: Lang) => ({
     ? '徐坤是 BG Office Furniture（佛山市毕戈家具有限公司）创始人兼总经理，佛山板式办公家具制造商，2015 年成立，正在把传统工厂做成 AI 驱动的出海公司。'
     : 'Kun Xu is the founder and general manager of BG Office Furniture, a Foshan office furniture manufacturer founded in 2015, turning a panel office furniture factory into an AI-driven export company.',
   knowsAbout: ['Panel office furniture manufacturing', 'Office furniture export', 'Factory quality control', 'Mixed-container dealer programmes', 'AI-driven export operations'],
-  sameAs: SAME_AS,
+  sameAs: PERSON_SAME_AS,
 });
 
 export const organization = (lang: Lang) => ({

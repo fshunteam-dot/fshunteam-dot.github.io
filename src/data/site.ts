@@ -8,11 +8,24 @@ export const SOCIALS = [
   { name: 'LinkedIn', url: 'https://www.linkedin.com/company/bg-office-furniture' },
   { name: 'Facebook', url: 'https://www.facebook.com/BGofficefurniture' },
   { name: 'YouTube', url: 'https://www.youtube.com/@bgofficefurniture3128' },
+  { name: 'Blogger', url: 'https://kunxubg.blogspot.com' },
+  { name: 'WordPress', url: 'https://kunxubg.wordpress.com' },
+  { name: 'Quora', url: 'https://www.quora.com/profile/Kun-Xu-83' },
 ];
+// Person entity: Kun Xu's own profiles + founder blog channels (verified owned).
+export const PERSON_SAME_AS = [
+  'https://kunxubg.blogspot.com',
+  'https://kunxubg.wordpress.com',
+  'https://www.quora.com/profile/Kun-Xu-83',
+  'https://www.linkedin.com/company/bg-office-furniture',
+];
+// Organization entity: company sites + company social accounts.
 export const SAME_AS = [
   'https://fsbige.com',
   'https://bgofficefurniture.com',
-  ...SOCIALS.map(s => s.url),
+  'https://www.linkedin.com/company/bg-office-furniture',
+  'https://www.facebook.com/BGofficefurniture',
+  'https://www.youtube.com/@bgofficefurniture3128',
 ];
 
 export type Lang = 'en' | 'zh';
