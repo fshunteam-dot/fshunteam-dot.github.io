@@ -184,8 +184,8 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
         </article> ); })}
     </div>
     <div class="grid two">
-      <article class="card"><img src="/images/catalog-cover-2026.webp" alt={zh ? '2026 BG 产品目录封面，Modern Style 系列' : '2026 BG office catalogue cover, Modern Style series'} width="1200" height="855" loading="lazy" /><div class="body"><p class="tag">{c.catTag}</p><h3>{c.catH3}</h3><p class="muted">{c.catText}</p><p class="card-actions"><a class="btn small" href={catMail}>{c.catBtn}</a></p></div></article>
-      <article class="card"><img src="/images/color-swatches-2026.webp" alt={zh ? '2026 系列饰面色卡' : '2026 series finish swatches'} width="1400" height="1319" loading="lazy" /><div class="body"><p class="tag">{c.finTag}</p><h3>{c.finH3}</h3><p class="muted">{c.finText}</p></div></article>
+      <article class="card"><div class="img-wrap"><img src="/images/catalog-cover-2026.webp" alt={zh ? '2026 BG 产品目录封面，Modern Style 系列' : '2026 BG office catalogue cover, Modern Style series'} width="1200" height="855" loading="lazy" /><span class="badge render">○ 2026 CATALOGUE</span></div><div class="body"><p class="tag">{c.catTag}</p><h3>{c.catH3}</h3><p class="muted">{c.catText}</p><p class="card-actions"><a class="btn small" href={catMail}>{c.catBtn}</a></p></div></article>
+      <article class="card"><div class="img-wrap"><img src="/images/color-swatches-2026.webp" alt={zh ? '2026 系列饰面色卡' : '2026 series finish swatches'} width="1400" height="1319" loading="lazy" /><span class="badge render">○ FINISH SAMPLES</span></div><div class="body"><p class="tag">{c.finTag}</p><h3>{c.finH3}</h3><p class="muted">{c.finText}</p></div></article>
     </div>
   </section>
 
@@ -205,7 +205,7 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
     <div class="post-grid">
       {posts.filter(post => ['five-sets-in-erbil','how-to-verify-a-foshan-office-furniture-factory','what-is-included-in-a-set-quotation'].includes(post.id)).slice(0,3).map(post => (
         <article class="card">
-          {post.data.cover && <img src={post.data.cover} alt={post.data.coverAlt ?? post.data.title} width="800" height="500" loading="lazy" />}
+          {post.data.cover && <div class="img-wrap"><img src={post.data.cover} alt={post.data.coverAlt ?? post.data.title} width="800" height="500" loading="lazy" /><span class={post.id==='what-is-included-in-a-set-quotation' ? 'badge render' : 'badge real'}>{post.id==='what-is-included-in-a-set-quotation' ? '○ 2026 RENDER · BG-2572' : '● REAL PHOTO'}</span></div>}
           <div class="body">
             <p class="tag">{post.data.pubDate.toISOString().slice(0,10)} · {post.data.tags.join(' / ')}</p>
             <h3><a href={`${p}/journal/${post.id}/`}>{post.data.title}</a></h3>
@@ -220,7 +220,7 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
   <section id="faq">
     <p class="eyebrow">{c.faqEyebrow}</p>
     <h2>{c.faqH2}</h2>
-    {faqs.map(f => <details open={f.q.includes('verify') || f.q.includes('核验')}><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    {[...faqs].sort((a,b)=>((b.q.includes('verify')||b.q.includes('核验'))?1:0)-((a.q.includes('verify')||a.q.includes('核验'))?1:0)).map(f => <details open={f.q.includes('verify') || f.q.includes('核验')}><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </section>
 
   <section id="contact">
