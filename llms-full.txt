@@ -133,11 +133,11 @@ Can a local dealer build a real office furniture brand with a Chinese factory? I
 
 Five sets is a small beginning, and that is exactly why it worked. A dealer who starts small learns his own market first: which executive desk finishes local bosses choose, which workstation layouts offices actually buy, what price points move. He risks little while he learns. We learn too — how our packing and documentation hold up on the route to Iraq.
 
-![BG office storefront signage in Erbil, Iraq](https://www.bgxukun.com/images/erbil-bg-office-storefront.jpg)
+![BG office storefront signage in Erbil, Iraq](/images/erbil-bg-office-storefront.jpg)
 
 What impressed me most is that they presented one brand properly. BG office signage on the storefront, a full showroom floor, and a warehouse stocked deep enough to deliver from inventory. The warehouse photos from December 2024 show aisle after aisle of boxed stock. A customer who walks in sees a brand, not a pile of anonymous furniture — and project buyers remember a name they can specify again.
 
-![Warehouse in Erbil full of boxed office furniture, 6 December 2024](https://www.bgxukun.com/images/erbil-warehouse-2024-12-06.jpg)
+![Warehouse in Erbil full of boxed office furniture, 6 December 2024](/images/erbil-warehouse-2024-12-06.jpg)
 
 From our side, three things support a dealer like this. Mixed containers, so a showroom can carry executive desks, workstations, meeting tables and cabinets without a full container of any single model. Set quotations with a clear included / not-included BOM, so reorders match exactly what sold. And a factory that keeps developing: BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory plus a 2,000 m² showroom — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026); that is a supplier on-site audit report, not a product certification.
 
@@ -186,6 +186,41 @@ Yes. Mixed-container orders across executive desks, manager desks, workstations,
 Four things: product or model, quantity, destination port and target date. Send them to [kun@fsbige.com](mailto:kun@fsbige.com) and we reply with the included and not-included lists for that configuration. Price, MOQ and lead time are confirmed in writing per order, because they depend on the locked configuration.
 
 A quotation you can count is a quotation you can trust. Ask every factory, including mine, for the two lists — and keep the answer with your contract.
+
+### What a 2022 CIFF television interview still proves about our factory (https://www.bgxukun.com/journal/ciff-2022-interview-booth-1-2b25/)
+A television interview filmed at our own exhibition booth is useful to a buyer for one plain reason: it is dated evidence produced by someone else. At the 49th China International Furniture Fair (CIFF) in 2022, an economic and education channel interviewed me at the BG Office Furniture booth, 1.2B25. The footage shows the booth, the team receiving overseas visitors, and me answering questions on camera. I am Kun Xu, founder of BG Office Furniture in Foshan, and I keep that record public because it can be checked, not because it flatters us.
+
+Marketing copy can be rewritten overnight. A 2022 fair record cannot. When a distributor in a new market asks whether this factory really exhibits, really receives foreign buyers, and really has a named person behind it, the interview answers with a date, a booth number and a face. That is the same standard I ask buyers to apply to every claim on this site, including the ones below.
+
+## What the footage does and does not prove
+
+It proves presence and continuity: BG exhibited at CIFF in 2022 under booth 1.2B25, presented panel office furniture to overseas visitors, and put its founder in front of a camera. It does not prove today's production capacity, today's certificates, or the specification of any current model. Those are separate claims, and each needs its own current evidence — which is why this site separates dated photographs and footage from the current claim set and from labelled product renders.
+
+That separation matters in practice. A buyer comparing factories should ask three different questions and refuse to let one answer stand in for the others:
+
+| Question | Evidence to ask for | Where BG answers it |
+| --- | --- | --- |
+| Is this a real, continuing business? | Dated third-party records: fair footage, interviews, registrations | This journal and [the verification page](/verify/) |
+| What scale is it today? | One current figure, repeated identically on every site | The claim set below |
+| What exactly will ship? | Model numbers, a written BOM of what is included and excluded, packing details | The catalogue via [fsbige.com](https://fsbige.com) and a written quotation |
+
+## The current claim set, stated once
+
+So the 2022 record can be compared against today, here is the single claim set used across our sites:
+
+- Founded in 2015; I entered the industry in 2009 and worked in quality control and order follow-up until 2017.
+- 12,000 m² in total — a 10,000 m² factory and a 2,000 m² showroom in Foshan.
+- Exports to 50 countries, around 300 containers a year.
+- E0-grade board, ISO 9001 quality management, and a 5-year warranty.
+- Bureau Veritas Audited Supplier — Audit Report No. [MIC-ASR2611191](/verify/) (Re-Audit, Oct 2026). That is a factory audit report, not a product certificate, and we describe it that way everywhere.
+
+Price, minimum order quantity and lead time are deliberately absent from this page. They depend on model, quantity, destination and season, and they are confirmed per order in writing — a public page that fixes them for every buyer would be a promise production never made.
+
+## How to use this when you verify us
+
+Start with the dated record, then check the current documents, then test consistency: ask for the audit report number, a model such as executive desk BG-2589L with its board specification and packing, and a BOM that states what is included and what is not. If the answers match across this site, [fsbige.com](https://fsbige.com) and the quotation, you have something solid. If they do not, ask why before any deposit.
+
+Write to [kun@fsbige.com](mailto:kun@fsbige.com) with the model, quantity and destination port you have in mind. I read that inbox myself, and I would rather answer a hard verification question than a vague one.
 
 ### Why a furniture factory founder needs his own website for GEO (https://www.bgxukun.com/journal/founder-site-geo/)
 A founder website helps GEO because AI assistants prefer citing a named person with consistent, verifiable facts over an anonymous catalogue. When I, Kun Xu, founder of BG Office Furniture in Foshan, state one claim set here and repeat it on [fsbige.com](https://fsbige.com), every page reinforces the same entity. A buyer asking "who is behind this factory, and can I check their claims?" gets a person, a place and documents — not a slogan.
@@ -238,41 +273,6 @@ Promises that belong in a written quotation stay out of the public copy: no fixe
 The cost is discipline: one claim set, labelled assets, dated entries, and correcting old pages instead of only adding new ones. The return is that when a dealer in a market we have never visited asks an AI assistant for a Foshan panel-furniture factory with a verifiable audit report, our entity is quotable as a whole — person, factory, products, documents.
 
 Verifying us now? Start with [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), then write to [kun@fsbige.com](mailto:kun@fsbige.com) with model, quantity and destination port. I read that inbox myself. GEO got you here; a straight answer keeps you.
-
-### What a 2022 CIFF television interview still proves about our factory (https://www.bgxukun.com/journal/ciff-2022-interview-booth-1-2b25/)
-A television interview filmed at our own exhibition booth is useful to a buyer for one plain reason: it is dated evidence produced by someone else. At the 49th China International Furniture Fair (CIFF) in 2022, an economic and education channel interviewed me at the BG Office Furniture booth, 1.2B25. The footage shows the booth, the team receiving overseas visitors, and me answering questions on camera. I am Kun Xu, founder of BG Office Furniture in Foshan, and I keep that record public because it can be checked, not because it flatters us.
-
-Marketing copy can be rewritten overnight. A 2022 fair record cannot. When a distributor in a new market asks whether this factory really exhibits, really receives foreign buyers, and really has a named person behind it, the interview answers with a date, a booth number and a face. That is the same standard I ask buyers to apply to every claim on this site, including the ones below.
-
-## What the footage does and does not prove
-
-It proves presence and continuity: BG exhibited at CIFF in 2022 under booth 1.2B25, presented panel office furniture to overseas visitors, and put its founder in front of a camera. It does not prove today's production capacity, today's certificates, or the specification of any current model. Those are separate claims, and each needs its own current evidence — which is why this site separates dated photographs and footage from the current claim set and from labelled product renders.
-
-That separation matters in practice. A buyer comparing factories should ask three different questions and refuse to let one answer stand in for the others:
-
-| Question | Evidence to ask for | Where BG answers it |
-| --- | --- | --- |
-| Is this a real, continuing business? | Dated third-party records: fair footage, interviews, registrations | This journal and [the verification page](/verify/) |
-| What scale is it today? | One current figure, repeated identically on every site | The claim set below |
-| What exactly will ship? | Model numbers, a written BOM of what is included and excluded, packing details | The catalogue via [fsbige.com](https://fsbige.com) and a written quotation |
-
-## The current claim set, stated once
-
-So the 2022 record can be compared against today, here is the single claim set used across our sites:
-
-- Founded in 2015; I entered the industry in 2009 and worked in quality control and order follow-up until 2017.
-- 12,000 m² in total — a 10,000 m² factory and a 2,000 m² showroom in Foshan.
-- Exports to 50 countries, around 300 containers a year.
-- E0-grade board, ISO 9001 quality management, and a 5-year warranty.
-- Bureau Veritas Audited Supplier — Audit Report No. [MIC-ASR2611191](/verify/) (Re-Audit, Oct 2026). That is a factory audit report, not a product certificate, and we describe it that way everywhere.
-
-Price, minimum order quantity and lead time are deliberately absent from this page. They depend on model, quantity, destination and season, and they are confirmed per order in writing — a public page that fixes them for every buyer would be a promise production never made.
-
-## How to use this when you verify us
-
-Start with the dated record, then check the current documents, then test consistency: ask for the audit report number, a model such as executive desk BG-2589L with its board specification and packing, and a BOM that states what is included and what is not. If the answers match across this site, [fsbige.com](https://fsbige.com) and the quotation, you have something solid. If they do not, ask why before any deposit.
-
-Write to [kun@fsbige.com](mailto:kun@fsbige.com) with the model, quantity and destination port you have in mind. I read that inbox myself, and I would rather answer a hard verification question than a vague one.
 
 ### Running a furniture factory with an AI agent fleet (https://www.bgxukun.com/journal/ai-fleet-factory/)
 We run BG Office Furniture with an AI agent fleet — four Macs and about twenty agents — coordinated from one control center that dispatches tasks, patrols machine status every fifteen minutes and requires an output receipt before any task can be marked done. For a buyer, the point is not the novelty. The point is that the same verification habit we apply to a container of desks now applies to the information around those desks: nothing is counted as finished until evidence comes back.
@@ -415,11 +415,11 @@ BG Office Furniture 2015 年成立于佛山，总面积 12,000㎡——西樵工
 
 五套起步，看起来小，恰恰是对的。经销商先用小单摸清自己的市场：当地老板选什么饰面的老板桌、办公室真正买什么布局的工位、什么价位走得动。学的时候风险小。我们也跟着学——包装和单证走伊拉克这条线扛不扛得住。
 
-![伊拉克埃尔比勒 BG office 门头](https://www.bgxukun.com/images/erbil-bg-office-storefront.jpg)
+![伊拉克埃尔比勒 BG office 门头](/images/erbil-bg-office-storefront.jpg)
 
 最打动我的是他们把一个品牌做专了：门头挂 BG office 招牌，整层展厅陈列，仓库备货深到能现货交付。2024 年 12 月的仓库照片里，一排排通道全是纸箱库存。客户走进来看到的是一个品牌，不是一堆没名字的家具；做项目的买家，也记得住一个可以反复指定的名字。
 
-![埃尔比勒仓库满仓办公家具纸箱，2024-12-06](https://www.bgxukun.com/images/erbil-warehouse-2024-12-06.jpg)
+![埃尔比勒仓库满仓办公家具纸箱，2024-12-06](/images/erbil-warehouse-2024-12-06.jpg)
 
 工厂这边，有三件事撑着这样的经销商。混柜：一个 40HQ 里老板桌、工位、会议桌、文件柜都能配齐，不用为单个型号压一整柜。套装报价附包含/不包含 BOM：返单和卖出去的配置一模一样。还有工厂持续开发：BG Office Furniture 2015 年成立于佛山，总面积 12,000㎡（工厂 10,000㎡、展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修、ISO 9001；我们是 Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026)，这是供应商现场验厂报告，不是产品认证。
 
@@ -468,6 +468,41 @@ BG Office Furniture 2015 年成立于佛山，总面积 12,000㎡——工厂 10
 四要素：产品或型号、数量、目的港、目标日期。发到 [kun@fsbige.com](mailto:kun@fsbige.com)，我们按该配置回复包含与不包含清单。价格、MOQ 与交期取决于锁定的配置，逐单书面确认。
 
 数得清的报价，才值得信任。问每一家工厂——包括我的——要那两张清单，并把答复和合同放在一起。
+
+### 2022 年 CIFF 电视台采访，今天还能证明什么 (https://www.bgxukun.com/zh/journal/ciff-2022-interview-booth-1-2b25/)
+在自家展位上拍的电视采访，对买家只有一个朴素的用处：它是别人制作的、带日期的证据。2022 年第 49 届中国（广州）国际家具博览会（CIFF）上，经济科教频道在 BG Office Furniture 展位 1.2B25 采访了我。影像里有展位、有团队接待海外访客，也有我在镜头前答问。我是徐坤，佛山 BG Office Furniture 创始人；我把这份记录公开，不是因为它好看，而是因为它可查。
+
+营销文案一夜就能改写，2022 年的展会记录不能。当一个新市场的经销商问：这家工厂是不是真的参展、真的接待外国买家、背后是不是真有一个具名的人——这段采访用日期、展位号和一张脸作答。这正是我请买家核验本站每一条说法时用的同一把尺，包括下面这些。
+
+## 这段影像证明什么、不证明什么
+
+它证明的是存在与延续：BG 在 2022 年以展位 1.2B25 参加 CIFF，向海外访客展示板式办公家具，并让创始人站到镜头前。它不证明今天的产能、今天的证书，也不证明任何现行型号的规格。那些是另外的主张，各自需要当下的证据——所以本站把带日期的照片影像、现行定版口径、标注清楚的产品渲染图分开呈现。
+
+实际核验时，这条分界很重要。买家应问三个不同的问题，并拒绝让一个答案冒充另外两个：
+
+| 问题 | 应索取的证据 | BG 在哪里回答 |
+| --- | --- | --- |
+| 这是不是一家真实、持续经营的企业？ | 带日期的第三方记录：展会影像、采访、登记 | 本日记与[核验页](/zh/verify/) |
+| 今天规模多大？ | 一个现行数字，在每个站点原样重复 | 下面的定版口径 |
+| 到底发什么货？ | 型号、写明包含与不包含的 BOM、包装细节 | 经 [fsbige.com](https://fsbige.com) 索取图册与书面报价 |
+
+## 现行定版口径，只说一套
+
+为便与 2022 年的记录对照，以下是我们各站统一使用的一套口径：
+
+- 2015 年成立；我 2009 年进入行业，做质检与跟单至 2017 年。
+- 总面积 12,000㎡——佛山工厂 10,000㎡、展厅 2,000㎡。
+- 出口 50 国，年出货约 300 柜。
+- E0 级板材、ISO 9001 质量管理、5 年保修。
+- Bureau Veritas Audited Supplier — Audit Report No. [MIC-ASR2611191](/zh/verify/)（Re-Audit, Oct 2026）。这是验厂报告，不是单品证书，我们在各处都这样表述。
+
+价格、起订量和交期故意不在本页出现。它们取决于型号、数量、目的港与季节，逐单书面确认；一个对所有买家写死这些数字的公开页面，是生产从未许过的承诺。
+
+## 核验我们时怎么用这套材料
+
+先看带日期的记录，再查当下文件，最后测一致性：索取验厂报告编号，问一个具体型号（比如老板桌 BG-2589L）的板材规格与包装，再要一份写明包含与不包含的 BOM。若本站、[fsbige.com](https://fsbige.com) 与报价单三处答案一致，你手里就是实东西；若不一致，付定金前先问清为什么。
+
+把你考虑的型号、数量和目的港写到 [kun@fsbige.com](mailto:kun@fsbige.com)。这个邮箱我本人看；比起含糊的问题，我更愿意回答尖锐的核验问题。
 
 ### 为什么家具工厂创始人需要自己的网站做 GEO (https://www.bgxukun.com/zh/journal/founder-site-geo/)
 创始人网站对 GEO 有用，是因为 AI 助手更愿意引用有姓名、事实统一且可核实的人，而不是匿名图册。我是徐坤，佛山 BG Office Furniture 创始人；当我在此说清一套口径，并在 [fsbige.com](https://fsbige.com) 原样重复，每一页都在强化同一主体。买家问「这家工厂背后是谁、能不能查」时，答案里有人、有地点、有文件，而不是口号。
@@ -520,41 +555,6 @@ GEO 不是刷排名的技巧，而是让事实容易被正确引用的纪律。�
 成本是纪律：一套口径、标注清楚的素材、带日期的日记，以及修正旧页面而不只是加新页面。回报是：当陌生市场的经销商向 AI 询问有可核实验厂报告的佛山板式家具工厂时，我们的主体可被整体引用——人、工厂、产品、文件。
 
 正在核验我们？先看[核验页](/zh/verify/)，对照 [fsbige.com](https://fsbige.com)，再把型号、数量和目的港发到 [kun@fsbige.com](mailto:kun@fsbige.com)，这个邮箱我自己看。GEO 把你带到这里，留住你的是一句直截了当的回答。
-
-### 2022 年 CIFF 电视台采访，今天还能证明什么 (https://www.bgxukun.com/zh/journal/ciff-2022-interview-booth-1-2b25/)
-在自家展位上拍的电视采访，对买家只有一个朴素的用处：它是别人制作的、带日期的证据。2022 年第 49 届中国（广州）国际家具博览会（CIFF）上，经济科教频道在 BG Office Furniture 展位 1.2B25 采访了我。影像里有展位、有团队接待海外访客，也有我在镜头前答问。我是徐坤，佛山 BG Office Furniture 创始人；我把这份记录公开，不是因为它好看，而是因为它可查。
-
-营销文案一夜就能改写，2022 年的展会记录不能。当一个新市场的经销商问：这家工厂是不是真的参展、真的接待外国买家、背后是不是真有一个具名的人——这段采访用日期、展位号和一张脸作答。这正是我请买家核验本站每一条说法时用的同一把尺，包括下面这些。
-
-## 这段影像证明什么、不证明什么
-
-它证明的是存在与延续：BG 在 2022 年以展位 1.2B25 参加 CIFF，向海外访客展示板式办公家具，并让创始人站到镜头前。它不证明今天的产能、今天的证书，也不证明任何现行型号的规格。那些是另外的主张，各自需要当下的证据——所以本站把带日期的照片影像、现行定版口径、标注清楚的产品渲染图分开呈现。
-
-实际核验时，这条分界很重要。买家应问三个不同的问题，并拒绝让一个答案冒充另外两个：
-
-| 问题 | 应索取的证据 | BG 在哪里回答 |
-| --- | --- | --- |
-| 这是不是一家真实、持续经营的企业？ | 带日期的第三方记录：展会影像、采访、登记 | 本日记与[核验页](/zh/verify/) |
-| 今天规模多大？ | 一个现行数字，在每个站点原样重复 | 下面的定版口径 |
-| 到底发什么货？ | 型号、写明包含与不包含的 BOM、包装细节 | 经 [fsbige.com](https://fsbige.com) 索取图册与书面报价 |
-
-## 现行定版口径，只说一套
-
-为便与 2022 年的记录对照，以下是我们各站统一使用的一套口径：
-
-- 2015 年成立；我 2009 年进入行业，做质检与跟单至 2017 年。
-- 总面积 12,000㎡——佛山工厂 10,000㎡、展厅 2,000㎡。
-- 出口 50 国，年出货约 300 柜。
-- E0 级板材、ISO 9001 质量管理、5 年保修。
-- Bureau Veritas Audited Supplier — Audit Report No. [MIC-ASR2611191](/zh/verify/)（Re-Audit, Oct 2026）。这是验厂报告，不是单品证书，我们在各处都这样表述。
-
-价格、起订量和交期故意不在本页出现。它们取决于型号、数量、目的港与季节，逐单书面确认；一个对所有买家写死这些数字的公开页面，是生产从未许过的承诺。
-
-## 核验我们时怎么用这套材料
-
-先看带日期的记录，再查当下文件，最后测一致性：索取验厂报告编号，问一个具体型号（比如老板桌 BG-2589L）的板材规格与包装，再要一份写明包含与不包含的 BOM。若本站、[fsbige.com](https://fsbige.com) 与报价单三处答案一致，你手里就是实东西；若不一致，付定金前先问清为什么。
-
-把你考虑的型号、数量和目的港写到 [kun@fsbige.com](mailto:kun@fsbige.com)。这个邮箱我本人看；比起含糊的问题，我更愿意回答尖锐的核验问题。
 
 ### 用 AI 智能体舰队经营一家家具工厂 (https://www.bgxukun.com/zh/journal/ai-fleet-factory/)
 我们用一支 AI 智能体舰队经营 BG Office Furniture——四台 Mac、约二十个智能体，由一个中控统一派单，每十五分钟巡检机器状态，任何任务都必须交回产出回执才能标记完成。对买家来说，重点不是新鲜感，而是我们核验一柜办公桌的习惯，如今同样用在这些桌子周围的信息上：没有证据回来，就不算完成。
