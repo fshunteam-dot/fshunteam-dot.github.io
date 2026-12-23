@@ -51,9 +51,9 @@ const c = zh ? {
   conLead: '询盘请带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。',
   fName: '姓名 *', fEmail: '邮箱 *', fModel: '产品 / 型号', fQty: '数量', fPort: '目的港', fDate: '目标日期', fMsg: '留言 *',
   fNamePh: '您的姓名', fEmailPh: 'you@company.com', fModelPh: '如 BG-2589L', fQtyPh: '如 1×40HQ 混柜', fPortPh: '如 Abidjan / Jebel Ali', fMsgPh: '产品、数量、目的港、目标日期，或直接写下您的问题',
-  send: '发送询盘（邮件）', waBtn: 'WhatsApp 直连',
-  formNote: '提交将打开您的邮件客户端并预填询盘内容，发送至 kun@fsbige.com；也可直接 WhatsApp 联系。',
-  formOk: '已为您打开邮件客户端，请确认发送；如未打开，请直接发邮件或 WhatsApp。',
+  send: '发送询盘', waBtn: 'WhatsApp 直连',
+  formNote: '询盘直接发送至 kun@fsbige.com，1个工作日内回复（GMT+8）；也可直接 WhatsApp 联系。',
+  formOk: '询盘已发送，我们将在1个工作日内回复。如未收到回复，请直接发邮件或 WhatsApp。',
   formErr: '请填完带 * 的必填项。',
   cardH3: '直连核验', cardRows: [
     ['邮箱', EMAIL], ['WhatsApp / 电话', WHATSAPP_DISPLAY],
@@ -110,9 +110,9 @@ const c = zh ? {
   conLead: 'Send four things with your inquiry: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.',
   fName: 'Your name *', fEmail: 'Your email *', fModel: 'Product / model', fQty: 'Quantity', fPort: 'Destination port', fDate: 'Target date', fMsg: 'Message *',
   fNamePh: 'Your name', fEmailPh: 'you@company.com', fModelPh: 'e.g. BG-2589L', fQtyPh: 'e.g. 1×40HQ mixed', fPortPh: 'e.g. Abidjan / Jebel Ali', fMsgPh: 'Product, quantity, destination port, target date — or your question',
-  send: 'Send inquiry by email', waBtn: 'WhatsApp direct',
-  formNote: 'Submitting opens your email client with the inquiry pre-filled to kun@fsbige.com; WhatsApp works too.',
-  formOk: 'Your email client should now be open — please confirm sending. If it did not open, email or WhatsApp us directly.',
+  send: 'Send inquiry', waBtn: 'WhatsApp direct',
+  formNote: 'Your inquiry goes straight to kun@fsbige.com — reply within 1 working day (GMT+8). WhatsApp works too.',
+  formOk: 'Inquiry sent — we reply within 1 working day. If you hear nothing, email or WhatsApp us directly.',
   formErr: 'Please complete the required fields marked *.',
   cardH3: 'Direct verification', cardRows: [
     ['Email', EMAIL], ['WhatsApp / phone', WHATSAPP_DISPLAY],
@@ -284,15 +284,35 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
     const d = new FormData(form);
     if (d.get('message')) wa.href = 'https://wa.me/8618928562556?text=' + encodeURIComponent(inquiryText(d));
   });
-  form?.addEventListener('submit', (e) => {
+  form?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const d = new FormData(form);
     if (d.get('company_website')) return;
     if (!d.get('name') || !d.get('email') || !d.get('message')) {
       status.textContent = formErr; status.className = 'form-status err'; return;
     }
-    const subject = encodeURIComponent((zh ? '询盘 ' : 'Inquiry ') + (d.get('model') || '') + ' — bgxukun.com');
-    location.href = 'mailto:kun@fsbige.com?subject=' + subject + '&body=' + encodeURIComponent(inquiryText(d));
-    status.textContent = formOk; status.className = 'form-status ok';
+    const subject = (zh ? '询盘 ' : 'Inquiry ') + (d.get('model') || '') + ' — bgxukun.com';
+    status.textContent = zh ? '发送中…' : 'Sending…'; status.className = 'form-status';
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/kun@fsbige.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          name: d.get('name'), email: d.get('email'), model: d.get('model'),
+          quantity: d.get('quantity'), port: d.get('port'), target_date: d.get('date'),
+          message: d.get('message'), _subject: subject, _template: 'table',
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && String(data.success) === 'true') {
+        status.textContent = formOk; status.className = 'form-status ok'; form.reset(); return;
+      }
+      throw new Error(data.message || 'form endpoint not ready');
+    } catch (err) {
+      // Endpoint pending activation or unreachable: fall back to pre-filled email so no inquiry is lost.
+      location.href = 'mailto:kun@fsbige.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(inquiryText(d));
+      status.textContent = zh ? '已为您打开邮件客户端，请确认发送；如未打开，请直接发邮件或 WhatsApp。' : 'Your email client should now be open — please confirm sending. If it did not open, email or WhatsApp us directly.';
+      status.className = 'form-status ok';
+    }
   });
 </script>
