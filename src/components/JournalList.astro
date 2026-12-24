@@ -3,13 +3,14 @@ import type { Lang } from '../data/site';
 interface Props { lang: Lang; posts: any[] }
 const { lang, posts } = Astro.props;
 const zh = lang === 'zh';
-const p = zh ? '/zh' : '';
+const ru = lang === 'ru';
+const p = lang === 'en' ? '' : '/' + lang;
 ---
 <div class="wrap"><section>
-  <nav class="crumbs" aria-label="Breadcrumb"><a href={p + '/'}>{zh ? '首页' : 'Home'}</a> <span>›</span> <span aria-current="page">{zh ? '日记' : 'Journal'}</span></nav>
-  <p class="eyebrow">{zh ? '日记' : 'Journal'}</p>
-  <h1>{zh ? 'AI 与出海日记' : 'AI & export journal'}</h1>
-  <p class="lead">{zh ? '来自工厂一线的实录：佛山办公家具制造商如何用 AI、实体一致性与真实产品数据赢得出口订单，并让买家逐项核验。' : 'Field notes from the factory floor: how a Foshan office furniture manufacturer uses AI, entity consistency and real product data to win export orders — written so buyers can verify every claim.'}</p>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href={p + '/'}>{zh ? '首页' : ru ? 'Главная' : 'Home'}</a> <span>›</span> <span aria-current="page">{zh ? '日记' : ru ? 'Дневник' : 'Journal'}</span></nav>
+  <p class="eyebrow">{zh ? '日记' : ru ? 'Дневник' : 'Journal'}</p>
+  <h1>{zh ? 'AI 与出海日记' : ru ? 'Дневник ИИ и экспорта' : 'AI & export journal'}</h1>
+  <p class="lead">{zh ? '来自工厂一线的实录：佛山办公家具制造商如何用 AI、实体一致性与真实产品数据赢得出口订单，并让买家逐项核验。' : ru ? 'Записи с производства: как производитель офисной мебели из Фошаня использует ИИ, последовательность сущности и реальные данные о продукции, чтобы выигрывать экспортные заказы, — написано так, чтобы покупатели могли проверить каждое утверждение.' : 'Field notes from the factory floor: how a Foshan office furniture manufacturer uses AI, entity consistency and real product data to win export orders — written so buyers can verify every claim.'}</p>
   <div class="post-grid">
     {posts.map(post => (
       <article class="card">

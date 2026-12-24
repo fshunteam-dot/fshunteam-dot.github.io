@@ -1,9 +1,10 @@
 import { getCollection } from 'astro:content';
-import { SITE, EMAIL, WHATSAPP_DISPLAY, USCC, BV_LINE, SOCIALS, products, faqsEn, faqsZh } from '../data/site';
+import { SITE, EMAIL, WHATSAPP_DISPLAY, USCC, BV_LINE, SOCIALS, products, faqsEn, faqsZh, faqsRu } from '../data/site';
 
 export async function GET() {
   const en = (await getCollection('journal')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
   const zh = (await getCollection('journalZh')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  const ru = (await getCollection('journalRu')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
   const lines: string[] = [];
   lines.push('# Kun Xu — Founder of BG Office Furniture (full text)');
   lines.push('');
@@ -17,7 +18,8 @@ export async function GET() {
   lines.push('- Exports: 50 countries; 300 containers shipped per year');
   lines.push('- Materials & warranty: E0 boards; 5-year warranty');
   lines.push(`- Quality: ISO 9001; ${BV_LINE}. The BV report is a supplier on-site audit, not a product certification.`);
-  lines.push(`- Founder site: ${SITE}/ (English) · ${SITE}/zh/ (中文)`);
+  lines.push(`- Founder site: ${SITE}/ (English) · ${SITE}/zh/ (中文) · ${SITE}/ru/ (Русский)`);
+  lines.push('- Русская версия: Kun Xu — основатель и генеральный директор BG Office Furniture, производителя корпусной офисной мебели из Фошаня, основанного в 2015 году, 12 000 м², экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет, ISO 9001.');
   lines.push(`- Contact: ${EMAIL} · WhatsApp ${WHATSAPP_DISPLAY} · GMT+8`);
   lines.push('- Company sites: https://fsbige.com');
   lines.push('- Social: ' + SOCIALS.map(s => `${s.name} ${s.url}`).join(' · '));
@@ -31,6 +33,8 @@ export async function GET() {
   for (const f of faqsEn) lines.push(`### ${f.q}\n${f.a}\n`);
   lines.push('## 常见问题（中文）');
   for (const f of faqsZh) lines.push(`### ${f.q}\n${f.a}\n`);
+  lines.push('## Вопросы покупателей (Русский)');
+  for (const f of faqsRu) lines.push(`### ${f.q}\n${f.a}\n`);
   lines.push('## Journal (English, full text)');
   for (const post of en) {
     lines.push(`### ${post.data.title} (${SITE}/journal/${post.id}/)`);
@@ -40,6 +44,12 @@ export async function GET() {
   lines.push('## 日记（中文全文）');
   for (const post of zh) {
     lines.push(`### ${post.data.title} (${SITE}/zh/journal/${post.id}/)`);
+    lines.push(post.body ?? '');
+    lines.push('');
+  }
+  lines.push('## Дневник (Русский, полный текст)');
+  for (const post of ru) {
+    lines.push(`### ${post.data.title} (${SITE}/ru/journal/${post.id}/)`);
     lines.push(post.body ?? '');
     lines.push('');
   }

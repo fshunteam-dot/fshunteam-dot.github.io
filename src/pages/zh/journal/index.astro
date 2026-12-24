@@ -12,7 +12,7 @@ const jsonLd = [
   breadcrumb([{ name: '首页', path: '/zh/' }, { name: '日记', path: '/zh/journal/' }]),
 ];
 ---
-<BaseLayout lang="zh" path="/zh/journal/" altPath="/journal/" jsonLd={jsonLd}
+<BaseLayout lang="zh" path="/zh/journal/" altPaths={{ en: '/journal/', zh: '/zh/journal/', ru: '/ru/journal/' }} jsonLd={jsonLd}
   title="AI 与出海日记 — 徐坤，BG Office Furniture 创始人"
   description="来自工厂一线的实录：AI 驱动家具出口、买家核验方法与佛山办公家具工厂经营，作者徐坤，BG Office Furniture 创始人。">
   <JournalList lang="zh" posts={posts} />

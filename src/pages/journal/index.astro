@@ -12,7 +12,7 @@ const jsonLd = [
   breadcrumb([{ name: 'Home', path: '/' }, { name: 'Journal', path: '/journal/' }]),
 ];
 ---
-<BaseLayout lang="en" path="/journal/" altPath="/zh/journal/" jsonLd={jsonLd}
+<BaseLayout lang="en" path="/journal/" altPaths={{ en: '/journal/', zh: '/zh/journal/', ru: '/ru/journal/' }} jsonLd={jsonLd}
   title="Journal — Kun Xu, BG Office Furniture Founder"
   description="Field notes on AI-driven furniture export, buyer verification and running a Foshan office furniture factory, by Kun Xu, founder of BG Office Furniture.">
   <JournalList lang="en" posts={posts} />

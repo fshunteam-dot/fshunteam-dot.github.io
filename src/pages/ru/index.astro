@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HomePage from '../../components/HomePage.astro';
+import { homeGraph } from '../../data/schema';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('journalRu')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+---
+<BaseLayout lang="ru" path="/ru/" altPaths={{ en: '/', zh: '/zh/', ru: '/ru/' }} ogType="profile" jsonLd={homeGraph('ru')}
+  title="Kun Xu — основатель BG Office Furniture | Фабрика корпусной офисной мебели в Фошане"
+  description="Официальная сущность основателя Foshan BG Office Furniture Co., Ltd. (USCC: 91440606MA4UKCYD6A). Фабрика и шоурум корпусной офисной мебели в Фошане площадью 12 000 м², ISO 9001, Bureau Veritas Audited Supplier MIC-ASR2611191. OEM/ODM и смешанные контейнеры для Казахстана и Узбекистана.">
+  <HomePage lang="ru" posts={posts} />
+</BaseLayout>

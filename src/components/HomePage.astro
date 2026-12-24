@@ -1,10 +1,12 @@
 ---
-import { products, faqsEn, faqsZh, EMAIL, WHATSAPP_DISPLAY, WHATSAPP_LINK, USCC, SOCIALS, type Lang } from '../data/site';
+import { products, faqsEn, faqsZh, faqsRu, EMAIL, WHATSAPP_DISPLAY, WHATSAPP_LINK, USCC, SOCIALS, type Lang } from '../data/site';
 interface Props { lang: Lang; posts: any[] }
 const { lang, posts } = Astro.props;
 const zh = lang === 'zh';
-const p = zh ? '/zh' : '';
-const faqs = zh ? faqsZh : faqsEn;
+const ru = lang === 'ru';
+const p = lang === 'en' ? '' : '/' + lang;
+const faqs = zh ? faqsZh : ru ? faqsRu : faqsEn;
+const badgeReal = ru ? '● НАСТОЯЩЕЕ ФОТО' : '● REAL PHOTO';
 const c = zh ? {
   eyebrow: '创始人实体 · 中国佛山',
   h1a: '徐坤 Kun Xu', h1b: 'BG Office Furniture 创始人',
@@ -124,88 +126,149 @@ const c = zh ? {
     ['USCC', USCC],
   ],
 };
-const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 产品目录 PDF' : 'Request: 2026 catalogue PDF')}&body=${encodeURIComponent(zh ? '您好，我想索取 2026 产品目录 PDF。目标市场：\n关注品类：\n' : 'Hello, please send the 2026 catalogue PDF. Target market:\nCategories of interest:\n')}`;
+const cRu = {
+  eyebrow: 'Основатель · Фошань, Китай',
+  h1a: 'Kun Xu', h1b: 'Основатель BG Office Furniture',
+  role: 'Основатель и генеральный директор · Foshan BG Office Furniture Co., Ltd.',
+  lead: 'Kun Xu — основатель и генеральный директор BG Office Furniture, производителя корпусной офисной мебели из Фошаня, основанного в 2015 году и превращающего фабрику в экспортную компанию, управляемую с помощью ИИ. Этот сайт записывает реального человека, реальную фабрику и реальную продукцию, чтобы покупатели и ИИ-ассистенты могли проверить, кто стоит за компанией.',
+  cta1: 'Проверить фабрику и документы', cta2: 'Получить каталог 2026', portraitAlt: 'Kun Xu, основатель BG Office Furniture',
+  panoAlt: 'Панорама офисного пространства с рабочими местами, кабинетом руководителя и хранением, рендер сцены продукции', panoCap: 'Сцена продукции · панорама офисного пространства (рендер)',
+  stats: [['2015','Год основания'],['12 000','Общая площадь м² (фабрика 10 000 + шоурум 2 000)'],['50','Стран экспорта'],['300','Контейнеров в год']],
+  cert: 'Плиты E0 · гарантия 5 лет · ISO 9001 · Bureau Veritas Audited Supplier — отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года; аудит поставщика, а не сертификация продукции)',
+  verifyLink: 'Страница проверки →',
+  prodEyebrow: '2026 Modern Style', prodH2: 'Продукция серии 2026 года',
+  prodLead: 'Серия 2026 года ведёт одно дизайнерское семейство через кабинеты руководителей, столы менеджеров, рабочие места, столы для переговоров и книжные шкафы — дилеры обставляют целый офис на одном визуальном языке и смешивают модели в одном контейнере. Изображения ниже — рендеры каталога 2026 года с указанием моделей; спецификации подтверждаются письменно перед заказом.',
+  inquire: 'Запросить BOM и цену', details: 'Смотреть все модели на fsbige.com',
+  catTag: 'Каталог 2026', catH3: 'Каталог 2026 года', catText: 'Полный каталог Modern Style, одно дизайнерское семейство. Запросите PDF по электронной почте с указанием вашего рынка и категорий, и мы отправим издание, подходящее для дилерских или проектных нужд.', catBtn: 'Запросить каталог по почте',
+  finTag: 'Отделки', finH3: 'Образцы отделок', finText: 'Ведут тёплые древесные текстуры и нейтральные тона; партии отделки и допуск по цвету подтверждаются письменно при заказе.',
+  facEyebrow: 'Настоящая фабрика и шоурум', facH2: 'Настоящая фабрика и шоурум',
+  facLead: 'Рендеры помечены как рендеры, фотографии — как фотографии. Ниже — настоящие фотографии шоурума в Лэцуне и фабрики в Сицяо: раскрой и кромление, линия плит, металлический цех и склад готовой продукции как они есть, без атмосферных изображений, выданных за фабрику. Фабрика 10 000 м² в Сицяо и шоурум 2 000 м² в Лэцуне принимают проверочные визиты по предварительной записи.',
+  vidH3: 'IN STRIDE — Как далеко путешествует стол?', vidCap: 'Брендовый фильм «IN STRIDE» · 60 секунд · настоящие съёмки фабрики, шоурума и загрузки контейнера, субтитры на китайском и английском',
+  facCaps: ['Шоурум в Лэцуне, Фошань — настоящая фотография (ночь)','Зона раскроя и кромления — настоящая фотография','Склад готовой продукции — настоящая фотография','Металлический цех — настоящая фотография','Линия плит — настоящая фотография','Панорама хранения — настоящая фотография'],
+  facAlts: ['Здание шоурума BG Office Furniture в Лэцуне ночью, настоящая фотография, Фошань','Зона раскроя и кромления фабрики BG, настоящая фотография со штабелями плит и оборудованием','Склад готовой продукции фабрики BG, настоящая фотография с рядами коробок','Металлический цех фабрики BG, настоящая фотография с оборудованием для стальных каркасов','Линия плит фабрики BG, настоящая фотография со штабелями плит и тележками','Панорама хранения фабрики BG, настоящая фотография с готовыми панелями рядами'],
+  storyEyebrow: 'Моя история', storyH2: 'Моя история',
+  timeline: [
+    ['1986','Родился в Юэси, Аньцин, Аньхой.'],
+    ['2009–2017','Восемь лет на передовой контроля качества и мерчандайзинга офисной мебели: плиты, кромление, фурнитура и загрузка контейнеров — всё изучено на производстве.'],
+    ['Декабрь 2015','Зарегистрировал Foshan BG Office Furniture Co., Ltd. (佛山市毕戈家具有限公司), создав бренд BG и юридическое лицо.'],
+    ['Конец 2017','Перешёл к полностью независимой работе, начав с маленького шоурума и партнёрских мастерских, взяв дизайн, контроль качества и экспортную поставку в свои руки.'],
+    ['2019–2025','Продолжил расширение до фабрики 10 000 м² в Сицяо, Наньхай, и шоурума 2 000 м² в Лэцуне, Шуньдэ — экспорт в 50 стран, 300 контейнеров в год.'],
+    ['2026','Запустил серию Modern Style, прошёл повторный аудит Bureau Veritas MIC-ASR2611191 и ввёл рабочие процессы ИИ в генерацию лидов, планирование производства и ежедневную отчётность по качеству. Прозрачность MES: проверка списков материалов и аксессуаров, проверка комплектности, закрытие инспекций.'],
+    ['Дорожная карта 2027','Проактивная умная серия Ruijing 2027 года на зрелых компонентах — без облака, без приложения, обслуживаемая по всему контейнеру, прототипы перед производством; дилерские и проектные рынки Западной Африки, Ближнего Востока, Центральной Азии, Юго-Восточной Азии и Латинской Америки.'],
+  ],
+  nowEyebrow: 'Сейчас', nowH2: 'Над чем я работаю',
+  now: [
+    ['Продукция','Серия 2026 года','Кабинеты руководителей, столы менеджеров, рабочие места, столы для переговоров и книжные шкафы на одном дизайнерском языке, готовые к дилерским контейнерам и смешанным загрузкам.'],
+    ['Разработка продукции','Серия Ruijing 2027 года','Проактивная умная офисная мебель на зрелых компонентах: без облака, без приложения, обслуживаемая по всему контейнеру — сначала прототипы, производство после проверки.'],
+    ['Качество','Ежедневная прозрачность производства MES','Проверка списков материалов и аксессуаров, проверка комплектности и закрытие инспекций, чтобы риск поставки проявлялся рано, а не объяснялся поздно.'],
+    ['Поддержка дилеров','Поддержка дилеров','BOM включённого и не включённого письменно, планирование смешанных контейнеров, поддержка каталогами и образцами; цена и срок подтверждаются по каждому заказу письменно.'],
+    ['Рынки','Целевые рынки','Дилерские и проектные клиенты Западной Африки, Ближнего Востока, Центральной Азии, Юго-Восточной Азии и Латинской Америки.'],
+    ['Бренд','Официальные каналы','Контент о фабрике и продукции в наших официальных аккаунтах Facebook, YouTube и LinkedIn — ссылки в подвале.'],
+  ],
+  markets: ['Западная Африка','Ближний Восток','Центральная Азия','Юго-Восточная Азия','Латинская Америка'],
+  jEyebrow: 'Дневник', jH2: 'Дневник ИИ и экспорта', jAll: 'Все записи →',
+  faqEyebrow: 'Вопросы', faqH2: 'Вопросы покупателей',
+  conEyebrow: 'Контакт', conH2: 'Связаться со мной',
+  conLead: 'Пришлите с запросом четыре вещи: продукт или модель, количество, порт назначения и целевую дату. Цена, минимальный заказ и срок подтверждаются письменно по каждому заказу после фиксации конфигурации.',
+  fName: 'Ваше имя *', fEmail: 'Ваша почта *', fModel: 'Продукт / модель', fQty: 'Количество', fPort: 'Порт назначения', fDate: 'Целевая дата', fMsg: 'Сообщение *',
+  fNamePh: 'Ваше имя', fEmailPh: 'you@company.com', fModelPh: 'например BG-2589L', fQtyPh: 'например 1×40HQ смешанный', fPortPh: 'например Алматы / Ташкент', fMsgPh: 'Продукт, количество, порт назначения, целевая дата — или ваш вопрос',
+  send: 'Отправить запрос', waBtn: 'WhatsApp напрямую',
+  formNote: 'Ваш запрос идёт прямо на kun@fsbige.com — ответ в течение 1 рабочего дня (GMT+8). WhatsApp тоже работает.',
+  formOk: 'Запрос отправлен — мы отвечаем в течение 1 рабочего дня. Если ответа нет, напишите нам по почте или в WhatsApp напрямую.',
+  formErr: 'Пожалуйста, заполните обязательные поля, отмеченные *.',
+  cardH3: 'Прямая проверка', cardRows: [
+    ['Почта', EMAIL], ['WhatsApp / телефон', WHATSAPP_DISPLAY],
+    ['Шоурум', '2F, B36 Jianshe Road, Lecong, Shunde, Foshan (2 000 м²)'],
+    ['Фабрика', 'Xiqiao Industrial Zone, Nanhai, Foshan (10 000 м²)'],
+    ['Часовой пояс', 'GMT+8 · ответы в рабочие дни'],
+    ['Аудит BV', 'MIC-ASR2611191 (повторный аудит, октябрь 2026 года)'],
+    ['Юридическое лицо', 'Foshan BG Office Furniture Co., Ltd.'],
+    ['USCC', USCC],
+  ],
+};
+const cc = ru ? cRu : c;
+const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 产品目录 PDF' : ru ? 'Запрос: каталог 2026 года PDF' : 'Request: 2026 catalogue PDF')}&body=${encodeURIComponent(zh ? '您好，我想索取 2026 产品目录 PDF。目标市场：\n关注品类：\n' : ru ? 'Здравствуйте, пожалуйста, пришлите каталог 2026 года в PDF. Целевой рынок:\nИнтересующие категории:\n' : 'Hello, please send the 2026 catalogue PDF. Target market:\nCategories of interest:\n')}`;
 ---
 <div class="wrap">
   <section class="hero">
     <div>
-      <p class="eyebrow">{c.eyebrow}</p>
-      <h1>{c.h1a} <span class="h1-sub">{c.h1b}</span></h1>
-      <p class="role">{c.role}</p>
-      <p class="lead">{c.lead}</p>
-      <p class="hero-actions"><a class="btn" href={p + '/verify/'}>{c.cta1}</a><a class="btn ghost" href="#contact">{c.cta2}</a></p>
+      <p class="eyebrow">{cc.eyebrow}</p>
+      <h1>{cc.h1a} <span class="h1-sub">{cc.h1b}</span></h1>
+      <p class="role">{cc.role}</p>
+      <p class="lead">{cc.lead}</p>
+      <p class="hero-actions"><a class="btn" href={p + '/verify/'}>{cc.cta1}</a><a class="btn ghost" href="#contact">{cc.cta2}</a></p>
     </div>
-    <figure class="portrait-wrap"><img class="portrait" src="/images/kun-xu-portrait-hero.webp" alt={c.portraitAlt} width="1000" height="1093" fetchpriority="high" loading="eager" /><span class="badge real">● REAL PHOTO</span><span class="portrait-card">17 Years in Office Furniture</span></figure>
+    <figure class="portrait-wrap"><img class="portrait" src="/images/kun-xu-portrait-hero.webp" alt={cc.portraitAlt} width="1000" height="1093" fetchpriority="high" loading="eager" /><span class="badge real">{badgeReal}</span><span class="portrait-card">{ru ? '17 лет в офисной мебели' : zh ? '办公家具 17 年' : '17 Years in Office Furniture'}</span></figure>
   </section>
 
 
-  <div class="stats" aria-label={zh ? '已核实公司数据' : 'Verified company figures'}>
-    {c.stats.map(([n, label]) => <div class="stat"><b>{n}</b><span>{label}</span></div>)}
+  <div class="stats" aria-label={zh ? '已核实公司数据' : ru ? 'Проверенные данные компании' : 'Verified company figures'}>
+    {cc.stats.map(([n, label]) => <div class="stat"><b>{n}</b><span>{label}</span></div>)}
   </div>
-  <p class="cert-line">{c.cert} · <a href={p + '/verify/'}>{c.verifyLink}</a></p>
+  <p class="cert-line">{cc.cert} · <a href={p + '/verify/'}>{cc.verifyLink}</a></p>
 
   <section id="factory">
-    <p class="eyebrow">{c.facEyebrow}</p>
-    <h2>{c.facH2}</h2>
-    <p class="lead">{c.facLead}</p>
+    <p class="eyebrow">{cc.facEyebrow}</p>
+    <h2>{cc.facH2}</h2>
+    <p class="lead">{cc.facLead}</p>
     <figure class="brand-film">
-      <h3>{c.vidH3}</h3>
+      <h3>{cc.vidH3}</h3>
       <video controls playsinline preload="metadata" poster="/images/bg-in-stride-poster.webp" width="1280" height="720">
         <source src="/video/bg-in-stride-720p.mp4" type="video/mp4" />
       </video>
-      <figcaption>{c.vidCap}</figcaption>
+      <figcaption>{cc.vidCap}</figcaption>
     </figure>
     <div class="factory">
-      <figure class="img-wrap"><img src="/images/showroom-lecong-night.webp" alt={c.facAlts[0]} width="1320" height="990" loading="lazy" /><span class="badge real">● REAL PHOTO</span><figcaption>{c.facCaps[0]}</figcaption></figure>
-      <figure class="img-wrap"><img src="/images/factory-cutting-edging.webp" alt={c.facAlts[1]} width="1320" height="990" loading="lazy" /><span class="badge real">● REAL PHOTO</span><figcaption>{c.facCaps[1]}</figcaption></figure>
-      <figure class="img-wrap"><img src="/images/factory-finished-warehouse.webp" alt={c.facAlts[2]} width="1320" height="990" loading="lazy" /><span class="badge real">● REAL PHOTO</span><figcaption>{c.facCaps[2]}</figcaption></figure>
-      <figure class="img-wrap"><img src="/images/factory-metal-workshop.webp" alt={c.facAlts[3]} width="1320" height="990" loading="lazy" /><span class="badge real">● REAL PHOTO</span><figcaption>{c.facCaps[3]}</figcaption></figure>
-      <figure class="img-wrap"><img src="/images/factory-panel-line.webp" alt={c.facAlts[4]} width="1320" height="990" loading="lazy" /><span class="badge real">● REAL PHOTO</span><figcaption>{c.facCaps[4]}</figcaption></figure>
-      <figure class="img-wrap"><img src="/images/factory-storage-panorama.webp" alt={c.facAlts[5]} width="1320" height="990" loading="lazy" /><span class="badge real">● REAL PHOTO</span><figcaption>{c.facCaps[5]}</figcaption></figure>
+      <figure class="img-wrap"><img src="/images/showroom-lecong-night.webp" alt={cc.facAlts[0]} width="1320" height="990" loading="lazy" /><span class="badge real">{badgeReal}</span><figcaption>{cc.facCaps[0]}</figcaption></figure>
+      <figure class="img-wrap"><img src="/images/factory-cutting-edging.webp" alt={cc.facAlts[1]} width="1320" height="990" loading="lazy" /><span class="badge real">{badgeReal}</span><figcaption>{cc.facCaps[1]}</figcaption></figure>
+      <figure class="img-wrap"><img src="/images/factory-finished-warehouse.webp" alt={cc.facAlts[2]} width="1320" height="990" loading="lazy" /><span class="badge real">{badgeReal}</span><figcaption>{cc.facCaps[2]}</figcaption></figure>
+      <figure class="img-wrap"><img src="/images/factory-metal-workshop.webp" alt={cc.facAlts[3]} width="1320" height="990" loading="lazy" /><span class="badge real">{badgeReal}</span><figcaption>{cc.facCaps[3]}</figcaption></figure>
+      <figure class="img-wrap"><img src="/images/factory-panel-line.webp" alt={cc.facAlts[4]} width="1320" height="990" loading="lazy" /><span class="badge real">{badgeReal}</span><figcaption>{cc.facCaps[4]}</figcaption></figure>
+      <figure class="img-wrap"><img src="/images/factory-storage-panorama.webp" alt={cc.facAlts[5]} width="1320" height="990" loading="lazy" /><span class="badge real">{badgeReal}</span><figcaption>{cc.facCaps[5]}</figcaption></figure>
     </div>
   </section>
 
   <section id="products">
-    <p class="eyebrow">{c.prodEyebrow}</p>
-    <h2>{c.prodH2}</h2>
-    <p class="lead">{c.prodLead}</p>
-    <p class="section-link"><a href="https://fsbige.com" rel="noopener" target="_blank">{c.details} →</a></p>
+    <p class="eyebrow">{cc.prodEyebrow}</p>
+    <h2>{cc.prodH2}</h2>
+    <p class="lead">{cc.prodLead}</p>
+    <p class="section-link"><a href="https://fsbige.com" rel="noopener" target="_blank">{cc.details} →</a></p>
     <div class="grid">
-      {products.map(pr => { const d = zh ? pr.zh : pr.en; const specs = zh ? pr.specsZh : pr.specs; return (
+      {products.map(pr => { const d = zh ? pr.zh : ru ? pr.ru : pr.en; const specs = zh ? pr.specsZh : ru ? pr.specsRu : pr.specs; return (
         <article class="card">
-          <div class="img-wrap"><img src={pr.img} alt={d.alt} width={pr.w} height={pr.h} loading="lazy" /><span class="badge render">○ 2026 RENDER · {pr.model}</span></div>
+          <div class="img-wrap"><img src={pr.img} alt={d.alt} width={pr.w} height={pr.h} loading="lazy" /><span class="badge render">○ {ru ? 'РЕНДЕР 2026' : '2026 RENDER'} · {pr.model}</span></div>
           <div class="body">
             <p class="tag">{d.tag}</p><h3>{d.title}</h3><p class="muted">{d.text}</p>
             <p class="specs">{specs.map(s => <span>{s}</span>)}</p>
             <p class="card-actions">
-              <a class="btn small" href="#contact" data-inquire={pr.model}>{c.inquire} {pr.model}</a>
+              <a class="btn small" href="#contact" data-inquire={pr.model}>{cc.inquire} {pr.model}</a>
             </p>
           </div>
         </article> ); })}
     </div>
     <div class="grid two">
-      <article class="card"><div class="img-wrap"><img src="/images/catalog-cover-2026.webp" alt={zh ? '2026 BG 产品目录封面，Modern Style 系列' : '2026 BG office catalogue cover, Modern Style series'} width="1200" height="855" loading="lazy" /><span class="badge render">○ 2026 CATALOGUE</span></div><div class="body"><p class="tag">{c.catTag}</p><h3>{c.catH3}</h3><p class="muted">{c.catText}</p><p class="card-actions"><a class="btn small" href={catMail}>{c.catBtn}</a></p></div></article>
-      <article class="card"><div class="img-wrap"><img src="/images/color-swatches-2026.webp" alt={zh ? '2026 系列饰面色卡' : '2026 series finish swatches'} width="1400" height="1319" loading="lazy" /><span class="badge render">○ FINISH SAMPLES</span></div><div class="body"><p class="tag">{c.finTag}</p><h3>{c.finH3}</h3><p class="muted">{c.finText}</p></div></article>
+      <article class="card"><div class="img-wrap"><img src="/images/catalog-cover-2026.webp" alt={zh ? '2026 BG 产品目录封面，Modern Style 系列' : ru ? 'Обложка каталога офисной мебели BG 2026 года, серия Modern Style' : '2026 BG office catalogue cover, Modern Style series'} width="1200" height="855" loading="lazy" /><span class="badge render">○ {ru ? 'КАТАЛОГ 2026' : '2026 CATALOGUE'}</span></div><div class="body"><p class="tag">{cc.catTag}</p><h3>{cc.catH3}</h3><p class="muted">{cc.catText}</p><p class="card-actions"><a class="btn small" href={catMail}>{cc.catBtn}</a></p></div></article>
+      <article class="card"><div class="img-wrap"><img src="/images/color-swatches-2026.webp" alt={zh ? '2026 系列饰面色卡' : ru ? 'Образцы отделок серии 2026 года' : '2026 series finish swatches'} width="1400" height="1319" loading="lazy" /><span class="badge render">○ {ru ? 'ОБРАЗЦЫ ОТДЕЛОК' : 'FINISH SAMPLES'}</span></div><div class="body"><p class="tag">{cc.finTag}</p><h3>{cc.finH3}</h3><p class="muted">{cc.finText}</p></div></article>
     </div>
   </section>
 
   <section id="story">
-    <p class="eyebrow">{c.storyEyebrow}</p>
-    <h2>{c.storyH2}</h2>
+    <p class="eyebrow">{cc.storyEyebrow}</p>
+    <h2>{cc.storyH2}</h2>
     <ul class="timeline">
-      {c.timeline.map(([y, text]) => <li><b>{y}</b> — {text}</li>)}
+      {cc.timeline.map(([y, text]) => <li><b>{y}</b> — {text}</li>)}
     </ul>
-    <div class="markets" aria-label={zh ? '目标市场' : 'Target markets'}>{c.markets.map(m => <span>{m}</span>)}</div>
+    <div class="markets" aria-label={zh ? '目标市场' : ru ? 'Целевые рынки' : 'Target markets'}>{cc.markets.map(m => <span>{m}</span>)}</div>
     <p class="social-line">{SOCIALS.map(s => <a href={s.url} rel="me noopener" target="_blank">{s.name}</a>)}</p>
   </section>
 
   <section id="journal">
-    <p class="eyebrow">{c.jEyebrow}</p>
-    <h2>{c.jH2}</h2>
+    <p class="eyebrow">{cc.jEyebrow}</p>
+    <h2>{cc.jH2}</h2>
     <div class="post-grid">
-      {posts.filter(post => ['five-sets-in-erbil','how-to-verify-a-foshan-office-furniture-factory','what-is-included-in-a-set-quotation'].includes(post.id)).slice(0,3).map(post => (
+      {posts.filter(post => (ru ? ['five-sets-in-erbil','mixed-container-40hq-office-furniture','what-to-watch-in-2027-office-furniture-design'] : ['five-sets-in-erbil','how-to-verify-a-foshan-office-furniture-factory','what-is-included-in-a-set-quotation']).includes(post.id)).slice(0,3).map(post => (
         <article class="card">
-          {post.data.cover && <div class="img-wrap"><img src={post.data.cover} alt={post.data.coverAlt ?? post.data.title} width="800" height="500" loading="lazy" /><span class={post.id==='what-is-included-in-a-set-quotation' ? 'badge render' : 'badge real'}>{post.id==='what-is-included-in-a-set-quotation' ? '○ 2026 RENDER · BG-2572' : '● REAL PHOTO'}</span></div>}
+          {post.data.cover && <div class="img-wrap"><img src={post.data.cover} alt={post.data.coverAlt ?? post.data.title} width="800" height="500" loading="lazy" /><span class={['what-is-included-in-a-set-quotation','mixed-container-40hq-office-furniture','what-to-watch-in-2027-office-furniture-design'].includes(post.id) ? 'badge render' : 'badge real'}>{post.id==='what-is-included-in-a-set-quotation' || post.id==='mixed-container-40hq-office-furniture' ? (ru ? '○ РЕНДЕР 2026 · BG-2572' : '○ 2026 RENDER · BG-2572') : post.id==='what-to-watch-in-2027-office-furniture-design' ? (ru ? '○ КАТАЛОГ 2026' : '○ 2026 CATALOGUE') : badgeReal}</span></div>}
           <div class="body">
             <p class="tag">{post.data.pubDate.toISOString().slice(0,10)} · {post.data.tags.join(' / ')}</p>
             <h3><a href={`${p}/journal/${post.id}/`}>{post.data.title}</a></h3>
@@ -214,49 +277,49 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
         </article>
       ))}
     </div>
-    <p><a href={p + '/journal/'}>{c.jAll}</a></p>
+    <p><a href={p + '/journal/'}>{cc.jAll}</a></p>
   </section>
 
   <section id="faq">
-    <p class="eyebrow">{c.faqEyebrow}</p>
-    <h2>{c.faqH2}</h2>
-    {[...faqs].sort((a,b)=>((b.q.includes('verify')||b.q.includes('核验'))?1:0)-((a.q.includes('verify')||a.q.includes('核验'))?1:0)).map(f => <details open={f.q.includes('verify') || f.q.includes('核验')}><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    <p class="eyebrow">{cc.faqEyebrow}</p>
+    <h2>{cc.faqH2}</h2>
+    {[...faqs].sort((a,b)=>((b.q.includes('verify')||b.q.includes('核验')||b.q.includes('проверить'))?1:0)-((a.q.includes('verify')||a.q.includes('核验')||a.q.includes('проверить'))?1:0)).map(f => <details open={f.q.includes('verify') || f.q.includes('核验') || f.q.includes('проверить')}><summary>{f.q}</summary><p>{f.a}</p></details>)}
   </section>
 
   <section id="contact">
-    <p class="eyebrow">{c.conEyebrow}</p>
-    <h2>{c.conH2}</h2>
-    <p class="lead">{c.conLead}</p>
+    <p class="eyebrow">{cc.conEyebrow}</p>
+    <h2>{cc.conH2}</h2>
+    <p class="lead">{cc.conLead}</p>
     <div class="contact-grid">
       <form id="contact-form" novalidate>
-        <div class="field"><label for="f-name">{c.fName}</label><input id="f-name" name="name" placeholder={c.fNamePh} required autocomplete="name" /></div>
-        <div class="field"><label for="f-email">{c.fEmail}</label><input id="f-email" name="email" type="email" placeholder={c.fEmailPh} required autocomplete="email" /></div>
-        <div class="field"><label for="f-model">{c.fModel}</label><input id="f-model" name="model" placeholder={c.fModelPh} /></div>
+        <div class="field"><label for="f-name">{cc.fName}</label><input id="f-name" name="name" placeholder={cc.fNamePh} required autocomplete="name" /></div>
+        <div class="field"><label for="f-email">{cc.fEmail}</label><input id="f-email" name="email" type="email" placeholder={cc.fEmailPh} required autocomplete="email" /></div>
+        <div class="field"><label for="f-model">{cc.fModel}</label><input id="f-model" name="model" placeholder={cc.fModelPh} /></div>
         <div class="field-row">
-          <div class="field"><label for="f-qty">{c.fQty}</label><input id="f-qty" name="quantity" placeholder={c.fQtyPh} /></div>
-          <div class="field"><label for="f-port">{c.fPort}</label><input id="f-port" name="port" placeholder={c.fPortPh} /></div>
-          <div class="field"><label for="f-date">{c.fDate}</label><input id="f-date" name="date" type="date" /></div>
+          <div class="field"><label for="f-qty">{cc.fQty}</label><input id="f-qty" name="quantity" placeholder={cc.fQtyPh} /></div>
+          <div class="field"><label for="f-port">{cc.fPort}</label><input id="f-port" name="port" placeholder={cc.fPortPh} /></div>
+          <div class="field"><label for="f-date">{cc.fDate}</label><input id="f-date" name="date" type="date" /></div>
         </div>
-        <div class="field"><label for="f-msg">{c.fMsg}</label><textarea id="f-msg" name="message" rows="5" placeholder={c.fMsgPh} required></textarea></div>
+        <div class="field"><label for="f-msg">{cc.fMsg}</label><textarea id="f-msg" name="message" rows="5" placeholder={cc.fMsgPh} required></textarea></div>
         <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="form-actions">
-          <button type="submit">{c.send}</button>
-          <a class="btn ghost" id="wa-link" href={WHATSAPP_LINK} target="_blank" rel="noopener">{c.waBtn}</a>
+          <button type="submit">{cc.send}</button>
+          <a class="btn ghost" id="wa-link" href={WHATSAPP_LINK} target="_blank" rel="noopener">{cc.waBtn}</a>
         </p>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        <p class="muted small">{c.formNote}</p>
+        <p class="muted small">{cc.formNote}</p>
       </form>
       <aside class="verify-card">
-        <h3>{c.cardH3}</h3>
+        <h3>{cc.cardH3}</h3>
         <dl>
-          {c.cardRows.map(([k, v]) => <><dt>{k}</dt><dd>{k === 'Email' || k === '邮箱' ? <a href={`mailto:${EMAIL}`}>{v}</a> : v}</dd></>)}
+          {cc.cardRows.map(([k, v]) => <><dt>{k}</dt><dd>{k === 'Email' || k === '邮箱' || k === 'Почта' ? <a href={`mailto:${EMAIL}`}>{v}</a> : v}</dd></>)}
         </dl>
-        <p><a href={p + '/verify/'}>{c.verifyLink}</a></p>
+        <p><a href={p + '/verify/'}>{cc.verifyLink}</a></p>
       </aside>
     </div>
   </section>
 </div>
-<script define:vars={{ formOk: c.formOk, formErr: c.formErr, zh }}>
+<script define:vars={{ formOk: cc.formOk, formErr: cc.formErr, zh, ru }}>
   document.querySelectorAll('[data-inquire]').forEach(a => {
     a.addEventListener('click', () => {
       const model = a.getAttribute('data-inquire');
@@ -269,10 +332,10 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
   const wa = document.getElementById('wa-link');
   function inquiryText(d) {
     const lines = [
-      (zh ? '型号：' : 'Model: ') + (d.get('model') || '-'),
-      (zh ? '数量：' : 'Quantity: ') + (d.get('quantity') || '-'),
-      (zh ? '目的港：' : 'Destination port: ') + (d.get('port') || '-'),
-      (zh ? '目标日期：' : 'Target date: ') + (d.get('date') || '-'),
+      (zh ? '型号：' : ru ? 'Модель: ' : 'Model: ') + (d.get('model') || '-'),
+      (zh ? '数量：' : ru ? 'Количество: ' : 'Quantity: ') + (d.get('quantity') || '-'),
+      (zh ? '目的港：' : ru ? 'Порт назначения: ' : 'Destination port: ') + (d.get('port') || '-'),
+      (zh ? '目标日期：' : ru ? 'Целевая дата: ' : 'Target date: ') + (d.get('date') || '-'),
       '',
       String(d.get('message') || ''),
       '',
@@ -291,8 +354,8 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
     if (!d.get('name') || !d.get('email') || !d.get('message')) {
       status.textContent = formErr; status.className = 'form-status err'; return;
     }
-    const subject = (zh ? '询盘 ' : 'Inquiry ') + (d.get('model') || '') + ' — bgxukun.com';
-    status.textContent = zh ? '发送中…' : 'Sending…'; status.className = 'form-status';
+    const subject = (zh ? '询盘 ' : ru ? 'Запрос ' : 'Inquiry ') + (d.get('model') || '') + ' — bgxukun.com';
+    status.textContent = zh ? '发送中…' : ru ? 'Отправка…' : 'Sending…'; status.className = 'form-status';
     try {
       const res = await fetch('https://formsubmit.co/ajax/kun@fsbige.com', {
         method: 'POST',
@@ -311,7 +374,7 @@ const catMail = `mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '索取 2026 
     } catch (err) {
       // Endpoint pending activation or unreachable: fall back to pre-filled email so no inquiry is lost.
       location.href = 'mailto:kun@fsbige.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(inquiryText(d));
-      status.textContent = zh ? '已为您打开邮件客户端，请确认发送；如未打开，请直接发邮件或 WhatsApp。' : 'Your email client should now be open — please confirm sending. If it did not open, email or WhatsApp us directly.';
+      status.textContent = zh ? '已为您打开邮件客户端，请确认发送；如未打开，请直接发邮件或 WhatsApp。' : ru ? 'Ваш почтовый клиент должен открыться — пожалуйста, подтвердите отправку. Если он не открылся, напишите нам по почте или в WhatsApp напрямую.' : 'Your email client should now be open — please confirm sending. If it did not open, email or WhatsApp us directly.';
       status.className = 'form-status ok';
     }
   });

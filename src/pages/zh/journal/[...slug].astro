@@ -11,6 +11,7 @@ export async function getStaticPaths() {
 const { post, all } = Astro.props;
 const { Content } = await render(post);
 const related = all.filter((x: any) => x.id !== post.id).slice(0, 2);
+const RU_SLUGS = ['five-sets-in-erbil', 'mixed-container-40hq-office-furniture', 'what-to-watch-in-2027-office-furniture-design'];
 const pub = post.data.pubDate.toISOString();
 const mod = (post.data.updatedDate ?? post.data.pubDate).toISOString();
 const jsonLd = [
@@ -23,7 +24,7 @@ const jsonLd = [
   breadcrumb([{ name: '首页', path: '/zh/' }, { name: '日记', path: '/zh/journal/' }, { name: post.data.title, path: '/zh/journal/' + post.id + '/' }]),
 ];
 ---
-<BaseLayout lang="zh" path={`/zh/journal/${post.id}/`} altPath={`/journal/${post.id}/`} ogType="article"
+<BaseLayout lang="zh" path={`/zh/journal/${post.id}/`} altPaths={{ en: `/journal/${post.id}/`, zh: `/zh/journal/${post.id}/`, ...(RU_SLUGS.includes(post.id) ? { ru: `/ru/journal/${post.id}/` } : {}) }} ogType="article"
   title={`${post.data.title} — 徐坤日记`} description={post.data.description}
   image={post.data.cover ?? '/images/og-cover.jpg'} jsonLd={jsonLd} published={pub} modified={mod}>
   <JournalArticle lang="zh" post={post} Content={Content} related={related} />

@@ -5,7 +5,7 @@ import { homeGraph } from '../../data/schema';
 import { getCollection } from 'astro:content';
 const posts = (await getCollection('journalZh')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 ---
-<BaseLayout lang="zh" path="/zh/" altPath="/" ogType="profile" jsonLd={homeGraph('zh')}
+<BaseLayout lang="zh" path="/zh/" altPaths={{ en: '/', zh: '/zh/', ru: '/ru/' }} ogType="profile" jsonLd={homeGraph('zh')}
   title="徐坤 (Kun Xu) — 佛山市毕戈家具有限公司 (BG Office Furniture) 创始人兼总经理"
   description="佛山市毕戈家具有限公司创始人徐坤官方实体站（统一社会信用代码：91440606MA4UKCYD6A）。12,000㎡佛山板式办公家具工厂与展厅，ISO 9001，BV验厂报告MIC-ASR2611191，支持OEM/ODM与混柜出口。">
   <HomePage lang="zh" posts={posts} />

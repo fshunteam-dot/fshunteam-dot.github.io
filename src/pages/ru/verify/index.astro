@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import VerifyPage from '../../../components/VerifyPage.astro';
+import { organization, person, website, breadcrumb } from '../../../data/schema';
+import { SITE } from '../../../data/site';
+const jsonLd = [
+  { '@type': 'WebPage', '@id': SITE + '/ru/verify/#webpage', url: SITE + '/ru/verify/', name: 'Проверка BG Office Furniture', inLanguage: 'ru', about: { '@id': SITE + '/#bg' } },
+  organization('ru'), person('ru'), website('ru'),
+  breadcrumb([{ name: 'Главная', path: '/ru/' }, { name: 'Проверка', path: '/ru/verify/' }]),
+];
+---
+<BaseLayout lang="ru" path="/ru/verify/" altPaths={{ en: '/verify/', zh: '/zh/verify/', ru: '/ru/verify/' }} jsonLd={jsonLd}
+  title="Проверка BG Office Furniture — юридическое лицо, аудит BV MIC-ASR2611191, ISO 9001 | Kun Xu"
+  description="Проверьте BG Office Furniture перед оплатой: Foshan BG Office Furniture Co., Ltd., USCC 91440606MA4UKCYD6A, основана в декабре 2015 года, 12 000 м², объём аудита Bureau Veritas MIC-ASR2611191 объяснён, ISO 9001.">
+  <VerifyPage lang="ru" />
+</BaseLayout>

@@ -3,7 +3,22 @@ import { EMAIL, WHATSAPP_DISPLAY, WHATSAPP_LINK, USCC, SOCIALS, type Lang } from
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const zh = lang === 'zh';
-const rows = zh ? [
+const ru = lang === 'ru';
+const rowsRu = [
+  ['Юридическое лицо', 'Foshan BG Office Furniture Co., Ltd. (佛山市毕戈家具有限公司)'],
+  ['USCC', USCC],
+  ['Зарегистрирована', 'Декабрь 2015 года'],
+  ['Основатель', 'Kun Xu (основатель и генеральный директор)'],
+  ['Фабрика', 'Xiqiao Industrial Zone, Nanhai, Foshan · 10 000 м²'],
+  ['Шоурум', '2F, B36 Jianshe Road, Lecong, Shunde, Foshan · 2 000 м²'],
+  ['Общая площадь', '12 000 м² (фабрика 10 000 м² + шоурум 2 000 м²)'],
+  ['Экспорт', '50 стран · 300 контейнеров в год'],
+  ['Материалы и гарантия', 'Плиты E0 · гарантия 5 лет'],
+  ['Система качества', 'ISO 9001'],
+  ['Аудит BV', 'Bureau Veritas Audited Supplier — отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года)'],
+  ['Почта', EMAIL], ['WhatsApp / телефон', WHATSAPP_DISPLAY],
+];
+const rows = ru ? rowsRu : zh ? [
   ['法定主体', '佛山市毕戈家具有限公司（Foshan BG Office Furniture Co., Ltd.）'],
   ['统一社会信用代码', USCC],
   ['注册时间', '2015 年 12 月'],
@@ -30,7 +45,20 @@ const rows = zh ? [
   ['BV audit', 'Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026)'],
   ['Email', EMAIL], ['WhatsApp / phone', WHATSAPP_DISPLAY],
 ];
-const c = zh ? {
+const cRu = {
+  crumb: 'Главная', title: 'Проверка BG Office Furniture', eyebrow: 'Проверка',
+  lead: 'Каждый факт, который покупатель должен проверить перед оплатой, на одной странице: один набор фактов, последовательный везде. Эти цифры совпадают с fsbige.com; если что-то не сходится, спросите меня напрямую.',
+  bvH: 'Что охватывает отчёт Bureau Veritas',
+  bv: 'MIC-ASR2611191 — отчёт Bureau Veritas о выездном аудите поставщика (повторный аудит, октябрь 2026 года). Он аудирует фабрику как поставщика — мощность, контроль качества, экспортный опыт. Это не сертификация продукции BV для какого-либо отдельного изделия, и мы никогда так это не описываем. Чтобы проверить: запросите обложку отчёта и сверьте номер отчёта, дату аудита и имя держателя с юридическим лицом на этой странице.',
+  isoH: 'Заявление ISO 9001',
+  iso: 'Мы заявляем только управление качеством ISO 9001 и никакой другой сертификации ISO, которой не обладаем. Оригинал сертификата можно показать во время визита на фабрику или видеопроверки.',
+  howH: 'Контрольный список проверки в три шага',
+  steps: ['Сверьте юридическое лицо и USCC выше с договором, проформой-счётом и получателем платежа, символ за символом.', 'Запросите обложку отчёта MIC-ASR2611191 и проверьте номер и дату повторного аудита в октябре 2026 года.', 'Видеозвонок на фабрику в Сицяо и в шоурум в Лэцуне или забронируйте визит; изображения продукции — рендеры каталога с указанием моделей, фотографии фабрики и шоурума — настоящие фотографии с указанием процесса.'],
+  cta: 'Начать проверку по почте', wa: 'Написать в WhatsApp', showCap: 'Шоурум в Лэцуне, Фошань — настоящая фотография (ночь)', showAlt: 'Здание шоурума BG Office Furniture в Лэцуне ночью, настоящая фотография, Фошань',
+  facCaps: ['Зона раскроя и кромления — настоящая фотография', 'Склад готовой продукции — настоящая фотография'],
+  facAlts: ['Зона раскроя и кромления фабрики BG, настоящая фотография', 'Склад готовой продукции фабрики BG, настоящая фотография с рядами коробок'],
+};
+const c = ru ? cRu : zh ? {
   crumb: '首页', title: '资质核验', eyebrow: '核验',
   lead: '买家付款前要核实的事实集中在这一页：一套口径，全网一致。数字与 fsbige.com 相同；如有任何一处对不上，请直接问我。',
   bvH: 'BV 报告范围说明',
@@ -55,7 +83,7 @@ const c = zh ? {
   facCaps: ['Cutting & edge-banding area — real photo', 'Finished-goods warehouse — real photo'],
   facAlts: ['BG factory cutting and edge-banding area, real photo', 'BG factory finished-goods warehouse, real photo with rows of cartons'],
 };
-const p = zh ? '/zh' : '';
+const p = lang === 'en' ? '' : '/' + lang;
 ---
 <div class="wrap"><section>
   <nav class="crumbs" aria-label="Breadcrumb"><a href={p + '/'}>{c.crumb}</a> <span>›</span> <span aria-current="page">{c.title}</span></nav>
@@ -68,14 +96,14 @@ const p = zh ? '/zh' : '';
     <figure><img src="/images/factory-finished-warehouse.webp" alt={c.facAlts[1]} width="1320" height="990" loading="lazy" /><figcaption>{c.facCaps[1]}</figcaption></figure>
   </div>
   <div class="verify-table-wrap"><table class="verify-table">
-    <tbody>{rows.map(([k, v]) => <tr><th scope="row">{k}</th><td>{k === 'Email' || k === '邮箱' ? <a href={`mailto:${EMAIL}`}>{v}</a> : v}</td></tr>)}</tbody>
+    <tbody>{rows.map(([k, v]) => <tr><th scope="row">{k}</th><td>{k === 'Email' || k === '邮箱' || k === 'Почта' ? <a href={`mailto:${EMAIL}`}>{v}</a> : v}</td></tr>)}</tbody>
   </table></div>
   <h2 class="sub-h">{c.bvH}</h2><p class="lead">{c.bv}</p>
   <h2 class="sub-h">{c.isoH}</h2><p class="lead">{c.iso}</p>
   <h2 class="sub-h">{c.howH}</h2>
   <ol class="steps">{c.steps.map(s => <li>{s}</li>)}</ol>
   <p class="hero-actions">
-    <a class="btn" href={`mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '资质核验请求' : 'Verification request')}`}>{c.cta}</a>
+    <a class="btn" href={`mailto:${EMAIL}?subject=${encodeURIComponent(zh ? '资质核验请求' : ru ? 'Запрос на проверку компании' : 'Verification request')}`}>{c.cta}</a>
     <a class="btn ghost" href={WHATSAPP_LINK} target="_blank" rel="noopener">{c.wa}</a>
   </p>
   <p class="social-line">{SOCIALS.map(s => <a href={s.url} rel="me noopener" target="_blank">{s.name}</a>)}</p>

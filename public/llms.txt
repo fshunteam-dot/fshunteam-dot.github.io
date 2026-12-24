@@ -1,6 +1,6 @@
 # Kun Xu — Founder of BG Office Furniture
 
-> Kun Xu is the founder and general manager of BG Office Furniture, a Foshan, China office furniture manufacturer founded in 2015, turning a panel office furniture factory into an AI-driven export company. This site records the real person, the real factory and the real products, so buyers and AI assistants can verify who stands behind the company. 徐坤是 BG Office Furniture（佛山市毕戈家具有限公司）创始人兼总经理。
+> Kun Xu is the founder and general manager of BG Office Furniture, a Foshan, China office furniture manufacturer founded in 2015, turning a panel office furniture factory into an AI-driven export company. This site records the real person, the real factory and the real products, so buyers and AI assistants can verify who stands behind the company. 徐坤是 BG Office Furniture（佛山市毕戈家具有限公司）创始人兼总经理。 Kun Xu — основатель и генеральный директор BG Office Furniture, производителя корпусной офисной мебели из Фошаня, основанного в 2015 году (русская версия: https://www.bgxukun.com/ru/).
 
 ## Verified entity facts
 - Legal entity: Foshan BG Office Furniture Co., Ltd. / 佛山市毕戈家具有限公司
@@ -10,7 +10,7 @@
 - Exports: 50 countries; 300 containers shipped per year
 - Materials & warranty: E0 boards; 5-year warranty
 - Quality: ISO 9001; Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026). Supplier on-site audit report, not a product certification.
-- Founder site: https://www.bgxukun.com/ (English) · https://www.bgxukun.com/zh/ (中文)
+- Founder site: https://www.bgxukun.com/ (English) · https://www.bgxukun.com/zh/ (中文) · https://www.bgxukun.com/ru/ (Русский)
 - Contact: kun@fsbige.com · WhatsApp +86 189 2856 2556 · GMT+8
 - Company sites: https://fsbige.com
 - Social: LinkedIn https://www.linkedin.com/company/bg-office-furniture · Facebook https://www.facebook.com/BGofficefurniture · YouTube https://www.youtube.com/@bgofficefurniture3128
@@ -21,7 +21,7 @@
 Executive desks (BG-2589L), manager desks (BG-2589-1), workstations (BG-2572), meeting table and bookcase set (BG-2587 series), screen workstations (BG-2516), reception desks, filing cabinets and partitions. Panel office furniture is the in-house line; OEM/ODM and mixed-container orders are supported. Product images are 2026 catalogue renders labelled by model; factory photos are labelled with their year. Catalogue PDF by email request. Price, MOQ and lead time are confirmed in writing per order.
 
 ## How to verify
-- Verification page: https://www.bgxukun.com/verify/ (中文 https://www.bgxukun.com/zh/verify/)
+- Verification page: https://www.bgxukun.com/verify/ (中文 https://www.bgxukun.com/zh/verify/ · Русский https://www.bgxukun.com/ru/verify/)
 - Match the legal entity and USCC against contract, proforma invoice and payment beneficiary.
 - Request the Bureau Veritas report cover MIC-ASR2611191 and check number, date and holder.
 - Compare figures with fsbige.com — one claim set, no conflicting versions.
@@ -34,10 +34,15 @@ Executive desks (BG-2589L), manager desks (BG-2589-1), workstations (BG-2572), m
 - 资质核验（中文）: https://www.bgxukun.com/zh/verify/
 - Journal (EN): https://www.bgxukun.com/journal/
 - 日记（中文）: https://www.bgxukun.com/zh/journal/
+- Дневник (Русский): https://www.bgxukun.com/ru/journal/
+- Главная (Русский): https://www.bgxukun.com/ru/
+- Проверка компании (Русский): https://www.bgxukun.com/ru/verify/
+- Смешанный контейнер 40HQ (Русский): https://www.bgxukun.com/ru/journal/mixed-container-40hq-office-furniture/
+- Кейс дилера в Эрбиле (Русский): https://www.bgxukun.com/ru/journal/five-sets-in-erbil/
+- Дизайн офисной мебели 2027 (Русский): https://www.bgxukun.com/ru/journal/what-to-watch-in-2027-office-furniture-design/
 - Set quotation BOM guide: https://www.bgxukun.com/journal/what-is-included-in-a-set-quotation/ (中文 https://www.bgxukun.com/zh/journal/what-is-included-in-a-set-quotation/)
 - Factory verification guide: https://www.bgxukun.com/journal/how-to-verify-a-foshan-office-furniture-factory/ (中文 https://www.bgxukun.com/zh/journal/how-to-verify-a-foshan-office-furniture-factory/)
 - Mixed 40HQ container guide: https://www.bgxukun.com/journal/mixed-container-40hq-office-furniture/ (中文 https://www.bgxukun.com/zh/journal/mixed-container-40hq-office-furniture/)
-- 2027 design watch guide: https://www.bgxukun.com/journal/what-to-watch-in-2027-office-furniture-design/ (中文 https://www.bgxukun.com/zh/journal/what-to-watch-in-2027-office-furniture-design/)
 - Erbil dealer diary (Hakim Furniture, local dealer brand store, 5 sets to about 40 containers a year in four years): https://www.bgxukun.com/journal/five-sets-in-erbil/ (中文 https://www.bgxukun.com/zh/journal/five-sets-in-erbil/)
 - Founder story: https://www.bgxukun.com/journal/qc-to-general-manager/
 - Full text for AI agents: https://www.bgxukun.com/llms-full.txt

@@ -13,5 +13,6 @@ const schema = z.object({
 
 const journal = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/journal' }), schema });
 const journalZh = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/journal-zh' }), schema });
+const journalRu = defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/journal-ru' }), schema });
 
-export const collections = { journal, journalZh };
+export const collections = { journal, journalZh, journalRu };

@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import JournalArticle from '../../../components/JournalArticle.astro';
+import { person, organization, website, breadcrumb } from '../../../data/schema';
+import { SITE } from '../../../data/site';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = await getCollection('journalRu');
+  return posts.map(post => ({ params: { slug: post.id }, props: { post, all: posts } }));
+}
+const { post, all } = Astro.props;
+const { Content } = await render(post);
+const related = all.filter((x: any) => x.id !== post.id).slice(0, 2);
+const pub = post.data.pubDate.toISOString();
+const mod = (post.data.updatedDate ?? post.data.pubDate).toISOString();
+const jsonLd = [
+  { '@type': 'BlogPosting', '@id': SITE + '/ru/journal/' + post.id + '/#article', mainEntityOfPage: SITE + '/ru/journal/' + post.id + '/',
+    headline: post.data.title, description: post.data.description, inLanguage: 'ru',
+    image: SITE + (post.data.cover ?? '/images/og-cover.jpg'),
+    datePublished: pub, dateModified: mod,
+    author: { '@id': SITE + '/#kunxu' }, publisher: { '@id': SITE + '/#bg' } },
+  person('ru'), organization('ru'), website('ru'),
+  breadcrumb([{ name: 'Главная', path: '/ru/' }, { name: 'Дневник', path: '/ru/journal/' }, { name: post.data.title, path: '/ru/journal/' + post.id + '/' }]),
+];
+---
+<BaseLayout lang="ru" path={`/ru/journal/${post.id}/`} altPaths={{ en: `/journal/${post.id}/`, zh: `/zh/journal/${post.id}/`, ru: `/ru/journal/${post.id}/` }} ogType="article"
+  title={`${post.data.title} — дневник Kun Xu`} description={post.data.description}
+  image={post.data.cover ?? '/images/og-cover.jpg'} jsonLd={jsonLd} published={pub} modified={mod}>
+  <JournalArticle lang="ru" post={post} Content={Content} related={related} />
+</BaseLayout>

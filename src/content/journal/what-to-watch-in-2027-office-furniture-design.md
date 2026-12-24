@@ -34,10 +34,8 @@ BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — 
 
 ## Questions buyers ask me
 
-**Should a dealer chase every exhibition trend into the 2027 range?**
-No. Take the corrections, not the copies: honest materials, engineered adjustment, lighting with a job. A trend that cannot survive packing, loading and spare-parts support will not survive a dealer's warehouse either.
+**Should a dealer chase every exhibition trend into the 2027 range?** No. Take the corrections, not the copies: honest materials, engineered adjustment, lighting with a job. A trend that cannot survive packing, loading and spare-parts support will not survive a dealer's warehouse either.
 
-**When will BG-2675 details be available?**
-When the written BOM is released. Until then, send your market and the categories you sell to [kun@fsbige.com](mailto:kun@fsbige.com) and I will send the BOM when it is ready. Price, MOQ and lead time are confirmed in writing per order, because they depend on model, quantity and destination.
+**When will BG-2675 details be available?** When the written BOM is released. Until then, send your market and the categories you sell to [kun@fsbige.com](mailto:kun@fsbige.com) and I will send the BOM when it is ready. Price, MOQ and lead time are confirmed in writing per order, because they depend on model, quantity and destination.
 
 A good exhibition visit changes what a factory refuses to do. That, more than any single model, is what a dealer is buying into for 2027.

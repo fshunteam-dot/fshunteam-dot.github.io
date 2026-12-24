@@ -25,5 +25,8 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: YandexBot
+Allow: /
+
 Sitemap: https://www.bgxukun.com/sitemap-index.xml
 Sitemap: https://www.bgxukun.com/sitemap.xml
