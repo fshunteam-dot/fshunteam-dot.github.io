@@ -96,6 +96,7 @@ export const faqsEn = [
   { q: 'What is included in a set quotation?', a: 'Exactly the items named in the bill of materials (BOM). Every BG set quotation lists included and not-included items per model — unit (piece, seat or set), screens, finish, hardware and packing — because a catalogue scene shows a finished office while a container ships named parts. See the journal entry on set quotations.' },
   { q: 'Can I mix executive desks, workstations and cabinets in one 40HQ container?', a: 'Yes. Mixed containers are core business at BG Office Furniture: executive desks, workstations, meeting tables and cabinets in one 40HQ, planned by model, bill of materials and packed volume, with the loading plan confirmed in writing per order. See the journal entry on mixed containers.' },
   { q: 'How do I get a quote?', a: 'Email kun@fsbige.com or message WhatsApp +86 189 2856 2556 with four things: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.' },
+  { q: 'How do I build a BOQ for a whole-office project?', a: 'Room by room: for each room list the model, counting unit (piece, seat or set), finish, quantity, and what is included and not included, with anything outside the panel furniture line on a separate marked list. Lock the BOQ version before pricing, because price, MOQ and lead time depend on model, quantity and destination. See the journal entry on project BOQs.' },
   { q: 'Does BG support OEM/ODM and mixed containers?', a: 'Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.' },
 ];
 
@@ -108,6 +109,7 @@ export const faqsZh = [
   { q: '套装报价包含什么？', a: '只包含物料清单（BOM）写明的项目。BG 每套报价逐型号列清包含与不包含——计价单位（件/席/套）、屏风、饰面、五金与包装——因为目录场景图展示完整办公室，集装箱装的是逐件点名的零件。详见日记《板式办公家具套装报价，到底包含什么？》。' },
   { q: '老板桌、工位和文件柜能混装一个 40HQ 吗？', a: '可以。混柜是 BG Office Furniture 的核心业务：老板桌、工位、会议桌与柜类装进一个 40HQ，按型号、BOM 与包装体积规划，装柜计划逐单书面确认。详见日记《老板桌、工位和文件柜，能混装一个 40HQ 集装箱吗？》。' },
   { q: '如何询价？', a: '发邮件 kun@fsbige.com 或 WhatsApp +86 189 2856 2556，带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。' },
+  { q: '整办公室工程的 BOQ 怎么列？', a: '按房间逐间列：每间写清型号、计价单位（件/席/套）、饰面、数量与包含/不包含，板式家具主线之外的东西单列标明边界。先锁 BOQ 版本再谈价格，因为价格、MOQ 与交期取决于型号、数量与目的地。详见日记《整办公室家具工程的 BOQ 清单，该怎么列？》。' },
   { q: '支持 OEM/ODM 与混柜吗？', a: '支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。' },
 ];
 
@@ -120,5 +122,6 @@ export const faqsRu = [
   { q: 'Что включено в коммерческое предложение на комплект?', a: 'Именно те позиции, которые названы в спецификации BOM. Каждое предложение BG на комплект перечисляет включённые и не включённые позиции по моделям — единицу (штука, место или комплект), экраны, отделку, фурнитуру и упаковку, — потому что сцена в каталоге показывает готовый офис, а контейнер везёт названные детали. См. запись в дневнике о предложениях на комплекты.' },
   { q: 'Можно ли смешать кабинеты руководителей, рабочие места и шкафы в одном контейнере 40HQ?', a: 'Да. Смешанные контейнеры — основной бизнес BG Office Furniture: кабинеты руководителей, рабочие места, столы для переговоров и шкафы в одном 40HQ, запланированные по моделям, спецификации BOM и упакованному объёму, с планом загрузки, подтверждённым письменно по каждому заказу. См. запись в дневнике о смешанных контейнерах.' },
   { q: 'Как получить коммерческое предложение?', a: 'Напишите на kun@fsbige.com или в WhatsApp +86 189 2856 2556 четыре вещи: продукт или модель, количество, порт назначения и целевую дату. Цена, минимальный заказ и срок подтверждаются письменно по каждому заказу после фиксации конфигурации.' },
+  { q: 'Как составить BOQ для проекта целого офиса?', a: 'По комнатам: для каждой комнаты укажите модель, единицу подсчёта (штука, место или комплект), отделку, количество и включённое и не включённое, а всё за пределами линейки корпусной мебели — отдельным списком с границей. Сначала зафиксируйте версию BOQ, потом цену, потому что цена, минимальный заказ и срок зависят от модели, количества и назначения. См. запись в дневнике о проектных BOQ.' },
   { q: 'Поддерживает ли BG OEM/ODM и смешанные контейнеры?', a: 'Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.' },
 ];

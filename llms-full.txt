@@ -51,6 +51,9 @@ Yes. Mixed containers are core business at BG Office Furniture: executive desks,
 ### How do I get a quote?
 Email kun@fsbige.com or message WhatsApp +86 189 2856 2556 with four things: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.
 
+### How do I build a BOQ for a whole-office project?
+Room by room: for each room list the model, counting unit (piece, seat or set), finish, quantity, and what is included and not included, with anything outside the panel furniture line on a separate marked list. Lock the BOQ version before pricing, because price, MOQ and lead time depend on model, quantity and destination. See the journal entry on project BOQs.
+
 ### Does BG support OEM/ODM and mixed containers?
 Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.
 
@@ -78,6 +81,9 @@ MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月�
 
 ### 如何询价？
 发邮件 kun@fsbige.com 或 WhatsApp +86 189 2856 2556，带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。
+
+### 整办公室工程的 BOQ 怎么列？
+按房间逐间列：每间写清型号、计价单位（件/席/套）、饰面、数量与包含/不包含，板式家具主线之外的东西单列标明边界。先锁 BOQ 版本再谈价格，因为价格、MOQ 与交期取决于型号、数量与目的地。详见日记《整办公室家具工程的 BOQ 清单，该怎么列？》。
 
 ### 支持 OEM/ODM 与混柜吗？
 支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。
@@ -107,10 +113,42 @@ MIC-ASR2611191 — отчёт Bureau Veritas о выездном аудите п
 ### Как получить коммерческое предложение?
 Напишите на kun@fsbige.com или в WhatsApp +86 189 2856 2556 четыре вещи: продукт или модель, количество, порт назначения и целевую дату. Цена, минимальный заказ и срок подтверждаются письменно по каждому заказу после фиксации конфигурации.
 
+### Как составить BOQ для проекта целого офиса?
+По комнатам: для каждой комнаты укажите модель, единицу подсчёта (штука, место или комплект), отделку, количество и включённое и не включённое, а всё за пределами линейки корпусной мебели — отдельным списком с границей. Сначала зафиксируйте версию BOQ, потом цену, потому что цена, минимальный заказ и срок зависят от модели, количества и назначения. См. запись в дневнике о проектных BOQ.
+
 ### Поддерживает ли BG OEM/ODM и смешанные контейнеры?
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### How do I build a BOQ for a whole-office furniture project? (https://www.bgxukun.com/journal/how-to-build-an-office-furniture-project-boq/)
+Build it room by room, not product by product: for each room, list the model, the counting unit (piece, seat or set), the finish, the quantity, and what is included and not included. A BOQ built that way lets a contractor price the same office with every factory. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is the list discipline we now use as more of our work moves from dealer containers to whole-office projects.
+
+A dealer order starts from models. A project order starts from rooms — a reception, executive offices, an open work area, meeting rooms, storage. If the list is organised by catalogue page instead of by room, two things go missing quietly: the small items nobody photographed, and the boundary between what the furniture factory supplies and what the site supplies.
+
+## One line, five facts
+
+Every line in a usable BOQ answers five questions without a phone call. Which model, for example workstation BG-2572 or meeting table BG-2587 series? Counted how — per piece, per seat or per set? Which finish family, so desks, workstations and cabinets match in one language? How many, room by room, so a change in one room does not silently change another? And what is included and not included — screens, cable management, hardware, packing — the same discipline I described in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/).
+
+## Separate the factory list from the site list
+
+The most useful page in a project BOQ is the one that says what the factory does not supply. Panel office furniture is our in-house line: executive desks, manager desks, workstations, meeting tables, reception desks, filing cabinets, bookcases and partitions. Anything outside that line belongs on a clearly marked separate list, so nobody discovers the boundary at installation time. Writing the boundary down is not a disclaimer; it is what makes the price comparable.
+
+## Lock the list before the price
+
+Price, MOQ and lead time only mean something after the BOQ is locked, because they depend on model, quantity and destination. The sequence that protects both sides is: rooms first, models second, included/not-included third, packed volume and container plan fourth — the mixed-container planning in [can I mix executive desks, workstations and cabinets in one 40HQ container](/journal/mixed-container-40hq-office-furniture/) — and only then a written quotation against that exact list. If a line changes, the BOQ version changes, and the quotation follows the version, not a memory of a chat.
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+
+## Questions buyers ask me
+
+**I only have a floor plan and a headcount. Is that enough to start?**
+Yes. Send the floor plan or room list, the headcount per area, your destination port and target date to [kun@fsbige.com](mailto:kun@fsbige.com), and the first BOQ draft comes back room by room for you to correct — correcting a list is faster than describing an office from zero.
+
+**Can the BOQ mix models from one series across rooms?**
+That is exactly what a single design family is for. The 2026 Modern Style series runs one finish language across executive desks, manager desks, workstations, meeting tables and bookcases, so the BOQ stays one visual language from reception to storage.
+
+A project is not a bigger dealer order. It is a list that a room, a factory and a container can all agree on — and the BOQ is where that agreement is written.
+
 ### What should a dealer watch for in 2027 office furniture design? (https://www.bgxukun.com/journal/what-to-watch-in-2027-office-furniture-design/)
 Watch three things: whether a finish survives side-by-side comparison under the same light, whether height adjustment is engineered for cables and spare parts rather than motor specifications, and whether lighting guides people or merely decorates a wall. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and those are the corrections I brought home from the 2026 Guangzhou design exhibition.
 
@@ -473,6 +511,35 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 整办公室家具工程的 BOQ 清单，该怎么列？ (https://www.bgxukun.com/zh/journal/how-to-build-an-office-furniture-project-boq/)
+按房间列，不要按产品列：每个房间写清型号、计价单位（件、席或套）、饰面、数量，以及包含什么、不包含什么。这样列的 BOQ，能让承包商拿同一间办公室去比每一家工厂。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；随着我们的工作从经销整柜越来越多走向整办公室工程，这就是我们现在用的清单纪律。
+
+经销订单从型号出发，工程订单从房间出发——前台、高管办公室、开放工位区、会议室、储物区。如果清单按目录页组织而不是按房间组织，有两样东西会悄悄丢掉：没人拍过照的小件，以及家具工厂供货与现场供货之间的边界。
+
+## 一行清单，五个事实
+
+可用的 BOQ 每一行，不用打电话就能回答五个问题。哪个型号，比如工位 BG-2572 或会议桌 BG-2587 系列？怎么计数——按件、按席还是按套？哪套饰面语言，让老板桌、工位与文件柜成套一致？多少数量、逐间多少，让一个房间的变更不会悄悄改掉另一个房间？包含与不包含什么——屏风、线缆管理、五金、包装，这与我在《套装报价包含什么》里写的纪律相同。
+
+## 工厂清单与现场清单分开
+
+工程 BOQ 里最有用的一页，是写清工厂不供什么的那一页。板式办公家具是我们的自产主线：老板桌、经理桌、员工工位、会议桌、前台、文件柜、书柜与隔断。这条线之外的东西，单列一张标明边界的清单，没人会在安装时才发现边界。把边界写下来不是免责声明，而是让价格可比的前提。
+
+## 先锁清单，再谈价格
+
+价格、起订量与交期只有在 BOQ 锁定后才有意义，因为它们取决于型号、数量与目的地。保护双方的顺序是：先房间、再型号、再包含与不包含、再包装体积与装柜计划——就是《老板桌、工位和文件柜能混装一个 40HQ 吗》里的混柜规划——最后才是针对这张确切清单的书面报价。清单改一行，BOQ 版本就升一版，报价跟版本走，不跟聊天记忆走。
+
+BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡（西樵工厂 10,000㎡、乐从展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修、ISO 9001。我们是 Bureau Veritas Audited Supplier——验厂报告 MIC-ASR2611191（2026 年 10 月复审），这是供应商现场验厂报告，不是产品认证。事实集中在本站核验页。
+
+## 买家常问我
+
+**我只有平面图和人数，够开始吗？**
+够。把平面图或房间清单、各区域人数、目的港与目标日期发到 kun@fsbige.com，第一版 BOQ 会按房间逐间回来供你修正——改一张清单，比从零描述一间办公室快得多。
+
+**BOQ 能跨房间混用同一系列的型号吗？**
+这正是一套设计语言的用途。2026 Modern Style 系列以一套饰面语言贯穿老板桌、经理桌、工位、会议桌与书柜，BOQ 从前台到储物保持同一种视觉语言。
+
+工程不是放大版的经销订单。它是一张房间、工厂与集装箱都能认同的清单——BOQ 就是这份认同写下来的地方。
+
 ### 经销商选 2027 年办公家具款式，该盯住什么？ (https://www.bgxukun.com/zh/journal/what-to-watch-in-2027-office-furniture-design/)
 盯住三件事：饰面在同一光线下并排对比时是否站得住；升降是按走线与备件工程化，还是只拼电机参数；灯光是在引导人，还是只装饰一面墙。我是徐坤，佛山 BG Office Furniture 创始人兼总经理，这是我从 2026 广州设计展带回来的修正。
 
@@ -835,6 +902,35 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Как составить BOQ для проекта мебели целого офиса? (https://www.bgxukun.com/ru/journal/how-to-build-an-office-furniture-project-boq/)
+Стройте по комнатам, а не по продуктам: для каждой комнаты укажите модель, единицу подсчёта (штука, место или комплект), отделку, количество и то, что включено и не включено. BOQ, построенная так, позволяет подрядчику оценить один и тот же офис у каждой фабрики. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и это дисциплина списка, которую мы теперь используем, по мере того как всё больше нашей работы переходит от дилерских контейнеров к проектам целых офисов.
+
+Дилерский заказ начинается с моделей. Проектный заказ начинается с комнат — ресепшн, кабинеты руководителей, открытая рабочая зона, переговорные, хранение. Если список организован по страницам каталога, а не по комнатам, две вещи тихо теряются: мелкие позиции, которые никто не фотографировал, и граница между тем, что поставляет мебельная фабрика, и тем, что поставляет объект.
+
+## Одна строка — пять фактов
+
+Каждая строка рабочей BOQ отвечает на пять вопросов без телефонного звонка. Какая модель, например рабочее место BG-2572 или стол для переговоров серии BG-2587? Как считается — по штукам, по местам или по комплектам? Какое семейство отделки, чтобы столы, рабочие места и шкафы совпадали на одном языке? Сколько, по каждой комнате, чтобы изменение в одной комнате молча не меняло другую? И что включено и не включено — экраны, кабель-менеджмент, фурнитура, упаковка, та же дисциплина, что и в предложении на комплект.
+
+## Отделите список фабрики от списка объекта
+
+Самая полезная страница проектной BOQ — та, которая говорит, что фабрика не поставляет. Корпусная офисная мебель из плит — наша собственная линейка: кабинеты руководителей, столы менеджеров, рабочие места, столы для переговоров, стойки ресепшн, шкафы для документов, книжные шкафы и перегородки. Всё за пределами этой линейки принадлежит отдельному списку с чёткой границей, чтобы никто не обнаружил границу во время монтажа. Записать границу — не отказ от ответственности; это то, что делает цену сравнимой.
+
+## Сначала зафиксируйте список, потом цену
+
+Цена, минимальный заказ и срок что-то значат только после фиксации BOQ, потому что зависят от модели, количества и назначения. Последовательность, которая защищает обе стороны: сначала комнаты, потом модели, потом включённое и не включённое, потом упакованный объём и план контейнера — и только затем письменное коммерческое предложение по этому точному списку. Если строка меняется, версия BOQ меняется, и предложение следует за версией, а не за памятью о переписке.
+
+BG Office Furniture основана в 2015 году в Фошане, общая площадь 12 000 м² — фабрика 10 000 м² в Сицяо плюс шоурум 2 000 м² в Лэцуне, — экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет и ISO 9001. Мы — Bureau Veritas Audited Supplier, отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года), отчёт о выездном аудите поставщика, а не сертификация продукции. Факты собраны в одном месте на [странице проверки](/ru/verify/).
+
+## Вопросы, которые задают мне покупатели
+
+**У меня есть только план этажа и численность. Этого достаточно, чтобы начать?**
+Да. Пришлите план этажа или список комнат, численность по зонам, порт назначения и целевую дату на [kun@fsbige.com](mailto:kun@fsbige.com), и первый черновик BOQ вернётся по комнатам для ваших исправлений — исправлять список быстрее, чем описывать офис с нуля.
+
+**Может ли BOQ смешивать модели одной серии по комнатам?**
+Именно для этого существует одно дизайнерское семейство. Серия 2026 Modern Style ведёт один язык отделки через кабинеты руководителей, столы менеджеров, рабочие места, столы для переговоров и книжные шкафы, поэтому BOQ остаётся одним визуальным языком от ресепшн до хранения.
+
+Проект — это не увеличенный дилерский заказ. Это список, с которым могут согласиться комната, фабрика и контейнер, — и BOQ — это место, где это согласие записывается.
+
 ### На что дилеру смотреть в дизайне офисной мебели 2027 года? (https://www.bgxukun.com/ru/journal/what-to-watch-in-2027-office-furniture-design/)
 Смотрите на три вещи: выдерживает ли отделка сравнение рядом при одном свете, спроектирована ли регулировка высоты вокруг кабелей и запасных частей, а не характеристик мотора, и направляет ли подсветка людей или просто украшает стену. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и это те исправления, которые я привёз с дизайн-выставки в Гуанчжоу 2026 года.
 
