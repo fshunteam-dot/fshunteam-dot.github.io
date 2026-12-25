@@ -38,7 +38,7 @@ Most factory websites argue with themselves: one export-country count here, anot
 - E0-grade board, ISO 9001/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029), and a 5-year warranty.
 - Bureau Veritas Audited Supplier — Audit Report No. [MIC-ASR2611191](/verify/) (Re-Audit, Oct 2026).
 
-That last line is written carefully: a Bureau Veritas audit report is a factory audit, not a product certificate, and we say so wherever we mention it. Buyers who check certificates for a living notice the difference, and notice when a factory blurs it. Images follow the same discipline: renders are labelled with model numbers, factory photographs carry their year, and chairs or sofas in a scene are never presented as our own production, because partner factories supply them.
+That last line is written carefully: a Bureau Veritas audit report is a factory audit, not a product certificate, and we say so wherever we mention it. Buyers who check certificates for a living notice the difference, and notice when a factory blurs it. Images follow the same discipline: renders are labelled with model numbers, factory photographs carry their year,.
 
 ## The practical stack
 

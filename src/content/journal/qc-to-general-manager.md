@@ -33,7 +33,7 @@ A QC inspector learns where panel furniture actually fails, and it is rarely whe
 - **Colour batches that drift** — board and finish consistency across a production run, and across repeat orders a year apart.
 - **Material lists that silently miss an item** — the order looks complete until packing, when one board or one hardware pack is simply not there.
 
-That floor knowledge later became our checklist: material-list and accessory review before production, failure-point inspection before packing, honest labelling of scene contents. Our core range is panel office furniture — executive and manager desks, workstations, meeting tables, filing cabinets and bookcases, reception counters and partitions. Chairs and sofas in our scenes are supplied by partner factories, not produced by us, and we say so. A model such as the [BG-2589L](/#products) executive desk can be specified board by board; that is where QC experience shows up or does not.
+That floor knowledge later became our checklist: material-list and accessory review before production, failure-point inspection before packing, honest labelling of scene contents. Our core range is panel office furniture — executive and manager desks, workstations, meeting tables, filing cabinets and bookcases, reception counters and partitions. A model such as the [BG-2589L](/#products) executive desk can be specified board by board; that is where QC experience shows up or does not.
 
 ## The factory behind the story
 

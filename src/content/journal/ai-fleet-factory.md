@@ -44,6 +44,6 @@ Compare that with factories run on chat messages and memory: "should be fine" is
 
 ## What this means for a buyer
 
-You will never see the fleet, and should not have to. Notice instead the surface it produces: a quotation referencing the right model, such as the [BG-2589L](/#products) executive desk, with a bill of materials stating what is included and what is not; a production update distinguishing real delay from a reporting gap; a founder answering with the file assembled. Chairs and sofas in our scenes come from partner factories — the asset labels say so, and so do we.
+You will never see the fleet, and should not have to. Notice instead the surface it produces: a quotation referencing the right model, such as the [BG-2589L](/#products) executive desk, with a bill of materials stating what is included and what is not; a production update distinguishing real delay from a reporting gap; a founder answering with the file assembled.
 
 AI does not replace the factory. It removes the waiting, the forgetting and the copy-pasting around the factory, so people spend their hours on customers and products. If you want to test whether that shows up in practice, start from [the products](/#products), check us on [the verification page](/verify/), and then use [the contact section](/#contact). The receipt rule applies to my reply too.
