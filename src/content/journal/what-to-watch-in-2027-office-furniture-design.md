@@ -30,7 +30,7 @@ Backlit panels work when they guide people — reception, wayfinding, a brand wa
 
 These observations feed our 2027 new model line, including BG-2675. I will not publish unverified parameters for BG-2675 here: dimensions, board specification, packing and what a quotation includes or excludes belong in a written bill of materials a buyer can hold us to, as I explained in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/).
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029)/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
 
 ## Questions buyers ask me
 

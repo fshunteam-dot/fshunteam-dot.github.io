@@ -7,6 +7,6 @@ const posts = (await getCollection('journal')).sort((a,b)=>b.data.pubDate.valueO
 ---
 <BaseLayout lang="en" path="/" altPaths={{ en: '/', zh: '/zh/', ru: '/ru/' }} ogType="profile" jsonLd={homeGraph('en')}
   title="Kun Xu — Founder of BG Office Furniture | Foshan Panel Office Furniture Factory"
-  description="Official founder entity of Foshan BG Office Furniture Co., Ltd. (USCC: 91440606MA4UKCYD6A). 12,000 m² Foshan panel office furniture factory & showroom, ISO 9001, BV Audited Supplier MIC-ASR2611191. OEM/ODM & mixed containers.">
+  description="Official founder entity of Foshan BG Office Furniture Co., Ltd. (USCC: 91440606MA4UKCYD6A). 12,000 m² Foshan panel office furniture factory & showroom; manufacturing entity Foshan BJ holds ISO 9001/14001/45001 (valid until 24 Dec 2029); BV Audited Supplier MIC-ASR2611191. OEM/ODM & mixed containers.">
   <HomePage lang="en" posts={posts} />
 </BaseLayout>

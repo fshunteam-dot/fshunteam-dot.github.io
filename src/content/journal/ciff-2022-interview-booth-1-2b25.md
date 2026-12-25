@@ -31,7 +31,7 @@ So the 2022 record can be compared against today, here is the single claim set u
 - Founded in 2015; I entered the industry in 2009 and worked in quality control and order follow-up until 2017.
 - 12,000 m² in total — a 10,000 m² factory and a 2,000 m² showroom in Foshan.
 - Exports to 50 countries, around 300 containers a year.
-- E0-grade board, ISO 9001 quality management, and a 5-year warranty.
+- E0-grade board, ISO 9001/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029), and a 5-year warranty.
 - Bureau Veritas Audited Supplier — Audit Report No. [MIC-ASR2611191](/verify/) (Re-Audit, Oct 2026). That is a factory audit report, not a product certificate, and we describe it that way everywhere.
 
 Price, minimum order quantity and lead time are deliberately absent from this page. They depend on model, quantity, destination and season, and they are confirmed per order in writing — a public page that fixes them for every buyer would be a promise production never made.

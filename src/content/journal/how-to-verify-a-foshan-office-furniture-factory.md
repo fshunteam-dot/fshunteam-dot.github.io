@@ -28,7 +28,7 @@ BG is a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-
 
 "Large factory" means nothing. Ask for total area split by function, where production happens, where the showroom is, and dated photographs or a live video walk that matches those places. A real facility can be described precisely.
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001. Those figures are stated the same way across our sites, because conflicting numbers are themselves a warning sign.
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029)/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029). Those figures are stated the same way across our sites, because conflicting numbers are themselves a warning sign.
 
 ## 4. Tie the product to a bill of materials
 

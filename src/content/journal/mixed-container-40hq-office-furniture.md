@@ -28,7 +28,7 @@ That is why we confirm the loading plan in writing per order, after the configur
 
 Mixing works best when the models belong to one design family, so finishes and proportions match across the executive office, the open plan and the meeting room. Our 2026 Modern Style series runs one language across executive desks, manager desks, workstations, meeting tables and bookcases, which is exactly the range a dealer mixes into a single container programme.
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The verification page collects these facts in one place: [the verification page](/verify/).
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029)/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The verification page collects these facts in one place: [the verification page](/verify/).
 
 ## How to brief a mixed container
 

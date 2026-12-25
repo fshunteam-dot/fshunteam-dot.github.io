@@ -34,7 +34,7 @@ It also keeps our own production honest. Our material-list checks start from the
 
 ## The claim set behind the quotation
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory plus a 2,000 m² showroom — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026); that is a supplier on-site audit report, not a product certification. The details a buyer can check are collected on [the verification page](/verify/).
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory plus a 2,000 m² showroom — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029)/14001/45001 management-system certificates held by manufacturing entity Foshan BJ (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026); that is a supplier on-site audit report, not a product certification. The details a buyer can check are collected on [the verification page](/verify/).
 
 ## Questions buyers ask me
 
