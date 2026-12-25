@@ -28,10 +28,10 @@ export const organization = (lang: Lang) => ({
   contactPoint: { '@type': 'ContactPoint', telephone: '+86-189-2856-2556', email: EMAIL, contactType: 'sales', availableLanguage: ['English', 'Chinese', 'Russian'] },
   founder: { '@id': SITE + '/#kunxu' },
   description: lang === 'zh'
-    ? '佛山板式办公家具制造商：总面积 12,000㎡（工厂 10,000㎡ + 展厅 2,000㎡），出口 50 国，年出货 300 柜，E0 板材，5 年保修，制造主体 Foshan BJ 持 ISO 9001:2015 JWRZ-Q068R000、ISO 14001:2015 JWRZ-E069R000、ISO 45001:2018 JWRZ-S070R000（有效至 2029-12-24），Bureau Veritas 验厂报告 MIC-ASR2611191（2026 年 10 月复审）。'
+    ? '佛山板式办公家具制造商：总面积 12,000㎡（工厂 10,000㎡ + 展厅 2,000㎡），出口 50 国，年出货 300 柜，E0 板材，5 年保修，制造公司 Foshan BJ 已通过 ISO 9001:2015 JWRZ-Q068R000、ISO 14001:2015 JWRZ-E069R000、ISO 45001:2018 JWRZ-S070R000（有效至 2029-12-24），Bureau Veritas 验厂报告 MIC-ASR2611191（2026 年 10 月复审）。'
     : lang === 'ru'
-    ? 'Производитель корпусной офисной мебели из Фошаня: 12 000 м² в общей сложности (фабрика 10 000 м² + шоурум 2 000 м²), экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет, производственное лицо Foshan BJ имеет ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000, ISO 45001:2018 JWRZ-S070R000 (до 24.12.2029), Bureau Veritas Audited Supplier — отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года).'
-    : `Foshan panel office furniture manufacturer: 12,000 m² total (10,000 m² factory + 2,000 m² showroom), exports to 50 countries, 300 containers shipped per year, E0 boards, 5-year warranty; manufacturing entity Foshan BJ holds ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000, ISO 45001:2018 JWRZ-S070R000 (valid until 24 Dec 2029); ${BV_LINE}.`,
+    ? 'Производитель корпусной офисной мебели из Фошаня: 12 000 м² в общей сложности (фабрика 10 000 м² + шоурум 2 000 м²), экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет, наша производственная компания Foshan BJ сертифицирована по ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000, ISO 45001:2018 JWRZ-S070R000 (до 24.12.2029), Bureau Veritas Audited Supplier — отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года).'
+    : `Foshan panel office furniture manufacturer: 12,000 m² total (10,000 m² factory + 2,000 m² showroom), exports to 50 countries, 300 containers shipped per year, E0 boards, 5-year warranty; our manufacturing company Foshan BJ is certified to ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000, ISO 45001:2018 JWRZ-S070R000 (valid until 24 Dec 2029); ${BV_LINE}.`,
   sameAs: SAME_AS,
 });
 

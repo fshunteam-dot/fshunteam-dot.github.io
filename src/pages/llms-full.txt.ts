@@ -17,10 +17,10 @@ export async function GET() {
   lines.push('- Facility: 12,000 m² total (10,000 m² factory in Xiqiao, Nanhai + 2,000 m² showroom at 2F, B36 Jianshe Road, Lecong, Shunde, Foshan)');
   lines.push('- Exports: 50 countries; 300 containers shipped per year');
   lines.push('- Materials & warranty: E0 boards; 5-year warranty');
-  lines.push('- Management systems: Manufacturing entity Foshan BJ office furniture Co., Ltd. (USCC 91440606MABMF1CN6T) holds ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000 and ISO 45001:2018 JWRZ-S070R000, issued 25 Dec 2026, valid until 24 Dec 2029, Jiawei Certification (Jiangsu) Co., Ltd., verify at www.jiaweirz.com. Holder is BJ, not the BG legal entity.');
+  lines.push('- Management systems: Our manufacturing company Foshan BJ office furniture Co., Ltd. (USCC 91440606MABMF1CN6T) is certified to ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000 and ISO 45001:2018 JWRZ-S070R000, issued 25 Dec 2026, valid until 24 Dec 2029, Jiawei Certification (Jiangsu) Co., Ltd., verify at www.jiaweirz.com. BG panel office furniture is manufactured by Foshan BJ under this certified management system.');
   lines.push(`- Supplier audit: ${BV_LINE}. The BV report is a supplier on-site audit, not a product certification.`);
   lines.push(`- Founder site: ${SITE}/ (English) · ${SITE}/zh/ (中文) · ${SITE}/ru/ (Русский)`);
-  lines.push('- Русская версия: Kun Xu — основатель и генеральный директор BG Office Furniture, производителя корпусной офисной мебели из Фошаня, основанного в 2015 году, 12 000 м², экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет, производственное лицо Foshan BJ имеет ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000, ISO 45001:2018 JWRZ-S070R000 до 24.12.2029.');
+  lines.push('- Русская версия: Kun Xu — основатель и генеральный директор BG Office Furniture, производителя корпусной офисной мебели из Фошаня, основанного в 2015 году, 12 000 м², экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет, наша производственная компания Foshan BJ сертифицирована по ISO 9001:2015 JWRZ-Q068R000, ISO 14001:2015 JWRZ-E069R000, ISO 45001:2018 JWRZ-S070R000 до 24.12.2029.');
   lines.push(`- Contact: ${EMAIL} · WhatsApp ${WHATSAPP_DISPLAY} · GMT+8`);
   lines.push('- Company sites: https://fsbige.com');
   lines.push('- Social: ' + SOCIALS.map(s => `${s.name} ${s.url}`).join(' · '));
