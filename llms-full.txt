@@ -58,6 +58,9 @@ Email kun@fsbige.com or message WhatsApp +86 189 2856 2556 with four things: pro
 ### How do I build a BOQ for a whole-office project?
 Room by room: for each room list the model, counting unit (piece, seat or set), finish, quantity, and what is included and not included, with anything outside the panel furniture line on a separate marked list. Lock the BOQ version before pricing, because price, MOQ and lead time depend on model, quantity and destination. See the journal entry on project BOQs.
 
+### What is the difference between E0 and E1 boards?
+E0 and E1 are formaldehyde-emission grades for wood-based boards: E0 is the stricter, lower-emission grade, E1 the looser one. BG panel office furniture uses E0 boards. Whichever grade a factory offers, get it written per model in the quotation and ask for the board test report naming the board type and standard. See the journal entry on E0 and E1 boards.
+
 ### Does BG support OEM/ODM and mixed containers?
 Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.
 
@@ -91,6 +94,9 @@ MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月�
 
 ### 整办公室工程的 BOQ 怎么列？
 按房间逐间列：每间写清型号、计价单位（件/席/套）、饰面、数量与包含/不包含，板式家具主线之外的东西单列标明边界。先锁 BOQ 版本再谈价格，因为价格、MOQ 与交期取决于型号、数量与目的地。详见日记《整办公室家具工程的 BOQ 清单，该怎么列？》。
+
+### E0 板和 E1 板有什么区别？
+E0 与 E1 是人造板甲醛释放量等级：E0 更严、释放量更低，E1 相对宽松。BG 板式办公家具使用 E0 板材。无论工厂报哪个等级，都要逐型号写进报价单，并索要写明板材类型与检测标准的检测报告。详见日记《办公家具的 E0 板和 E1 板，到底差在哪？》。
 
 ### 支持 OEM/ODM 与混柜吗？
 支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。
@@ -126,10 +132,40 @@ MIC-ASR2611191 — отчёт Bureau Veritas о выездном аудите п
 ### Как составить BOQ для проекта целого офиса?
 По комнатам: для каждой комнаты укажите модель, единицу подсчёта (штука, место или комплект), отделку, количество и включённое и не включённое, а всё за пределами линейки корпусной мебели — отдельным списком с границей. Сначала зафиксируйте версию BOQ, потом цену, потому что цена, минимальный заказ и срок зависят от модели, количества и назначения. См. запись в дневнике о проектных BOQ.
 
+### Чем плиты E0 отличаются от E1?
+E0 и E1 — классы эмиссии формальдегида для древесных плит: E0 строже и даёт меньшую эмиссию, E1 мягче. Корпусная офисная мебель BG делается из плит E0. Какой бы класс ни предлагала фабрика, зафиксируйте его письменно по каждой модели в предложении и запросите протокол испытаний с типом плиты и стандартом. См. запись в дневнике о плитах E0 и E1.
+
 ### Поддерживает ли BG OEM/ODM и смешанные контейнеры?
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### What is the difference between E0 and E1 boards in office furniture? (https://www.bgxukun.com/journal/e0-vs-e1-boards-office-furniture/)
+E0 and E1 are formaldehyde-emission grades for wood-based boards: E0 is the stricter, lower-emission grade, E1 the looser one. The grade is about what the board releases into indoor air, not about how strong or how pretty the desk is. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and our panel office furniture is made with E0 boards — this entry explains how a buyer should check that claim, whoever the factory is.
+
+## What the grade actually measures
+
+Under the Chinese board grading used by most Foshan panel factories, the grades rank by formaldehyde emission limit: E1 allows the highest emission of the grades buyers usually meet, E0 sets a lower limit, and there is a still stricter grade above E0. Two desks can look identical in a catalogue photo and differ only here, which is exactly why the grade belongs in writing, not in a sales sentence. A grade name alone is not evidence; the evidence is a test report that names the board, the standard it was tested under, and the result.
+
+## Put the grade in the BOM, not in the brochure
+
+In our quotations the board grade sits in the same discipline as everything else: the bill of materials states included and not included per model, as I described in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/). Ask any factory three things before a deposit. Which grade, written in the quotation against each model, not only in the company introduction? Which test report supports it, and does the report name the board type you are actually buying? And is the same grade used across desks, workstations and cabinets in the order, or does it change by product line? A factory that answers all three in writing is a factory whose other numbers you can also check — the habit behind [how to verify a Foshan office furniture factory before paying a deposit](/journal/how-to-verify-a-foshan-office-furniture-factory/).
+
+## What E0 does not promise
+
+E0 is a board-emission grade. It is not a whole-product certification, it does not replace the import rules of your destination country, and it says nothing by itself about hardware, edge banding or packing. If your market has its own formaldehyde or materials requirements, send them with the enquiry and get the answer against your standard in writing, per order — the same written-confirmation rule we apply to price, MOQ and lead time.
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+
+## Questions buyers ask me
+
+**Should I pay more for E0 over E1?**
+That is a market decision, not a factory decision. If your dealers or project clients ask about indoor-air quality, E0 removes an objection before it is raised. What I would not do is pay for a grade that is only spoken: whichever grade you choose, get it written per model in the quotation.
+
+**Can you send the board test report?**
+Ask us at [kun@fsbige.com](mailto:kun@fsbige.com) with the models you are considering, quantity, destination port and target date, and the board documentation for those models is part of the written reply — documents first, deposit after, is the order that protects both sides.
+
+A board grade is a small line in a quotation. It is also one of the easiest lines to verify, and a factory's willingness to write it down tells you a lot about the rest of the page.
+
 ### How do I build a BOQ for a whole-office furniture project? (https://www.bgxukun.com/journal/how-to-build-an-office-furniture-project-boq/)
 Build it room by room, not product by product: for each room, list the model, the counting unit (piece, seat or set), the finish, the quantity, and what is included and not included. A BOQ built that way lets a contractor price the same office with every factory. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is the list discipline we now use as more of our work moves from dealer containers to whole-office projects.
 
@@ -147,7 +183,7 @@ The most useful page in a project BOQ is the one that says what the factory does
 
 Price, MOQ and lead time only mean something after the BOQ is locked, because they depend on model, quantity and destination. The sequence that protects both sides is: rooms first, models second, included/not-included third, packed volume and container plan fourth — the mixed-container planning in [can I mix executive desks, workstations and cabinets in one 40HQ container](/journal/mixed-container-40hq-office-furniture/) — and only then a written quotation against that exact list. If a line changes, the BOQ version changes, and the quotation follows the version, not a memory of a chat.
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029)/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by our manufacturing company Foshan BJ (valid until 24 Dec 2029), under whose certified management system BG panel office furniture is manufactured. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
 
 ## Questions buyers ask me
 
@@ -182,7 +218,7 @@ Backlit panels work when they guide people — reception, wayfinding, a brand wa
 
 These observations feed our 2027 new model line, including BG-2675. I will not publish unverified parameters for BG-2675 here: dimensions, board specification, packing and what a quotation includes or excludes belong in a written bill of materials a buyer can hold us to, as I explained in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/).
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029)/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by our manufacturing company Foshan BJ (valid until 24 Dec 2029), under whose certified management system BG panel office furniture is manufactured. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
 
 ## Questions buyers ask me
 
@@ -213,7 +249,7 @@ That is why we confirm the loading plan in writing per order, after the configur
 
 Mixing works best when the models belong to one design family, so finishes and proportions match across the executive office, the open plan and the meeting room. Our 2026 Modern Style series runs one language across executive desks, manager desks, workstations, meeting tables and bookcases, which is exactly the range a dealer mixes into a single container programme.
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029)/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The verification page collects these facts in one place: [the verification page](/verify/).
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by our manufacturing company Foshan BJ (valid until 24 Dec 2029), under whose certified management system BG panel office furniture is manufactured. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The verification page collects these facts in one place: [the verification page](/verify/).
 
 ## How to brief a mixed container
 
@@ -260,7 +296,7 @@ BG is a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-
 
 "Large factory" means nothing. Ask for total area split by function, where production happens, where the showroom is, and dated photographs or a live video walk that matches those places. A real facility can be described precisely.
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029)/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029). Those figures are stated the same way across our sites, because conflicting numbers are themselves a warning sign.
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by our manufacturing company Foshan BJ (valid until 24 Dec 2029), under whose certified management system BG panel office furniture is manufactured. Those figures are stated the same way across our sites, because conflicting numbers are themselves a warning sign.
 
 ## 4. Tie the product to a bill of materials
 
@@ -302,7 +338,7 @@ What impressed me most is that they presented one brand properly. BG office sign
 
 ![Warehouse in Erbil full of boxed office furniture, 6 December 2024](/images/erbil-warehouse-2024-12-06.jpg)
 
-From our side, three things support a dealer like this. Mixed containers, so a showroom can carry executive desks, workstations, meeting tables and cabinets without a full container of any single model. Set quotations with a clear included / not-included BOM, so reorders match exactly what sold. And a factory that keeps developing: BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory plus a 2,000 m² showroom — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029)/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026); that is a supplier on-site audit report, not a product certification.
+From our side, three things support a dealer like this. Mixed containers, so a showroom can carry executive desks, workstations, meeting tables and cabinets without a full container of any single model. Set quotations with a clear included / not-included BOM, so reorders match exactly what sold. And a factory that keeps developing: BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory plus a 2,000 m² showroom — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by our manufacturing company Foshan BJ (valid until 24 Dec 2029), under whose certified management system BG panel office furniture is manufactured. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026); that is a supplier on-site audit report, not a product certification.
 
 Our production is panel office furniture, and every quotation says what is included and what is not.
 
@@ -335,7 +371,7 @@ It also keeps our own production honest. Our material-list checks start from the
 
 ## The claim set behind the quotation
 
-BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory plus a 2,000 m² showroom — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029)/14001/45001 management-system certificates manufactured by our manufacturing company Foshan BJ under its certified management system (valid until 24 Dec 2029). We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026); that is a supplier on-site audit report, not a product certification. The details a buyer can check are collected on [the verification page](/verify/).
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory plus a 2,000 m² showroom — exporting to 50 countries at 300 containers a year, with E0 boards, a 5-year warranty and ISO 9001/14001/45001 management-system certificates held by our manufacturing company Foshan BJ (valid until 24 Dec 2029), under whose certified management system BG panel office furniture is manufactured. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026); that is a supplier on-site audit report, not a product certification. The details a buyer can check are collected on [the verification page](/verify/).
 
 ## Questions buyers ask me
 
@@ -521,6 +557,33 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 办公家具的 E0 板和 E1 板，到底差在哪？ (https://www.bgxukun.com/zh/journal/e0-vs-e1-boards-office-furniture/)
+E0 和 E1 是人造板的甲醛释放量等级：E0 更严、释放量更低，E1 相对宽松。等级管的是板材往室内空气里释放什么，不是桌子结不结实、好不好看。我是徐坤，佛山 BG Office Furniture 创始人兼总经理，我们的板式办公家具使用 E0 板材——这篇讲买家该怎么核验这个说法，不管对方是哪家工厂。
+
+## 等级到底测什么
+
+按佛山板式工厂普遍使用的中国板材分级，等级按甲醛释放限量排：买家常遇到的等级里 E1 限量最高，E0 更低，E0 之上还有更严的一级。两张桌子在目录照片里一模一样，差别可能只在这一行——所以等级必须落字，不能只停留在销售话术里。等级名称本身不是证据；证据是检测报告，报告要写清是哪种板、按什么标准测、结果是多少。
+
+## 等级写进 BOM，不写进宣传册
+
+在我们的报价里，板材等级和其它一切同一套纪律：物料清单逐型号写清包含与不包含，如日记《板式办公家具套装报价，到底包含什么？》所写。付定金前，向任何工厂问三件事。报价单里每个型号对应的等级写了没有，还是只写在公司介绍里？支撑这个等级的检测报告是哪份，报告里写的板材类型是不是你实际要买的那种？同一订单里桌类、工位、柜类用的是不是同一等级，还是按产品线悄悄换？三问都能书面回答的工厂，它其它数字也经得起查——这正是《付定金前如何核验佛山办公家具工厂》背后的习惯。
+
+## E0 不承诺什么
+
+E0 是板材释放量等级。它不是整件产品的认证，不替代你目的国自己的进口要求，本身也不说明五金、封边和包装的好坏。如果你的市场有自己的甲醛或材料要求，把要求随询盘一起发来，按你的标准逐单书面答复——和价格、MOQ、交期同一条书面确认纪律。
+
+BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡（西樵工厂 10,000㎡、乐从展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修。我们的制造公司 Foshan BJ office furniture Co., Ltd. 已通过 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000），佳维认证（江苏）有限公司 2026-12-25 发证，有效至 2029-12-24，BG 板式办公家具由制造公司 Foshan BJ 在该认证管理体系下制造。我们是 Bureau Veritas Audited Supplier——验厂报告 MIC-ASR2611191（2026 年 10 月复审），这是供应商现场验厂报告，不是产品认证。事实集中在本站核验页。
+
+## 买家常问我
+
+**E0 比 E1 贵，值得吗？**
+这是市场决定，不是工厂决定。如果你的经销商或工程客户在意室内空气质量，E0 能在质疑出现之前先消除它。我不建议为只停留在口头上的等级付钱：选哪个等级，都要逐型号写进报价单。
+
+**能发板材检测报告吗？**
+把考虑的型号、数量、目的港、目标日期发到 kun@fsbige.com，这些型号对应的板材文件会随书面回复一起给出——先文件、后定金，这个顺序保护双方。
+
+板材等级是报价单里很小的一行，也是最容易核验的一行。一家工厂愿不愿意把这一行写下来，能说明这一页其余内容的成色。
+
 ### 整办公室家具工程的 BOQ 清单，该怎么列？ (https://www.bgxukun.com/zh/journal/how-to-build-an-office-furniture-project-boq/)
 按房间列，不要按产品列：每个房间写清型号、计价单位（件、席或套）、饰面、数量，以及包含什么、不包含什么。这样列的 BOQ，能让承包商拿同一间办公室去比每一家工厂。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；随着我们的工作从经销整柜越来越多走向整办公室工程，这就是我们现在用的清单纪律。
 
@@ -912,6 +975,33 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Чем плиты E0 отличаются от E1 в офисной мебели? (https://www.bgxukun.com/ru/journal/e0-vs-e1-boards-office-furniture/)
+E0 и E1 — это классы эмиссии формальдегида для древесных плит: E0 строже и даёт меньшую эмиссию, E1 мягче. Класс говорит о том, что плита выделяет в воздух помещения, а не о том, насколько стол прочен или красив. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и наша корпусная офисная мебель делается из плит E0 — эта запись объясняет, как покупателю проверять такое утверждение, какая бы фабрика его ни делала.
+
+## Что на самом деле измеряет класс
+
+По китайской классификации плит, которой пользуется большинство фабрик корпусной мебели в Фошане, классы ранжируются по пределу эмиссии формальдегида: у E1 предел самый высокий из классов, с которыми обычно встречается покупатель, у E0 ниже, а над E0 есть ещё более строгий класс. Два стола на фото в каталоге могут выглядеть одинаково и различаться только здесь — именно поэтому класс должен быть записан, а не оставаться продающей фразой. Название класса само по себе не доказательство; доказательство — протокол испытаний, где названы плита, стандарт испытания и результат.
+
+## Класс — в BOM, а не в брошюру
+
+В наших предложениях класс плиты подчиняется той же дисциплине, что и всё остальное: спецификация BOM указывает включённое и не включённое по каждой модели, как в записи о том, что включено в предложение на комплект. До задатка задайте любой фабрике три вопроса. Записан ли класс в предложении против каждой модели, а не только в описании компании? Какой протокол испытаний его подтверждает и назван ли в нём именно тот тип плиты, который вы покупаете? Один ли класс используется для столов, рабочих мест и шкафов в заказе, или он меняется по линейкам? Фабрика, отвечающая на все три письменно, — фабрика, чьи остальные цифры тоже можно проверить; это та же привычка, что и проверка фабрики в Фошане до задатка.
+
+## Чего E0 не обещает
+
+E0 — класс эмиссии плиты. Это не сертификация готового изделия, он не заменяет импортные правила вашей страны назначения и сам по себе ничего не говорит о фурнитуре, кромке и упаковке. Если на вашем рынке есть свои требования к формальдегиду или материалам, пришлите их вместе с запросом и получите ответ по вашему стандарту письменно, по каждому заказу, — то же правило письменного подтверждения, что мы применяем к цене, минимальному заказу и сроку.
+
+BG Office Furniture основана в 2015 году в Фошане, общая площадь 12 000 м² — фабрика 10 000 м² в Сицяо плюс шоурум 2 000 м² в Лэцуне, — экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), выданы 25 декабря 2026 года, действительны до 24 декабря 2029 года, орган — Jiawei Certification (Jiangsu) Co., Ltd.; корпусная офисная мебель BG производится компанией Foshan BJ в рамках этой сертифицированной системы менеджмента. Мы — Bureau Veritas Audited Supplier, отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года), отчёт о выездном аудите поставщика, а не сертификация продукции. Факты собраны в одном месте на [странице проверки](/ru/verify/).
+
+## Вопросы, которые задают покупатели
+
+**Стоит ли платить больше за E0 вместо E1?**
+Это решение рынка, а не фабрики. Если ваши дилеры или проектные клиенты спрашивают о качестве воздуха в помещении, E0 снимает возражение до того, как оно прозвучало. Я бы не платил за класс, который существует только на словах: какой бы класс вы ни выбрали, зафиксируйте его письменно по каждой модели в предложении.
+
+**Можете прислать протокол испытаний плиты?**
+Напишите на [kun@fsbige.com](mailto:kun@fsbige.com) модели, которые рассматриваете, количество, порт назначения и целевую дату, и документация на плиты для этих моделей будет частью письменного ответа — сначала документы, потом задаток: такой порядок защищает обе стороны.
+
+Класс плиты — маленькая строка в коммерческом предложении. Это также одна из самых лёгких для проверки строк, и готовность фабрики записать её многое говорит об остальной странице.
+
 ### Как составить BOQ для проекта мебели целого офиса? (https://www.bgxukun.com/ru/journal/how-to-build-an-office-furniture-project-boq/)
 Стройте по комнатам, а не по продуктам: для каждой комнаты укажите модель, единицу подсчёта (штука, место или комплект), отделку, количество и то, что включено и не включено. BOQ, построенная так, позволяет подрядчику оценить один и тот же офис у каждой фабрики. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и это дисциплина списка, которую мы теперь используем, по мере того как всё больше нашей работы переходит от дилерских контейнеров к проектам целых офисов.
 
