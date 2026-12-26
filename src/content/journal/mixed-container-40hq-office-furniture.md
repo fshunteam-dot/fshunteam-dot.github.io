@@ -53,3 +53,5 @@ No, if each model carries its own BOM. Inspection then checks named parts per mo
 Your model list with quantities, destination port and target date, to [kun@fsbige.com](mailto:kun@fsbige.com). If you are still choosing models, send the categories and the office size and we will propose a mix from the current series.
 
 A mixed container is not a compromise. Planned properly, it is how a dealer turns one shipment into a complete, sellable office.
+
+For the arithmetic behind a mixed load, see [how many office desks fit in a 40HQ container](/journal/how-many-office-desks-fit-in-a-40hq-container/).

@@ -53,3 +53,5 @@ BG Office Furniture 2015 年成立于佛山，总面积 12,000㎡——西樵工
 型号清单加数量、目的港与目标日期，发到 [kun@fsbige.com](mailto:kun@fsbige.com)。还在选型阶段的，发品类和办公室规模，我们从当前系列提出混柜方案。
 
 混柜不是将就。规划得当，它是经销商把一柜货变成一间完整、可售办公室的方法。
+
+混柜背后的算法见[一个40HQ高柜能装多少张办公桌](/zh/journal/how-many-office-desks-fit-in-a-40hq-container/)。

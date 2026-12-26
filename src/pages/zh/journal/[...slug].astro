@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 const { post, all } = Astro.props;
 const { Content } = await render(post);
 const related = all.filter((x: any) => x.id !== post.id).slice(0, 2);
-const RU_SLUGS = ['five-sets-in-erbil', 'mixed-container-40hq-office-furniture', 'what-to-watch-in-2027-office-furniture-design', 'how-to-build-an-office-furniture-project-boq', 'e0-vs-e1-boards-office-furniture'];
+const RU_SLUGS = ['five-sets-in-erbil', 'mixed-container-40hq-office-furniture', 'what-to-watch-in-2027-office-furniture-design', 'how-to-build-an-office-furniture-project-boq', 'e0-vs-e1-boards-office-furniture', 'how-many-office-desks-fit-in-a-40hq-container'];
 const pub = post.data.pubDate.toISOString();
 const mod = (post.data.updatedDate ?? post.data.pubDate).toISOString();
 const jsonLd = [
