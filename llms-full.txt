@@ -139,6 +139,33 @@ E0 и E1 — классы эмиссии формальдегида для др�
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### What I brought home from Cologne 2026: material boards before model names (https://www.bgxukun.com/journal/cologne-2026-material-boards-observation/)
+The most useful thing I saw in Cologne in 2026 was not a desk. It was the material boards. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and I walked the fair as an observer — the exhibits I describe here are other makers' work, noted for learning, not BG products.
+
+## Boards organised by how people work
+
+On the stands I studied longest, colour and material samples were not arranged as a rainbow. They were grouped by work mode: boards for workshop and meeting settings, boards for focus and retreat, boards for socialising and sharing. The same family of surfaces changed temperature from group to group — warmer and softer where people gather, quieter where one person concentrates. For a dealer, that grouping is a selling tool: a client choosing a meeting room and a focus corner in the same order is really choosing two atmospheres, and the quotation should let them see both before anything is cut.
+
+## What this changes in a quotation
+
+A panel-furniture quotation usually names a model and a colour code. Cologne reminded me that the colour code is the weakest line on the page. What protects both sides is the written layer around it: which board grade sits under the surface, as I set out in [E0 versus E1 boards](/journal/e0-vs-e1-boards-office-furniture/); what each set includes and does not include, as in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/); and a physical swatch confirmed against the production batch, not only a screen image. When a project mixes meeting, focus and social areas, ask for the material board per area in writing, room by room — the same discipline as [building a project BOQ](/journal/how-to-build-an-office-furniture-project-boq/).
+
+## Observation, not imitation
+
+I do not copy another brand's board, and a fair photograph is not a product claim. What I bring home is a method: decide the atmosphere per work mode first, then let model, board grade and colour follow in writing. That is the order we now use when a dealer sends a floor plan — and it is also how I judged the 2027 ranges in [what to watch in 2027 office furniture design](/journal/what-to-watch-in-2027-office-furniture-design/).
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+
+## Questions buyers ask me
+
+**Can you match a colour from a fair photograph?**
+Send the photograph with the models, quantity, destination port and target date to [kun@fsbige.com](mailto:kun@fsbige.com). We answer against physical swatches and board grades in writing, per order — a screen colour alone is never the confirmation.
+
+**Are the Cologne exhibits BG products?**
+No. They are other makers' exhibits that I observed for learning. BG models are the ones in our own catalogue, quoted with a written bill of materials.
+
+A fair is worth the flight when it changes a document back home. Cologne changed our material-board page, and that page now travels with every project quotation.
+
 ### What is the difference between E0 and E1 boards in office furniture? (https://www.bgxukun.com/journal/e0-vs-e1-boards-office-furniture/)
 E0 and E1 are formaldehyde-emission grades for wood-based boards: E0 is the stricter, lower-emission grade, E1 the looser one. The grade is about what the board releases into indoor air, not about how strong or how pretty the desk is. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and our panel office furniture is made with E0 boards — this entry explains how a buyer should check that claim, whoever the factory is.
 
@@ -167,23 +194,23 @@ Ask us at [kun@fsbige.com](mailto:kun@fsbige.com) with the models you are consid
 A board grade is a small line in a quotation. It is also one of the easiest lines to verify, and a factory's willingness to write it down tells you a lot about the rest of the page.
 
 ### How many office desks fit in a 40HQ container? (https://www.bgxukun.com/journal/how-many-office-desks-fit-in-a-40hq-container/)
-There is no single number, because desks ship flat-packed in cartons and cartons differ by model. The honest answer is a method: add up the carton volume (CBM) of everything in the order, then compare it with the usable space of a 40HQ — roughly 67 to 70 CBM of cartons in practice, not the full internal volume printed on a container spec sheet. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is the calculation I ask buyers to run with us before any container is booked.
+There is no single number, because desks ship flat-packed in cartons and cartons differ by model. The honest answer is a method: add up the carton volume (CBM) of everything in the order, then compare it with the usable space of a 40HQ — roughly 65 to 68 CBM of cartons in practice, not the full internal volume printed on a container spec sheet. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is the calculation I ask buyers to run with us before any container is booked.
 
 ## The three numbers that decide it
 
 **1. Carton CBM per model.** For each desk model, carton length × width × height in metres gives CBM per carton; multiply by cartons per desk and by quantity. A desk with a side cabinet and a modesty panel is rarely one carton — count every carton in the set, the same discipline as the included / not-included lists in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/).
 
-**2. Usable container space.** A 40HQ is about 12.03 × 2.35 × 2.69 m inside, which multiplies to roughly 76 CBM on paper. Cartons never fill it perfectly: door clearance, uneven carton heights and stacking limits mean experienced loaders plan on about 67–70 CBM of carton volume. Anyone who divides 76 by your carton size is giving you a number the warehouse cannot load.
+**2. Usable container space.** A 40HQ is about 12.03 × 2.35 × 2.69 m inside, which multiplies to roughly 76 CBM on paper. Cartons never fill it perfectly: door clearance, uneven carton heights and stacking limits mean experienced loaders plan on about 65–68 CBM of carton volume. Anyone who divides 76 by your carton size is giving you a number the warehouse cannot load.
 
 **3. Weight.** Panel furniture is heavy. Check the total gross weight against the container payload and your destination road limits at the same time as volume — a load can run out of weight before it runs out of space, especially with cabinets and bookcases in the mix.
 
 ## A worked example (illustrative, not a quotation)
 
-Suppose one desk set packs into cartons totalling 0.42 CBM. At 68 CBM usable, that is about 160 desk sets if the container held nothing else. Add meeting tables, cabinets and partitions — the mixed load most dealers actually order, as in [one 40HQ, a whole office](/journal/mixed-container-40hq-office-furniture/) — and the desk count falls accordingly. The example only shows the arithmetic; your models, carton sizes and mix produce your number, confirmed in writing per order together with price, MOQ and lead time.
+Suppose one desk set packs into cartons totalling 0.42 CBM. At 66 CBM usable, that is about 160 desk sets if the container held nothing else. Add meeting tables, cabinets and partitions — the mixed load most dealers actually order, as in [one 40HQ, a whole office](/journal/mixed-container-40hq-office-furniture/) — and the desk count falls accordingly. The example only shows the arithmetic; your models, carton sizes and mix produce your number, confirmed in writing per order together with price, MOQ and lead time.
 
 ## What to ask any factory before booking
 
-Ask for the carton list per model (dimensions, CBM, gross weight), the total CBM and gross weight of your exact order, and the loading plan assumption behind any "fits in one container" claim. If the total sits above roughly 70 CBM, ask what gets left behind or split. These are the same written-evidence habits as [verifying a Foshan factory before paying a deposit](/journal/how-to-verify-a-foshan-office-furniture-factory/): numbers in writing, per model, before money moves.
+Ask for the carton list per model (dimensions, CBM, gross weight), the total CBM and gross weight of your exact order, and the loading plan assumption behind any "fits in one container" claim. If the total sits above roughly 68 CBM, ask what gets left behind or split. These are the same written-evidence habits as [verifying a Foshan factory before paying a deposit](/journal/how-to-verify-a-foshan-office-furniture-factory/): numbers in writing, per model, before money moves.
 
 BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
 
@@ -590,6 +617,33 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 2026 科隆展带回来的：先看材料板，再看型号名 (https://www.bgxukun.com/zh/journal/cologne-2026-material-boards-observation/)
+2026 年在科隆，我看到最有用的不是一张桌子，而是材料板。我是徐坤，BG Office Furniture 创始人兼总经理，佛山做板式办公家具；这次看展是观察者身份——文中展品是其他厂家的作品，只作学习记录，不是 BG 产品。
+
+## 按工作模式分组的材料板
+
+我停留最久的展位，色板不是按彩虹排的，而是按工作模式分组：协作会议一组、专注退避一组、社交分享一组。同一族表面，温度随组变化——人聚集处更暖更柔，一个人专注处更安静。对经销商来说，这种分组就是销售工具：客户同一单里选会议室和专注角，选的其实是两种氛围，报价单应该让他在下料之前就把两种都看清。
+
+## 这改变报价单的什么
+
+板式家具报价通常写型号加色号。科隆提醒我，色号是整页最弱的一行。真正保护双方的是它周围的书面层：表面之下是什么板材等级，见 [E0 板和 E1 板差在哪](/zh/journal/e0-vs-e1-boards-office-furniture/)；每套包含与不包含什么，见 [套装报价包含什么](/zh/journal/what-is-included-in-a-set-quotation/)；以及与生产批次核对的实物色板，不只是屏幕图。项目里会议、专注、社交区并存时，要求按区域逐间写清材料板——和 [工程 BOQ 清单怎么列](/zh/journal/how-to-build-an-office-furniture-project-boq/) 是同一套纪律。
+
+## 观察，不是模仿
+
+我不抄别家的材料板，展会照片也不是产品宣称。我带回来的是一种方法：先按工作模式定氛围，再让型号、板材等级和颜色落到纸面。经销商发来平面图时，我们现在就按这个顺序走；这也是我看 2027 年款式的尺子，见 [经销商选 2027 年款式该盯住什么](/zh/journal/what-to-watch-in-2027-office-furniture-design/)。
+
+BG Office Furniture 2015 年成立于佛山，总面积 12,000㎡（西樵工厂 10,000㎡、乐从展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修。制造公司 Foshan BJ office furniture Co., Ltd. 持 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000）三体系证书，佳维认证（江苏）有限公司 2026-12-25 发证、有效至 2029-12-24，BG 板式办公家具由 Foshan BJ 在该体系下制造。我们是 Bureau Veritas Audited Supplier，验厂报告 MIC-ASR2611191（2026 年 10 月复审），是供应商现场审核报告，不是产品认证。事实集中在[核验页](/zh/verify/)。
+
+## 买家常问我
+
+**能按展会照片对色吗？**
+把照片连同型号、数量、目的港和目标日期发到 [kun@fsbige.com](mailto:kun@fsbige.com)，我们按实物色板与板材等级逐单书面回复——屏幕颜色永远不作确认依据。
+
+**科隆展品是 BG 产品吗？**
+不是。那是我观察学习的其他厂家展品。BG 型号以自有目录为准，报价附书面物料清单。
+
+展会值回机票，是因为它改变了家里的一份文件。科隆改变了我们的材料板页，这页现在跟着每份工程报价走。
+
 ### 办公家具的 E0 板和 E1 板，到底差在哪？ (https://www.bgxukun.com/zh/journal/e0-vs-e1-boards-office-furniture/)
 E0 和 E1 是人造板的甲醛释放量等级：E0 更严、释放量更低，E1 相对宽松。等级管的是板材往室内空气里释放什么，不是桌子结不结实、好不好看。我是徐坤，佛山 BG Office Furniture 创始人兼总经理，我们的板式办公家具使用 E0 板材——这篇讲买家该怎么核验这个说法，不管对方是哪家工厂。
 
@@ -618,23 +672,23 @@ BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡（西樵工厂
 板材等级是报价单里很小的一行，也是最容易核验的一行。一家工厂愿不愿意把这一行写下来，能说明这一页其余内容的成色。
 
 ### 一个40HQ高柜能装多少张办公桌？ (https://www.bgxukun.com/zh/journal/how-many-office-desks-fit-in-a-40hq-container/)
-没有一个固定数字，因为办公桌是拆装纸箱出货，不同型号纸箱尺寸不同。诚实的答案是一套方法：把订单里所有纸箱的体积（CBM）加总，再和 40HQ 的实际可用空间比——实际能装的纸箱体积大约 67 到 70 CBM，不是柜子规格表上印的内部容积。我是徐坤，BG Office Furniture 创始人兼总经理，这就是订柜前我请买家和我们一起算的账。
+没有一个固定数字，因为办公桌是拆装纸箱出货，不同型号纸箱尺寸不同。诚实的答案是一套方法：把订单里所有纸箱的体积（CBM）加总，再和 40HQ 的实际可用空间比——实际能装的纸箱体积大约 65 到 68 CBM，不是柜子规格表上印的内部容积。我是徐坤，BG Office Furniture 创始人兼总经理，这就是订柜前我请买家和我们一起算的账。
 
 ## 决定装多少的三个数字
 
 **1. 每个型号的纸箱 CBM。** 纸箱长×宽×高（米）等于单箱 CBM，再乘每套箱数和数量。带副柜和挡板的桌子很少只有一个箱子——套装里的每个箱子都要算，和[套装报价包含什么](/zh/journal/what-is-included-in-a-set-quotation/)里的包含/不包含清单是同一套纪律。
 
-**2. 集装箱实际可用空间。** 40HQ 内部约 12.03 × 2.35 × 2.69 米，纸面乘出来约 76 CBM。纸箱永远填不满：柜门间隙、箱高不一、堆码限制，有经验的装柜按约 67–70 CBM 纸箱体积做计划。谁拿 76 除以你的纸箱尺寸，谁给的数字仓库就装不出来。
+**2. 集装箱实际可用空间。** 40HQ 内部约 12.03 × 2.35 × 2.69 米，纸面乘出来约 76 CBM。纸箱永远填不满：柜门间隙、箱高不一、堆码限制，有经验的装柜按约 65–68 CBM 纸箱体积做计划。谁拿 76 除以你的纸箱尺寸，谁给的数字仓库就装不出来。
 
 **3. 重量。** 板式家具很重。算体积的同时核总毛重对柜子载重和目的地道路限重——一柜货可能先超重、后满仓，混装文件柜和书柜时尤其如此。
 
 ## 一个算例（示意，非报价）
 
-假设一套桌的纸箱合计 0.42 CBM。按 68 CBM 可用空间，整柜只装这一种桌约 160 套。再加会议桌、文件柜、隔断——也就是经销商真正下的混柜单，见[一个40HQ装下整间办公室](/zh/journal/mixed-container-40hq-office-furniture/)——桌子的数量相应减少。算例只演示算法；你的型号、纸箱尺寸和搭配算出你的数字，与价格、MOQ、交期一起逐单书面确认。
+假设一套桌的纸箱合计 0.42 CBM。按 66 CBM 可用空间，整柜只装这一种桌约 160 套。再加会议桌、文件柜、隔断——也就是经销商真正下的混柜单，见[一个40HQ装下整间办公室](/zh/journal/mixed-container-40hq-office-furniture/)——桌子的数量相应减少。算例只演示算法；你的型号、纸箱尺寸和搭配算出你的数字，与价格、MOQ、交期一起逐单书面确认。
 
 ## 订柜前向任何工厂要什么
 
-要每个型号的纸箱清单（尺寸、CBM、毛重）、你这张订单的总 CBM 和总毛重，以及"一柜装得下"这个说法背后的装载假设。如果总 CBM 超过约 70，问清什么会被留下或拆柜。这和[付定金前如何核验佛山办公家具工厂](/zh/journal/how-to-verify-a-foshan-office-furniture-factory/)是同一套书面证据习惯：数字写下来、按型号、钱动之前。
+要每个型号的纸箱清单（尺寸、CBM、毛重）、你这张订单的总 CBM 和总毛重，以及"一柜装得下"这个说法背后的装载假设。如果总 CBM 超过约 68，问清什么会被留下或拆柜。这和[付定金前如何核验佛山办公家具工厂](/zh/journal/how-to-verify-a-foshan-office-furniture-factory/)是同一套书面证据习惯：数字写下来、按型号、钱动之前。
 
 BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡——西樵工厂 10,000㎡加乐从展厅 2,000㎡——出口 50 国、年出货 300 柜、E0 板材、5 年保修。我们的制造公司 Foshan BJ office furniture Co., Ltd. 持有 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000）证书，佳维认证（江苏）有限公司 2026-12-25 发证、有效至 2029-12-24；BG 板式办公家具由 Foshan BJ 在该认证管理体系下制造。我们是 Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026)，这是供应商现场验厂报告，不是产品认证。事实集中在[核验页](/zh/verify/)。
 
@@ -1041,6 +1095,33 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Что я привёз из Кёльна-2026: сначала планшеты материалов, потом названия моделей (https://www.bgxukun.com/ru/journal/cologne-2026-material-boards-observation/)
+Самое полезное, что я увидел в Кёльне в 2026 году, — не стол. Это планшеты материалов. Я Кунь Сюй, основатель и генеральный директор BG Office Furniture из Фошаня, и ходил по выставке как наблюдатель: экспонаты, о которых я пишу, — работа других производителей, отмеченная для учёбы, а не продукция BG.
+
+## Планшеты по режимам работы
+
+На стендах, где я задержался дольше всего, образцы цвета и материалов были разложены не радугой, а по режимам работы: для встреч и совместной работы, для концентрации и уединения, для общения и обмена. Одно семейство поверхностей меняло температуру от группы к группе — теплее и мягче там, где собираются люди, тише там, где человек работает один. Для дилера такая группировка — инструмент продаж: клиент, выбирающий в одном заказе переговорную и уголок концентрации, выбирает две атмосферы, и предложение должно показать обе до раскроя.
+
+## Что это меняет в предложении
+
+Коммерческое предложение на корпусную мебель обычно называет модель и код цвета. Кёльн напомнил: код цвета — самая слабая строка на странице. Обе стороны защищает письменный слой вокруг него: какой класс плиты под поверхностью, как в записи [E0 или E1](/ru/journal/e0-vs-e1-boards-office-furniture/); что входит и не входит в каждый комплект; и физический образец, сверенный с производственной партией, а не только картинка на экране. Когда в проекте соседствуют зоны встреч, концентрации и общения, требуйте планшет материалов по каждой зоне письменно, комната за комнатой — та же дисциплина, что и в [ведомости проекта BOQ](/ru/journal/how-to-build-an-office-furniture-project-boq/).
+
+## Наблюдение, а не подражание
+
+Я не копирую чужие планшеты, а фотография с выставки — не заявление о продукте. Домой я привёз метод: сначала атмосфера по режиму работы, затем модель, класс плиты и цвет — письменно. В таком порядке мы теперь работаем, когда дилер присылает план этажа.
+
+BG Office Furniture основана в 2015 году в Фошане, общая площадь 12 000 м² — завод 10 000 м² в Сицяо и шоурум 2 000 м² в Лэцуне, экспорт в 50 стран, 300 контейнеров в год, плиты E0 и гарантия 5 лет. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), сертификаты выданы Jiawei Certification (Jiangsu) Co., Ltd. 25 декабря 2026 года и действуют до 24 декабря 2029 года; корпусная мебель BG производится Foshan BJ в этой сертифицированной системе менеджмента. Мы — Bureau Veritas Audited Supplier, отчёт аудита № MIC-ASR2611191 (повторный аудит, октябрь 2026 года), это отчёт выездного аудита поставщика, а не сертификация продукции. Факты собраны на [странице проверки](/ru/verify/).
+
+## Вопросы покупателей
+
+**Можно подобрать цвет по фотографии с выставки?**
+Пришлите фотографию вместе с моделями, количеством, портом назначения и целевой датой на [kun@fsbige.com](mailto:kun@fsbige.com). Отвечаем по физическим образцам и классам плит письменно, по каждому заказу: цвет на экране никогда не служит подтверждением.
+
+**Экспонаты из Кёльна — продукция BG?**
+Нет. Это экспонаты других производителей, которые я изучал. Модели BG — те, что в нашем каталоге, с письменной ведомостью материалов в предложении.
+
+Выставка окупает перелёт, когда меняет документ дома. Кёльн изменил нашу страницу планшетов материалов, и теперь она едет с каждым проектным предложением.
+
 ### Чем плиты E0 отличаются от E1 в офисной мебели? (https://www.bgxukun.com/ru/journal/e0-vs-e1-boards-office-furniture/)
 E0 и E1 — это классы эмиссии формальдегида для древесных плит: E0 строже и даёт меньшую эмиссию, E1 мягче. Класс говорит о том, что плита выделяет в воздух помещения, а не о том, насколько стол прочен или красив. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и наша корпусная офисная мебель делается из плит E0 — эта запись объясняет, как покупателю проверять такое утверждение, какая бы фабрика его ни делала.
 
@@ -1069,23 +1150,23 @@ BG Office Furniture основана в 2015 году в Фошане, обща�
 Класс плиты — маленькая строка в коммерческом предложении. Это также одна из самых лёгких для проверки строк, и готовность фабрики записать её многое говорит об остальной странице.
 
 ### Сколько офисных столов помещается в контейнер 40HQ? (https://www.bgxukun.com/ru/journal/how-many-office-desks-fit-in-a-40hq-container/)
-Одной цифры нет: столы отгружаются в разобранном виде в коробках, а коробки у каждой модели свои. Честный ответ — метод: сложите объём всех коробок заказа (CBM) и сравните с полезным пространством 40HQ — на практике около 67–70 CBM коробок, а не полный внутренний объём из спецификации контейнера. Я Кунь Сюй, основатель и генеральный директор BG Office Furniture в Фошане, и это расчёт, который я прошу покупателей делать вместе с нами до бронирования контейнера.
+Одной цифры нет: столы отгружаются в разобранном виде в коробках, а коробки у каждой модели свои. Честный ответ — метод: сложите объём всех коробок заказа (CBM) и сравните с полезным пространством 40HQ — на практике около 65–68 CBM коробок, а не полный внутренний объём из спецификации контейнера. Я Кунь Сюй, основатель и генеральный директор BG Office Furniture в Фошане, и это расчёт, который я прошу покупателей делать вместе с нами до бронирования контейнера.
 
 ## Три цифры, которые всё решают
 
 **1. CBM коробок каждой модели.** Длина × ширина × высота коробки в метрах даёт CBM одной коробки; умножьте на число коробок в комплекте и на количество. Стол с приставной тумбой и экраном редко укладывается в одну коробку — считайте каждую, та же дисциплина, что и списки «включено / не включено» в [составе комплектного предложения](/ru/journal/mixed-container-40hq-office-furniture/).
 
-**2. Полезное пространство контейнера.** Внутри 40HQ примерно 12,03 × 2,35 × 2,69 м — на бумаге около 76 CBM. Коробки никогда не заполняют его идеально: зазор у дверей, разная высота коробок, ограничения штабелирования. Опытные загрузчики планируют около 67–70 CBM объёма коробок. Кто делит 76 на размер вашей коробки, тот даёт цифру, которую склад не загрузит.
+**2. Полезное пространство контейнера.** Внутри 40HQ примерно 12,03 × 2,35 × 2,69 м — на бумаге около 76 CBM. Коробки никогда не заполняют его идеально: зазор у дверей, разная высота коробок, ограничения штабелирования. Опытные загрузчики планируют около 65–68 CBM объёма коробок. Кто делит 76 на размер вашей коробки, тот даёт цифру, которую склад не загрузит.
 
 **3. Вес.** Корпусная мебель тяжёлая. Проверяйте общий вес брутто против грузоподъёмности контейнера и дорожных лимитов в пункте назначения одновременно с объёмом — груз может исчерпать вес раньше объёма, особенно со шкафами и стеллажами.
 
 ## Пример расчёта (иллюстрация, не предложение)
 
-Допустим, коробки одного комплекта стола занимают 0,42 CBM. При 68 CBM полезного пространства это около 160 комплектов, если в контейнере только они. Добавьте столы для переговоров, шкафы и перегородки — смешанный груз, который дилеры заказывают на самом деле, — и число столов соответственно уменьшится. Пример показывает только арифметику; ваши модели, размеры коробок и состав дают вашу цифру, подтверждаемую письменно по каждому заказу вместе с ценой, MOQ и сроком.
+Допустим, коробки одного комплекта стола занимают 0,42 CBM. При 66 CBM полезного пространства это около 160 комплектов, если в контейнере только они. Добавьте столы для переговоров, шкафы и перегородки — смешанный груз, который дилеры заказывают на самом деле, — и число столов соответственно уменьшится. Пример показывает только арифметику; ваши модели, размеры коробок и состав дают вашу цифру, подтверждаемую письменно по каждому заказу вместе с ценой, MOQ и сроком.
 
 ## Что запросить у любого завода до бронирования
 
-Список коробок по каждой модели (размеры, CBM, вес брутто), общий CBM и вес брутто вашего заказа и допущение о загрузке за утверждением «всё поместится в один контейнер». Если итог выше примерно 70 CBM, спросите, что останется или уйдёт вторым контейнером. Это та же привычка письменных доказательств, что и при проверке завода до депозита: цифры письменно, по моделям, до движения денег.
+Список коробок по каждой модели (размеры, CBM, вес брутто), общий CBM и вес брутто вашего заказа и допущение о загрузке за утверждением «всё поместится в один контейнер». Если итог выше примерно 68 CBM, спросите, что останется или уйдёт вторым контейнером. Это та же привычка письменных доказательств, что и при проверке завода до депозита: цифры письменно, по моделям, до движения денег.
 
 BG Office Furniture основана в 2015 году в Фошане: 12 000 м² в общей сложности — завод 10 000 м² в Сицяо и шоурум 2 000 м² в Лэцуне, экспорт в 50 стран, 300 контейнеров в год, плиты E0 и гарантия 5 лет. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), выданы 25 декабря 2026 года Jiawei Certification (Jiangsu) Co., Ltd., действительны до 24 декабря 2029 года; корпусная офисная мебель BG производится Foshan BJ в этой сертифицированной системе менеджмента. Мы — Bureau Veritas Audited Supplier, Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026): это отчёт выездного аудита поставщика, а не сертификация продукции. Факты собраны на [странице проверки](/ru/verify/).
 
