@@ -61,6 +61,9 @@ Room by room: for each room list the model, counting unit (piece, seat or set), 
 ### What is the difference between E0 and E1 boards?
 E0 and E1 are formaldehyde-emission grades for wood-based boards: E0 is the stricter, lower-emission grade, E1 the looser one. BG panel office furniture uses E0 boards. Whichever grade a factory offers, get it written per model in the quotation and ask for the board test report naming the board type and standard. See the journal entry on E0 and E1 boards.
 
+### How should a meeting table handle cables and power?
+By the cable route: desktop grommets when the room has floor boxes (BG-2593MT and BG-2593MT24 carry two), a fitted power box only with plug standard and voltage confirmed in writing per order, and an under-top tray as a named BOM line. Send room size and seat count with the enquiry. See the journal entry on meeting table cable management.
+
 ### Does BG support OEM/ODM and mixed containers?
 Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.
 
@@ -97,6 +100,9 @@ MIC-ASR2611191 是 Bureau Veritas 供应商现场审核报告（2026 年 10 月�
 
 ### E0 板和 E1 板有什么区别？
 E0 与 E1 是人造板甲醛释放量等级：E0 更严、释放量更低，E1 相对宽松。BG 板式办公家具使用 E0 板材。无论工厂报哪个等级，都要逐型号写进报价单，并索要写明板材类型与检测标准的检测报告。详见日记《办公家具的 E0 板和 E1 板，到底差在哪？》。
+
+### 会议桌的线缆和电源怎么处理？
+按线缆路线定：房间有地面插座用桌面线孔（BG-2593MT 与 BG-2593MT24 为双线孔），嵌入式电源盒必须逐单书面确认插头制式与电压，桌下线槽作为 BOM 明列行。询盘带房间尺寸与座位数。详见日记《会议桌的线缆和电源，该怎么处理？》。
 
 ### 支持 OEM/ODM 与混柜吗？
 支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。
@@ -135,10 +141,44 @@ MIC-ASR2611191 — отчёт Bureau Veritas о выездном аудите п
 ### Чем плиты E0 отличаются от E1?
 E0 и E1 — классы эмиссии формальдегида для древесных плит: E0 строже и даёт меньшую эмиссию, E1 мягче. Корпусная офисная мебель BG делается из плит E0. Какой бы класс ни предлагала фабрика, зафиксируйте его письменно по каждой модели в предложении и запросите протокол испытаний с типом плиты и стандартом. См. запись в дневнике о плитах E0 и E1.
 
+### Как стол для переговоров должен обращаться с кабелями и питанием?
+По маршруту кабелей: настольные кабель-каналы, когда в комнате есть напольные лючки (BG-2593MT и BG-2593MT24 несут два), встроенный блок питания только со стандартом вилки и напряжением, подтверждёнными письменно по заказу, и подстольный лоток как названная строка BOM. Пришлите размер комнаты и число мест с запросом. См. запись в дневнике о кабельном менеджменте стола для переговоров.
+
 ### Поддерживает ли BG OEM/ODM и смешанные контейнеры?
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### How should a meeting table handle cables and power? (https://www.bgxukun.com/journal/meeting-table-cable-management/)
+Choose a meeting table by the cable route, not by the tabletop photo. Power and data have to reach the table from somewhere — a floor box, a wall outlet or a ceiling drop — and the right fitting depends on that route and on how many seats need charging at once. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan; this entry is how I ask buyers to settle the question before production, whichever factory they order from.
+
+## Three fittings, three different jobs
+
+A **desktop grommet** is a capped hole in the top: cables pass through to an outlet below. It contains no electrical parts, which makes it the clean default when the room already has floor boxes. Our rectangular meeting tables BG-2593MT and the longer BG-2593MT24 are made with two desktop grommets, positioned against the seating layout.
+
+A **fitted power box** puts sockets and ports into the top itself. It is convenient, and it is also an electrical component: plug type, voltage and local wiring rules differ by destination country, so the specification belongs in the quotation in writing, per order — never assumed from a scene photograph.
+
+An **under-top cable tray** keeps the run from grommet to floor tidy and off the floor. Whether a tray is included, and its size, is a bill-of-materials line, not a verbal promise. And sometimes the right answer is no fitting at all: our round BG-2593MT12 huddle table is supplied without a grommet in standard configuration, and adding one is a per-order confirmation.
+
+## Seats and room first, fittings second
+
+Cable positions only work when the table length matches the seat count and chairs still have circulation space behind them. Send the room dimensions, seat count and preferred table length with the enquiry; the quotation then states the exact size, finish, board grade — BG panel furniture uses E0 boards, as explained in [the E0 and E1 board guide](/journal/e0-vs-e1-boards-office-furniture/) — and grommet or power positions on a drawing before production. The same discipline runs through [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/): included and not included, named per model.
+
+## What to confirm in writing
+
+Ask for five things: a drawing showing table size, seat count and cable positions; BOM lines for top, frames, cable fittings and packing; board grade and finish code per component; if a power box is fitted, its plug standard, voltage and ports; and the warranty scope in writing. Price, MOQ and lead time are confirmed in the quotation for your models and quantities, as with every order.
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+
+## Questions buyers ask me
+
+**Are two grommets enough for a boardroom?**
+For most rectangular tables, two grommets placed against the seating layout cover laptops and a conference phone without cables crossing the table. If every seat charges all day, say so in the enquiry — the fitting plan changes with the seat count, and it is cheaper to draw it correctly than to drill a finished top.
+
+**Can the power box match our country's plugs?**
+Send your plug standard and voltage with the enquiry. The module is specified and confirmed in writing per order, because an electrical fitting that does not match the destination is not a small mistake.
+
+A meeting table is judged in the photograph by its top, and in daily use by its cables. Settle the cable route on paper first, and the table will look as clean in the room as it did in the catalogue. Questions with your room size and seat count are welcome at [kun@fsbige.com](mailto:kun@fsbige.com).
+
 ### What I brought home from Cologne 2026: material boards before model names (https://www.bgxukun.com/journal/cologne-2026-material-boards-observation/)
 The most useful thing I saw in Cologne in 2026 was not a desk. It was the material boards. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and I walked the fair as an observer — the exhibits I describe here are other makers' work, noted for learning, not BG products.
 
@@ -617,6 +657,37 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 会议桌的线缆和电源，该怎么处理？ (https://www.bgxukun.com/zh/journal/meeting-table-cable-management/)
+选会议桌，先看线怎么走，再看桌面照片。电源和数据总要从某个地方接到桌面——地面插座、墙面插座，或者天花吊线——用哪种配件，取决于这条路线，也取决于同时有多少个座位要充电。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；这篇写的是我请买家在生产前先定下来的问法，不管向哪家工厂下单都适用。
+
+## 三种配件，三种活
+
+**桌面线孔**是桌面上一个带盖的孔，线穿过去接桌下的插座。它不含任何电气部件，会议室已有地面插座时，这是最干净的默认方案。我们的矩形会议桌 BG-2593MT 和加长款 BG-2593MT24 都做双桌面线孔，位置按座位布局定。
+
+**嵌入式电源盒**把插座和接口直接做进桌面。方便，但它同时是电气部件：插头制式、电压和当地布线规则各国不同，规格必须逐单写进报价单书面确认，不能看着场景图想当然。
+
+**桌下线槽**让从线孔到地面的这一段线收整齐、不拖地。有没有线槽、多大尺寸，是物料清单里的一行，不是口头承诺。有些时候正确答案是什么都不装：我们的圆形小洽谈桌 BG-2593MT12 标准配置不带线孔，要加，逐单确认。
+
+## 先定座位和房间，再定配件
+
+桌长和座位数对不上、椅子后面没有走动空间，线孔位置再准也白搭。询盘时把房间尺寸、座位数和想要的桌长一起发来；报价单随之写明准确尺寸、饰面、板材等级——BG 板式家具用 E0 板材，见日记《办公家具的 E0 板和 E1 板，到底差在哪？》——以及线孔或电源位置，生产前出图确认。这和《板式办公家具套装报价，到底包含什么？》是同一套纪律：逐型号写清包含与不包含。
+
+## 书面确认五件事
+
+要五样东西：标明桌尺寸、座位数和线缆位置的图纸；桌面、桌架、线缆配件和包装的 BOM 行；每个部件的板材等级和饰面编号；如果装电源盒，它的插头制式、电压和接口；以及书面保修范围。价格、MOQ 和交期按你的型号和数量在报价单里确认，和每一单一样。
+
+BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡（西樵工厂 10,000㎡、乐从展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修。我们的制造公司 Foshan BJ office furniture Co., Ltd. 已通过 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000），佳维认证（江苏）有限公司 2026-12-25 发证，有效至 2029-12-24，BG 板式办公家具由制造公司 Foshan BJ 在该认证管理体系下制造。我们是 Bureau Veritas Audited Supplier——验厂报告 MIC-ASR2611191（2026 年 10 月复审），这是供应商现场验厂报告，不是产品认证。事实集中在本站核验页。
+
+## 买家常问我
+
+**两个线孔够一个董事会会议室用吗？**
+多数矩形会议桌，两个线孔按座位布局放好，笔记本加一部会议电话够用，线不用横穿桌面。如果每个座位全天充电，询盘时就说明——配件方案随座位数变，图纸上画对，比在成品桌面上补孔便宜得多。
+
+**电源盒能配我们国家的插头吗？**
+把插头制式和电压随询盘发来。模块逐单指定、书面确认，因为电气配件和目的地对不上，不是小错。
+
+会议桌在照片里看桌面，在日常使用里看线。先在纸上把线缆路线定下来，桌子搬进房间后，就会和目录里一样干净。带上房间尺寸和座位数，欢迎写信到 kun@fsbige.com。
+
 ### 2026 科隆展带回来的：先看材料板，再看型号名 (https://www.bgxukun.com/zh/journal/cologne-2026-material-boards-observation/)
 2026 年在科隆，我看到最有用的不是一张桌子，而是材料板。我是徐坤，BG Office Furniture 创始人兼总经理，佛山做板式办公家具；这次看展是观察者身份——文中展品是其他厂家的作品，只作学习记录，不是 BG 产品。
 
@@ -1095,6 +1166,37 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Как стол для переговоров должен обращаться с кабелями и питанием? (https://www.bgxukun.com/ru/journal/meeting-table-cable-management/)
+Выбирайте стол для переговоров по маршруту кабелей, а не по фотографии столешницы. Питание и данные должны прийти к столу откуда-то — из напольного лючка, настенной розетки или потолочного вывода, — и правильная фурнитура зависит от этого маршрута и от того, сколько мест заряжается одновременно. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане; эта запись — о том, как я прошу покупателей решить вопрос до производства, у какой бы фабрики они ни заказывали.
+
+## Три вида фурнитуры, три разные задачи
+
+**Настольный кабель-канал (громмет)** — отверстие с крышкой в столешнице: кабели проходят вниз к розетке. В нём нет электрических частей, поэтому это чистое решение по умолчанию, когда в комнате уже есть напольные лючки. Наши прямоугольные столы для переговоров BG-2593MT и удлинённый BG-2593MT24 делаются с двумя настольными кабель-каналами, расположенными по схеме рассадки.
+
+**Встроенный блок питания** ставит розетки и порты прямо в столешницу. Это удобно, и это также электрический компонент: тип вилки, напряжение и местные правила проводки различаются по странам назначения, поэтому спецификация записывается в коммерческое предложение письменно, по каждому заказу, — никогда не предполагается по фотографии сцены.
+
+**Подстольный кабельный лоток** держит участок от кабель-канала до пола аккуратным и не даёт кабелям лежать на полу. Включён ли лоток и какого он размера — строка спецификации BOM, а не устное обещание. А иногда правильный ответ — никакой фурнитуры: наш круглый стол для коротких встреч BG-2593MT12 поставляется без кабель-канала в стандартной конфигурации, и его добавление подтверждается по заказу.
+
+## Сначала места и комната, потом фурнитура
+
+Позиции кабелей работают, только когда длина стола соответствует числу мест, а за стульями остаётся пространство для прохода. Пришлите с запросом размеры комнаты, число мест и желаемую длину стола; предложение затем укажет точный размер, отделку, класс плиты — корпусная мебель BG делается из плит E0, как объяснено в записи о плитах E0 и E1, — и позиции кабель-каналов или питания на чертеже до производства. Та же дисциплина проходит через запись о том, что включено в предложение на комплект: включённое и не включённое, названное по каждой модели.
+
+## Что подтвердить письменно
+
+Попросите пять вещей: чертёж с размером стола, числом мест и позициями кабелей; строки BOM для столешницы, каркасов, кабельной фурнитуры и упаковки; класс плиты и код отделки по компонентам; если установлен блок питания — его стандарт вилки, напряжение и порты; и объём гарантии письменно. Цена, минимальный заказ и срок подтверждаются в предложении для ваших моделей и количеств, как в каждом заказе.
+
+BG Office Furniture основана в 2015 году в Фошане, общая площадь 12 000 м² — фабрика 10 000 м² в Сицяо плюс шоурум 2 000 м² в Лэцуне, — экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), выданы 25 декабря 2026 года, действительны до 24 декабря 2029 года, орган — Jiawei Certification (Jiangsu) Co., Ltd.; корпусная офисная мебель BG производится компанией Foshan BJ в рамках этой сертифицированной системы менеджмента. Мы — Bureau Veritas Audited Supplier, отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года), отчёт о выездном аудите поставщика, а не сертификация продукции. Факты собраны в одном месте на [странице проверки](/ru/verify/).
+
+## Вопросы, которые задают покупатели
+
+**Достаточно ли двух кабель-каналов для зала заседаний?**
+Для большинства прямоугольных столов два кабель-канала, расположенные по схеме рассадки, покрывают ноутбуки и конференц-телефон без кабелей поперёк стола. Если каждое место заряжается весь день, скажите об этом в запросе — план фурнитуры меняется с числом мест, и нарисовать его правильно дешевле, чем сверлить готовую столешницу.
+
+**Может ли блок питания соответствовать вилкам нашей страны?**
+Пришлите стандарт вилки и напряжение вместе с запросом. Модуль специфицируется и подтверждается письменно по каждому заказу, потому что электрическая фурнитура, не соответствующая стране назначения, — не мелкая ошибка.
+
+Стол для переговоров на фотографии судят по столешнице, а в ежедневном использовании — по кабелям. Решите маршрут кабелей сначала на бумаге, и стол будет выглядеть в комнате так же чисто, как в каталоге. Вопросы с размером комнаты и числом мест приветствуются на [kun@fsbige.com](mailto:kun@fsbige.com).
+
 ### Что я привёз из Кёльна-2026: сначала планшеты материалов, потом названия моделей (https://www.bgxukun.com/ru/journal/cologne-2026-material-boards-observation/)
 Самое полезное, что я увидел в Кёльне в 2026 году, — не стол. Это планшеты материалов. Я Кунь Сюй, основатель и генеральный директор BG Office Furniture из Фошаня, и ходил по выставке как наблюдатель: экспонаты, о которых я пишу, — работа других производителей, отмеченная для учёбы, а не продукция BG.
 

@@ -99,6 +99,7 @@ export const faqsEn = [
   { q: 'How do I get a quote?', a: 'Email kun@fsbige.com or message WhatsApp +86 189 2856 2556 with four things: product or model, quantity, destination port and target date. Price, MOQ and lead time are confirmed in writing per order after the configuration is locked.' },
   { q: 'How do I build a BOQ for a whole-office project?', a: 'Room by room: for each room list the model, counting unit (piece, seat or set), finish, quantity, and what is included and not included, with anything outside the panel furniture line on a separate marked list. Lock the BOQ version before pricing, because price, MOQ and lead time depend on model, quantity and destination. See the journal entry on project BOQs.' },
   { q: 'What is the difference between E0 and E1 boards?', a: 'E0 and E1 are formaldehyde-emission grades for wood-based boards: E0 is the stricter, lower-emission grade, E1 the looser one. BG panel office furniture uses E0 boards. Whichever grade a factory offers, get it written per model in the quotation and ask for the board test report naming the board type and standard. See the journal entry on E0 and E1 boards.' },
+  { q: 'How should a meeting table handle cables and power?', a: 'By the cable route: desktop grommets when the room has floor boxes (BG-2593MT and BG-2593MT24 carry two), a fitted power box only with plug standard and voltage confirmed in writing per order, and an under-top tray as a named BOM line. Send room size and seat count with the enquiry. See the journal entry on meeting table cable management.' },
   { q: 'Does BG support OEM/ODM and mixed containers?', a: 'Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.' },
 ];
 
@@ -114,6 +115,7 @@ export const faqsZh = [
   { q: '如何询价？', a: '发邮件 kun@fsbige.com 或 WhatsApp +86 189 2856 2556，带四要素：产品/型号、数量、目的港、目标日期。价格、MOQ 与交期在配置锁定后逐单书面确认。' },
   { q: '整办公室工程的 BOQ 怎么列？', a: '按房间逐间列：每间写清型号、计价单位（件/席/套）、饰面、数量与包含/不包含，板式家具主线之外的东西单列标明边界。先锁 BOQ 版本再谈价格，因为价格、MOQ 与交期取决于型号、数量与目的地。详见日记《整办公室家具工程的 BOQ 清单，该怎么列？》。' },
   { q: 'E0 板和 E1 板有什么区别？', a: 'E0 与 E1 是人造板甲醛释放量等级：E0 更严、释放量更低，E1 相对宽松。BG 板式办公家具使用 E0 板材。无论工厂报哪个等级，都要逐型号写进报价单，并索要写明板材类型与检测标准的检测报告。详见日记《办公家具的 E0 板和 E1 板，到底差在哪？》。' },
+  { q: '会议桌的线缆和电源怎么处理？', a: '按线缆路线定：房间有地面插座用桌面线孔（BG-2593MT 与 BG-2593MT24 为双线孔），嵌入式电源盒必须逐单书面确认插头制式与电压，桌下线槽作为 BOM 明列行。询盘带房间尺寸与座位数。详见日记《会议桌的线缆和电源，该怎么处理？》。' },
   { q: '支持 OEM/ODM 与混柜吗？', a: '支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。' },
 ];
 
@@ -129,5 +131,6 @@ export const faqsRu = [
   { q: 'Как получить коммерческое предложение?', a: 'Напишите на kun@fsbige.com или в WhatsApp +86 189 2856 2556 четыре вещи: продукт или модель, количество, порт назначения и целевую дату. Цена, минимальный заказ и срок подтверждаются письменно по каждому заказу после фиксации конфигурации.' },
   { q: 'Как составить BOQ для проекта целого офиса?', a: 'По комнатам: для каждой комнаты укажите модель, единицу подсчёта (штука, место или комплект), отделку, количество и включённое и не включённое, а всё за пределами линейки корпусной мебели — отдельным списком с границей. Сначала зафиксируйте версию BOQ, потом цену, потому что цена, минимальный заказ и срок зависят от модели, количества и назначения. См. запись в дневнике о проектных BOQ.' },
   { q: 'Чем плиты E0 отличаются от E1?', a: 'E0 и E1 — классы эмиссии формальдегида для древесных плит: E0 строже и даёт меньшую эмиссию, E1 мягче. Корпусная офисная мебель BG делается из плит E0. Какой бы класс ни предлагала фабрика, зафиксируйте его письменно по каждой модели в предложении и запросите протокол испытаний с типом плиты и стандартом. См. запись в дневнике о плитах E0 и E1.' },
+  { q: 'Как стол для переговоров должен обращаться с кабелями и питанием?', a: 'По маршруту кабелей: настольные кабель-каналы, когда в комнате есть напольные лючки (BG-2593MT и BG-2593MT24 несут два), встроенный блок питания только со стандартом вилки и напряжением, подтверждёнными письменно по заказу, и подстольный лоток как названная строка BOM. Пришлите размер комнаты и число мест с запросом. См. запись в дневнике о кабельном менеджменте стола для переговоров.' },
   { q: 'Поддерживает ли BG OEM/ODM и смешанные контейнеры?', a: 'Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.' },
 ];
