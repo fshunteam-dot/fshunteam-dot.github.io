@@ -148,6 +148,27 @@ E0 и E1 — классы эмиссии формальдегида для др�
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### What a software copyright registration does — and does not — tell a furniture buyer (https://www.bgxukun.com/journal/bige-erp-mes-software-copyright-registration/)
+On 30 November 2026, the National Copyright Administration of China registered the copyright in "Bige Furniture Production MES System [Bige ERP] V1.0" (Registration No. 2026SR1256724; Certificate No. 18471005). The copyright holder named on the certificate is Foshan Biji Furniture Co., Ltd., with rights originally acquired and covering all rights. For a buyer, the value is narrow and practical: the production system BG Office Furniture uses to track panel office furniture orders is a registered, named system — not a spreadsheet renamed for a brochure. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan.
+
+## What the system does in daily production
+
+It records order progress by process (cutting, edge banding, drilling, packing, warehousing), supports material-list and fitting checks before production, and flags orders whose process progress and warehouse records do not match. That mismatch flag matters more than the certificate: a delivery date is only credible when process reporting, packing and warehousing agree. The same discipline sits behind [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/) — included and not included, named per model, before anything is cut.
+
+## What it does not prove
+
+A software copyright registration is not a product certification and not a quality guarantee. It does not replace checking the factory itself — business licence, audit report, material specifications and a written BOM for your order. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026). The full fact set sits on [the verification page](/verify/), and [how to verify a Foshan office furniture factory](/journal/how-to-verify-a-foshan-office-furniture-factory/) walks through the checks in order.
+
+## Three questions to ask any factory
+
+1. Which system records your order, and can you show a process-level progress record for a sample order?
+2. How do you check the material list and fittings before cutting?
+3. When process progress and warehouse records disagree, who decides the shipment date?
+
+A factory that can answer all three in writing is easier to buy from than one with a wall of badges.
+
+BG Office Furniture, founded in 2015 in Foshan, manufactures panel office furniture — executive desks, workstations, meeting tables, cabinets and reception desks — in a 12,000㎡ facility (10,000㎡ factory + 2,000㎡ showroom), exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Contact: [kun@fsbige.com](mailto:kun@fsbige.com). Prices, MOQ and lead times are confirmed in writing per order.
+
 ### How should a meeting table handle cables and power? (https://www.bgxukun.com/journal/meeting-table-cable-management/)
 Choose a meeting table by the cable route, not by the tabletop photo. Power and data have to reach the table from somewhere — a floor box, a wall outlet or a ceiling drop — and the right fitting depends on that route and on how many seats need charging at once. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan; this entry is how I ask buyers to settle the question before production, whichever factory they order from.
 
@@ -657,6 +678,15 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 毕戈家具生产MES系统取得国家版权局软件著作权登记 (https://www.bgxukun.com/zh/journal/bige-erp-mes-software-copyright-registration/)
+2026年11月30日，中华人民共和国国家版权局为「毕戈家具生产MES系统 [简称：Bige ERP] V1.0」颁发计算机软件著作权登记证书（证书号：软著登字第18471005号，登记号：2026SR1256724），著作权人为佛山市毕际家具有限公司，权利取得方式为原始取得，权利范围为全部权利，经中国版权保护中心审核登记。
+
+这套系统是 BG 办公家具日常生产管理在用的系统，覆盖订单进度、工序报工、料单与配件复核、齐套检查、入仓记录与交期预警。对客户的意义很实在：订单做到哪道工序、料单配件有没有核对、报工与入仓对不对得上，都有系统记录可查，而不是靠口头汇报。
+
+需要说明的是，软件著作权登记证明的是软件权利归属，不是产品认证，也不是质量保证。BG 的制造公司 Foshan BJ office furniture Co., Ltd. 已取得 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000）三体系证书，有效至2029年12月24日；Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026)。证书与系统一起，构成可核查的工厂证据链，完整事实见[核验页](/zh/verify/)。
+
+BG Office Furniture 2015年成立于佛山，生产板式办公家具（老板桌、员工工位、会议桌、文件柜、前台），总面积12,000㎡（工厂10,000㎡+展厅2,000㎡），出口50国，年出货300柜，E0板材，5年保修。联系：[kun@fsbige.com](mailto:kun@fsbige.com)。价格、MOQ与交期逐单书面确认。
+
 ### 会议桌的线缆和电源，该怎么处理？ (https://www.bgxukun.com/zh/journal/meeting-table-cable-management/)
 选会议桌，先看线怎么走，再看桌面照片。电源和数据总要从某个地方接到桌面——地面插座、墙面插座，或者天花吊线——用哪种配件，取决于这条路线，也取决于同时有多少个座位要充电。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；这篇写的是我请买家在生产前先定下来的问法，不管向哪家工厂下单都适用。
 
@@ -1166,6 +1196,19 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Что регистрация авторских прав на MES-систему говорит покупателю мебели — и чего не говорит (https://www.bgxukun.com/ru/journal/bige-erp-mes-software-copyright-registration/)
+30 ноября 2026 года Национальное управление авторских прав Китая зарегистрировало авторские права на «Систему управления производством мебели Bige [Bige ERP] V1.0» (регистрационный № 2026SR1256724; сертификат № 18471005). Правообладатель, указанный в сертификате, — Foshan Biji Furniture Co., Ltd., права приобретены первоначально и охватывают все права. Для покупателя ценность узкая и практичная: производственная система, которой BG Office Furniture отслеживает заказы на корпусную офисную мебель, — это зарегистрированная именная система, а не таблица, переименованная для брошюры. Я Кунь Сюй, основатель и генеральный директор BG Office Furniture в Фошане.
+
+## Что система делает в ежедневном производстве
+
+Она фиксирует ход заказа по операциям (раскрой, кромление, сверление, упаковка, склад), поддерживает проверку ведомости материалов и фурнитуры перед производством и помечает заказы, где отчётность по операциям и складские записи не совпадают. Этот флаг расхождения важнее сертификата: срок поставки достоверен только тогда, когда операционная отчётность, упаковка и склад согласуются.
+
+## Чего это не доказывает
+
+Регистрация авторских прав на программное обеспечение — не сертификация продукции и не гарантия качества. Она не заменяет проверку самой фабрики: лицензии, аудиторского отчёта, спецификаций материалов и письменной ведомости по вашему заказу. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), сертификаты выданы 25 декабря 2026 года и действительны до 24 декабря 2029 года (Jiawei Certification (Jiangsu) Co., Ltd.); корпусная офисная мебель BG производится Foshan BJ в этой сертифицированной системе менеджмента. Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026). Полный набор фактов — на [странице проверки](/ru/verify/).
+
+BG Office Furniture, основана в 2015 году в Фошане, производит корпусную офисную мебель — кабинеты руководителей, рабочие станции, столы для переговоров, шкафы и стойки ресепшн — на площади 12 000 м² (фабрика 10 000 м² + шоурум 2 000 м²), экспорт в 50 стран, 300 контейнеров в год, плиты E0, гарантия 5 лет. Контакт: [kun@fsbige.com](mailto:kun@fsbige.com). Цены, MOQ и сроки подтверждаются письменно по каждому заказу.
+
 ### Как стол для переговоров должен обращаться с кабелями и питанием? (https://www.bgxukun.com/ru/journal/meeting-table-cable-management/)
 Выбирайте стол для переговоров по маршруту кабелей, а не по фотографии столешницы. Питание и данные должны прийти к столу откуда-то — из напольного лючка, настенной розетки или потолочного вывода, — и правильная фурнитура зависит от этого маршрута и от того, сколько мест заряжается одновременно. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане; эта запись — о том, как я прошу покупателей решить вопрос до производства, у какой бы фабрики они ни заказывали.
 
