@@ -64,6 +64,9 @@ E0 and E1 are formaldehyde-emission grades for wood-based boards: E0 is the stri
 ### How should a meeting table handle cables and power?
 By the cable route: desktop grommets when the room has floor boxes (BG-2593MT and BG-2593MT24 carry two), a fitted power box only with plug standard and voltage confirmed in writing per order, and an under-top tray as a named BOM line. Send room size and seat count with the enquiry. See the journal entry on meeting table cable management.
 
+### What should a Central Asia dealer confirm before ordering?
+Four documents in writing: a Russian-language BOM per model, a packing list matching carton marks carton by carton, assembly drawings, and every electrical fitting with plug standard and voltage for the destination. Model codes stay identical across languages. See the journal entry on the Central Asia dealer checklist.
+
 ### Does BG support OEM/ODM and mixed containers?
 Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.
 
@@ -103,6 +106,9 @@ E0 与 E1 是人造板甲醛释放量等级：E0 更严、释放量更低，E1 �
 
 ### 会议桌的线缆和电源怎么处理？
 按线缆路线定：房间有地面插座用桌面线孔（BG-2593MT 与 BG-2593MT24 为双线孔），嵌入式电源盒必须逐单书面确认插头制式与电压，桌下线槽作为 BOM 明列行。询盘带房间尺寸与座位数。详见日记《会议桌的线缆和电源，该怎么处理？》。
+
+### 中亚经销商下单前该确认什么？
+四份文件书面定死：逐型号俄语 BOM、与箱唛逐箱对应的装箱单、安装图，以及每件电气配件按目的地写明的插头制式与电压。型号代码跨语言保持一致。详见日记《中亚经销商从佛山订办公家具，下单前该书面确认什么？》。
 
 ### 支持 OEM/ODM 与混柜吗？
 支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。
@@ -144,10 +150,42 @@ E0 и E1 — классы эмиссии формальдегида для др�
 ### Как стол для переговоров должен обращаться с кабелями и питанием?
 По маршруту кабелей: настольные кабель-каналы, когда в комнате есть напольные лючки (BG-2593MT и BG-2593MT24 несут два), встроенный блок питания только со стандартом вилки и напряжением, подтверждёнными письменно по заказу, и подстольный лоток как названная строка BOM. Пришлите размер комнаты и число мест с запросом. См. запись в дневнике о кабельном менеджменте стола для переговоров.
 
+### Что дилеру из Центральной Азии подтвердить перед заказом?
+Четыре документа письменно: BOM на русском по каждой модели, упаковочный лист, совпадающий с маркировкой коробка за коробкой, схемы сборки и каждую электрическую деталь со стандартом вилки и напряжением под назначение. Коды моделей одинаковы на всех языках. См. запись в дневнике о чек-листе дилера из Центральной Азии.
+
 ### Поддерживает ли BG OEM/ODM и смешанные контейнеры?
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### What should a Central Asia dealer confirm before ordering office furniture from Foshan? (https://www.bgxukun.com/journal/central-asia-dealer-order-checklist-russian-documents/)
+Confirm the paper before the container: a Russian-language bill of materials (BOM) per model, a packing list that matches carton marks carton by carton, assembly drawings your installers can read, and every electrical fitting specified for your destination. A dealer in Kazakhstan or Uzbekistan does not lose money on the photograph of a desk; the loss comes when a carton arrives unlabelled, a fitting does not match, or nobody in the warehouse can tell which parts belong to which room. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is the checklist I ask Russian-speaking dealers to settle in writing, whichever factory they order from.
+
+## The four documents that must agree
+
+First, the **quotation BOM**: model, counting unit (piece, seat or set), size, finish code, board grade and included / not included per model, as in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/). BG panel office furniture uses E0 boards, and the grade belongs on that line, not in a chat message.
+
+Second, the **packing list**: cartons per model, carton dimensions and packed volume, so the loading plan can be checked against the container, as in [how many office desks fit in a 40HQ container](/journal/how-many-office-desks-fit-in-a-40hq-container/). Third, **carton marks** that repeat the model and carton number from that same packing list, so a warehouse team receiving the goods can sort a mixed container without opening every box. Fourth, **assembly drawings** per model, with hardware counted per set. If the four documents use different model names or different quantities, stop and reconcile them before production, not after arrival.
+
+## Language is a warehouse tool, not a courtesy
+
+Ask which documents the factory will supply in Russian and get the answer in writing per order: BOM, packing list headings, carton marks and assembly drawings are the four that matter on the floor. Model codes stay identical across languages — BG-2589L is BG-2589L in every version — while descriptions are translated, so a Russian packing list and an English quotation still point to the same carton. Keep one locked version of each document; a revised BOQ without a version date is how two factories end up pricing two different offices, the same discipline as in [the project BOQ guide](/journal/how-to-build-an-office-furniture-project-boq/).
+
+## Fittings, spares and the destination check
+
+Any fitted power box, lifting column or other electrical part must carry its plug standard and voltage in the quotation for your destination, confirmed per order — the same rule as in [the meeting table cable guide](/journal/meeting-table-cable-management/). List spare hardware as its own BOM line: extra screws, cams and edge banding in a named carton are cheap at the factory and expensive to improvise after installation. And confirm the delivery basis and destination in writing — factory gate, port or rail terminal — because price, MOQ and lead time are confirmed in the quotation for your models, quantities and destination, never assumed.
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+
+## Questions dealers ask me
+
+**Can the packing list and carton marks be in Russian?**
+Ask for it in the enquiry and get the document list confirmed in writing per order, with model codes unchanged across languages. That single agreement prevents most warehouse sorting mistakes in a mixed container.
+
+**What should I send with the enquiry?**
+Model or room list, quantity, destination city and delivery basis, target date, and any plug or voltage requirement. With those five, the quotation can state the BOM, packing and documents exactly instead of approximately.
+
+A container is easy to load and hard to unload well. Settle the four documents in writing first, and the warehouse work at your end becomes sorting, not guessing. Questions with your model list and destination are welcome at [kun@fsbige.com](mailto:kun@fsbige.com).
+
 ### What a software copyright registration does — and does not — tell a furniture buyer (https://www.bgxukun.com/journal/bige-erp-mes-software-copyright-registration/)
 On 30 November 2026, the National Copyright Administration of China registered the copyright in "Bige Furniture Production MES System [Bige ERP] V1.0" (Registration No. 2026SR1256724; Certificate No. 18471005). The copyright holder named on the certificate is Foshan Biji Furniture Co., Ltd., with rights originally acquired and covering all rights. For a buyer, the value is narrow and practical: the production system BG Office Furniture uses to track panel office furniture orders is a registered, named system — not a spreadsheet renamed for a brochure. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan.
 
@@ -678,6 +716,35 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 中亚经销商从佛山订办公家具，下单前该书面确认什么？ (https://www.bgxukun.com/zh/journal/central-asia-dealer-order-checklist-russian-documents/)
+先确认文件，再装柜：逐型号的俄语物料清单（BOM）、与箱唛逐箱对应的装箱单、安装工能看懂的安装图，以及按目的地写明的每一件电气配件。哈萨克斯坦或乌兹别克斯坦的经销商亏钱，从来不是亏在桌子的照片上，而是箱子到了没标识、配件制式不对、仓库里没人分得清哪包零件属于哪个房间。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；这份清单是我请俄语经销商逐项书面确认的，无论他们向哪家工厂下单。
+
+## 四份文件必须对得上
+
+第一，**报价 BOM**：型号、计价单位（件/席/套）、尺寸、饰面代码、板材等级与逐型号包含/不包含，如《板式办公家具套装报价，到底包含什么？》所述。BG 板式办公家具使用 E0 板材，等级要写在这一行里，而不是留在聊天记录里。
+
+第二，**装箱单**：逐型号箱数、纸箱尺寸与包装体积，装柜计划才能与集装箱核对，如《一个 40HQ 集装箱能装多少张办公桌？》所述。第三，**箱唛**重复装箱单上的型号与箱号，收货仓库不用拆开每一箱就能分拣混柜。第四，逐型号**安装图**，五金按套计数。四份文件的型号名或数量对不上，就在生产前停下来对账，而不是到货后再对。
+
+## 语言是仓库工具，不是礼节
+
+问清工厂哪些文件提供俄语版，并逐单书面确认：BOM、装箱单表头、箱唛与安装图，是仓库现场真正用得上的四份。型号代码跨语言保持一致——BG-2589L 在每个版本里都是 BG-2589L——只翻译描述，俄语装箱单与英文报价单仍指向同一箱货。每份文件只保留一个锁定版本；没有版本日期的修订 BOQ，正是两家工厂报出两个不同办公室的原因，与《整办公室家具工程的 BOQ 清单，该怎么列？》是同一条纪律。
+
+## 配件、备件与目的地核对
+
+任何嵌入式电源盒、升降立柱或其他电气部件，插头制式与电压必须按目的地写进报价单、逐单确认，与《会议桌的线缆和电源，该怎么处理？》同一条规则。备用五金单列一行 BOM：多备的螺丝、三合一与封边条装进点名的纸箱，在工厂很便宜，安装后临时凑却很贵。交货基础与目的地也要书面确认——工厂交货、港口还是铁路场站——因为价格、MOQ 与交期按你的型号、数量与目的地在报价单中确认，从不靠假设。
+
+BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡（西樵工厂 10,000㎡ + 乐从展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修。我们的制造公司 Foshan BJ office furniture Co., Ltd. 已通过 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000），佳维认证（江苏）有限公司 2026-12-25 发证，有效至 2029-12-24；BG 板式办公家具由制造公司 Foshan BJ 在该认证管理体系下制造。我们是 Bureau Veritas 验厂供应商，报告号 MIC-ASR2611191（2026 年 10 月复审），这是供应商现场审核报告，不是产品认证。事实集中在本站核验页。
+
+## 经销商常问我
+
+**装箱单和箱唛可以做俄语吗？**
+在询盘时提出，并逐单书面确认文件清单，型号代码跨语言不变。这一条约定能避免混柜到仓后大多数分拣错误。
+
+**询盘时该发什么？**
+型号或房间清单、数量、目的地城市与交货基础、目标日期，以及插头或电压要求。带齐这五项，报价单才能把 BOM、包装与文件写准，而不是写个大概。
+
+集装箱好装，卸好却难。先把四份文件书面定死，你那边的仓库活就只是分拣，而不是猜。带型号清单与目的地的问题欢迎发到 [kun@fsbige.com](mailto:kun@fsbige.com)。
+
 ### 毕戈家具生产MES系统取得国家版权局软件著作权登记 (https://www.bgxukun.com/zh/journal/bige-erp-mes-software-copyright-registration/)
 2026年11月30日，中华人民共和国国家版权局为「毕戈家具生产MES系统 [简称：Bige ERP] V1.0」颁发计算机软件著作权登记证书（证书号：软著登字第18471005号，登记号：2026SR1256724），著作权人为佛山市毕际家具有限公司，权利取得方式为原始取得，权利范围为全部权利，经中国版权保护中心审核登记。
 
@@ -1196,6 +1263,35 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Что дилеру из Центральной Азии подтвердить письменно перед заказом офисной мебели из Фошаня? (https://www.bgxukun.com/ru/journal/central-asia-dealer-order-checklist-russian-documents/)
+Сначала подтвердите бумагу, потом контейнер: спецификацию BOM на русском по каждой модели, упаковочный лист, совпадающий с маркировкой коробка за коробкой, схемы сборки, которые прочитают ваши монтажники, и каждую электрическую деталь, указанную под ваше назначение. Дилер в Казахстане или Узбекистане теряет деньги не на фотографии стола; потеря приходит, когда коробка прибывает без маркировки, деталь не подходит по стандарту или на складе никто не может сказать, какие детали относятся к какой комнате. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и это чек-лист, который я прошу русскоязычных дилеров зафиксировать письменно, у какой бы фабрики они ни заказывали.
+
+## Четыре документа должны сходиться
+
+Первый — **BOM коммерческого предложения**: модель, единица подсчёта (штука, место или комплект), размер, код отделки, класс плиты и включённое / не включённое по каждой модели. Корпусная офисная мебель BG делается из плит E0, и класс принадлежит этой строке, а не сообщению в чате.
+
+Второй — **упаковочный лист**: коробки по моделям, размеры коробок и упакованный объём, чтобы план загрузки можно было сверить с контейнером. Третья — **маркировка коробок**, повторяющая модель и номер коробки из того же упаковочного листа, чтобы склад, принимающий товар, мог рассортировать смешанный контейнер, не вскрывая каждую коробку. Четвёртые — **схемы сборки** по моделям, с фурнитурой, посчитанной на комплект. Если четыре документа используют разные названия моделей или разные количества, остановитесь и сверьте их до производства, а не после прибытия.
+
+## Язык — инструмент склада, а не вежливость
+
+Спросите, какие документы фабрика предоставит на русском, и получите ответ письменно по каждому заказу: BOM, заголовки упаковочного листа, маркировка коробок и схемы сборки — те четыре, что важны на полу склада. Коды моделей остаются одинаковыми на всех языках — BG-2589L это BG-2589L в каждой версии, — а описания переводятся, поэтому русский упаковочный лист и английское предложение всё равно указывают на одну коробку. Держите одну зафиксированную версию каждого документа; пересмотренная BOQ без даты версии — именно так две фабрики оценивают два разных офиса.
+
+## Детали, запасные части и проверка назначения
+
+Любой встроенный блок питания, подъёмная колонна или другая электрическая деталь должна нести стандарт вилки и напряжение в коммерческом предложении под ваше назначение, подтверждённые по каждому заказу. Запасную фурнитуру укажите отдельной строкой BOM: лишние винты, эксцентрики и кромка в названной коробке дёшевы на фабрике и дороги, когда их приходится импровизировать после монтажа. И подтвердите письменно базис поставки и назначение — ворота фабрики, порт или железнодорожный терминал, — потому что цена, минимальный заказ и срок подтверждаются в предложении под ваши модели, количества и назначение и никогда не предполагаются.
+
+BG Office Furniture основана в 2015 году в Фошане, 12 000 м² в общей сложности — фабрика 10 000 м² в Сицяо плюс шоурум 2 000 м² в Лэцуне, — экспорт в 50 стран, 300 контейнеров в год, плиты E0 и гарантия 5 лет. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), выданы 25 декабря 2026 года, действительны до 24 декабря 2029 года, орган — Jiawei Certification (Jiangsu) Co., Ltd.; корпусная офисная мебель BG производится компанией Foshan BJ в рамках этой сертифицированной системы менеджмента. Мы — Bureau Veritas Audited Supplier, отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года), отчёт о выездном аудите поставщика, а не сертификация продукции. Факты собраны в одном месте на [странице проверки](/ru/verify/).
+
+## Вопросы, которые задают дилеры
+
+**Могут ли упаковочный лист и маркировка коробок быть на русском?**
+Попросите об этом в запросе и получите список документов, подтверждённый письменно по каждому заказу, с кодами моделей неизменными на всех языках. Это одно соглашение предотвращает большинство ошибок сортировки на складе в смешанном контейнере.
+
+**Что прислать с запросом?**
+Список моделей или комнат, количество, город назначения и базис поставки, целевую дату и любое требование к вилке или напряжению. С этими пятью пунктами предложение может указать BOM, упаковку и документы точно, а не приблизительно.
+
+Контейнер легко загрузить и трудно хорошо разгрузить. Сначала зафиксируйте четыре документа письменно, и складская работа на вашей стороне станет сортировкой, а не угадыванием. Вопросы со списком моделей и назначением приветствуются на [kun@fsbige.com](mailto:kun@fsbige.com).
+
 ### Что регистрация авторских прав на MES-систему говорит покупателю мебели — и чего не говорит (https://www.bgxukun.com/ru/journal/bige-erp-mes-software-copyright-registration/)
 30 ноября 2026 года Национальное управление авторских прав Китая зарегистрировало авторские права на «Систему управления производством мебели Bige [Bige ERP] V1.0» (регистрационный № 2026SR1256724; сертификат № 18471005). Правообладатель, указанный в сертификате, — Foshan Biji Furniture Co., Ltd., права приобретены первоначально и охватывают все права. Для покупателя ценность узкая и практичная: производственная система, которой BG Office Furniture отслеживает заказы на корпусную офисную мебель, — это зарегистрированная именная система, а не таблица, переименованная для брошюры. Я Кунь Сюй, основатель и генеральный директор BG Office Furniture в Фошане.
 
