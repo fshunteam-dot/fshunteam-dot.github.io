@@ -67,6 +67,9 @@ By the cable route: desktop grommets when the room has floor boxes (BG-2593MT an
 ### What should a Central Asia dealer confirm before ordering?
 Four documents in writing: a Russian-language BOM per model, a packing list matching carton marks carton by carton, assembly drawings, and every electrical fitting with plug standard and voltage for the destination. Model codes stay identical across languages. See the journal entry on the Central Asia dealer checklist.
 
+### How much space does each workstation need?
+Desk footprint plus chair zone plus a share of the aisle. Draw one cluster to scale with its screens and storage, repeat it with chair zones and circulation, and the seat count that survives the drawing is the real one. Send room dimensions, door and window positions and target seat count with the enquiry. See the journal entry on workstation space.
+
 ### Does BG support OEM/ODM and mixed containers?
 Yes. OEM/ODM and mixed-container orders across desks, workstations, meeting tables and cabinets are core business; each set is quoted with a bill of materials stating what is included and what is not.
 
@@ -109,6 +112,9 @@ E0 与 E1 是人造板甲醛释放量等级：E0 更严、释放量更低，E1 �
 
 ### 中亚经销商下单前该确认什么？
 四份文件书面定死：逐型号俄语 BOM、与箱唛逐箱对应的装箱单、安装图，以及每件电气配件按目的地写明的插头制式与电压。型号代码跨语言保持一致。详见日记《中亚经销商从佛山订办公家具，下单前该书面确认什么？》。
+
+### 每个工位需要多少空间？
+桌面占地加椅子活动区，再加一份通道。把一组工位连屏风与储物按比例画出来，带着椅子区与通道重复排，能在图上活下来的席位数才是真的。询盘附房间尺寸、门窗位置与目标席位数。详见日记《办公室布局里，每个工位到底需要多少空间？》。
 
 ### 支持 OEM/ODM 与混柜吗？
 支持。桌类、工位、会议桌与柜类的 OEM/ODM 和混柜是核心业务；每套报价附 BOM，写清包含与不包含。
@@ -153,10 +159,40 @@ E0 и E1 — классы эмиссии формальдегида для др�
 ### Что дилеру из Центральной Азии подтвердить перед заказом?
 Четыре документа письменно: BOM на русском по каждой модели, упаковочный лист, совпадающий с маркировкой коробка за коробкой, схемы сборки и каждую электрическую деталь со стандартом вилки и напряжением под назначение. Коды моделей одинаковы на всех языках. См. запись в дневнике о чек-листе дилера из Центральной Азии.
 
+### Сколько места нужно каждому рабочему месту?
+Площадь стола плюс зона кресла плюс доля прохода. Нарисуйте один кластер в масштабе с экранами и хранением, повторите его с зонами кресел и проходами, и число мест, которое переживает чертёж, и есть настоящее. Пришлите размеры комнаты, положения дверей и окон и целевое число мест с запросом. См. запись в дневнике о пространстве рабочих мест.
+
 ### Поддерживает ли BG OEM/ODM и смешанные контейнеры?
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### How much space does each workstation need in an office layout? (https://www.bgxukun.com/journal/how-much-space-per-workstation-office-layout/)
+Plan the space per seat before you count the seats: a workstation is not only the desktop, it is the desk footprint plus the chair zone behind it plus a share of the aisle people walk through. Dealers who divide a room by desktop area alone end up with a layout that fits on paper and crowds in real life. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is how I ask project buyers to check a layout before any model is quoted, whichever factory supplies it.
+
+## Three zones per seat
+
+First, the **desk footprint**: the width and depth of the model you choose, confirmed per model in the quotation, because two workstations with the same photograph can differ in depth. Second, the **chair zone**: room to sit, push back and stand up without hitting the cluster behind. Third, **circulation**: a shared aisle allowance so people can reach every seat, the door and the storage wall. A simple test is to draw one cluster to scale — for example a two-person workstation such as BG-2572 with desktop screens, shown in the cover render — then repeat that block with its chair zones and aisles until the room is full. The seat count that survives that drawing is the real one; the rest is optimism.
+
+## Screens, storage and power belong in the layout
+
+A layout also decides three things buyers often add too late. **Screens**: desktop screens change how clusters can face each other, so screen size and fixing belong in the bill of materials (BOM), not in a later message. **Storage**: pedestals, cabinets and bookcases take floor area, so mark them on the plan before counting seats, the same room-by-room discipline as in [the project BOQ guide](/journal/how-to-build-an-office-furniture-project-boq/). **Power**: where floor boxes or wall sockets sit decides whether cables run through desktop grommets or under the top, as in [the meeting table cable guide](/journal/meeting-table-cable-management/). If the plan moves after the BOM is locked, the quotation is pricing a different office.
+
+## What to send with the enquiry
+
+Send five facts: room length and width, door and window positions, seat count you hope for, the work each seat does (screen work, paperwork, visitors), and the destination city and port. With those, the factory can answer with a cluster layout, a per-seat or per-cluster BOM stating included and not included, and packed volume for the container, as in [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/). Price, MOQ and lead time are then confirmed in writing for your models, quantities and destination, never assumed from a catalogue scene.
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+
+## Questions project buyers ask me
+
+**Can I fit more seats by using narrower desks?**
+Sometimes, but check the chair zone and aisle first. Seats gained by shrinking the desk while keeping the same cluster spacing usually cost comfort and circulation, and the saving disappears once screens and storage are drawn in.
+
+**Should workstations be quoted per seat or per cluster?**
+Either works if the BOM says which. Per cluster suits a fixed layout; per seat suits dealers who reconfigure. What matters is that screens, pedestals and hardware are named as included or not included on the same line.
+
+A good layout is quiet arithmetic: desk, chair, aisle, storage, power. Send your room dimensions and target seat count to [kun@fsbige.com](mailto:kun@fsbige.com) and the reply can start from a drawing instead of a guess.
+
 ### What should a West Africa dealer confirm before ordering office furniture from Foshan? (https://www.bgxukun.com/journal/west-africa-dealer-order-checklist-french-documents/)
 Confirm the paper and the packing before the container: a French-language bill of materials (BOM) per model, a packing list that matches carton marks carton by carton, packing specified for a humid coastal destination, and every electrical fitting written for your market. A dealer in Abidjan, Dakar or Douala rarely loses money on the photograph of a desk; the loss comes when cartons arrive damp or unlabelled, a power box does not match the local socket, or the installation team cannot read the assembly drawings. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is the checklist I ask French-speaking dealers to settle in writing, whichever factory they order from.
 
@@ -743,6 +779,33 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 办公室布局里，每个工位到底需要多少空间？ (https://www.bgxukun.com/zh/journal/how-much-space-per-workstation-office-layout/)
+先规划每席的空间，再数席位：一个工位不只是桌面，而是桌面占地、身后的椅子活动区，再加一份人人要走的通道。只用房间面积除以桌面面积的经销商，最后得到的布局纸面上放得下、真用起来却拥挤。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；这份检查方法是我请工程买家在任何型号报价前先做的，无论由哪家工厂供货。
+
+## 每席三个区
+
+第一，**桌面占地**：所选型号的宽度与深度，逐型号在报价中确认，因为照片相同的两款工位深度可以不同。第二，**椅子活动区**：坐下、后推、起身不撞到身后工位组的空间。第三，**通道**：共享的走道余量，让人能到达每个席位、门口与储物墙。简单的检验方法是把一组工位按比例画出来——例如封面渲染图中的 BG-2572 双人工位加桌面屏风——再带着椅子区与通道重复这个块，直到房间排满。能在图上活下来的席位数才是真的，其余都是乐观。
+
+## 屏风、储物与电源都在布局里定
+
+布局还决定三件买家常加太晚的事。**屏风**：桌面屏风改变工位组相对的方式，屏风尺寸与固定方式要进物料清单（BOM），而不是事后一条消息。**储物**：活动柜、文件柜与书柜都占地面，数席位前先标在平面图上，这与按房间列 BOQ 的纪律相同。**电源**：地面插座与墙插的位置，决定线缆走桌面线孔还是桌下，这与会议桌线缆的道理一样。BOM 锁定后平面图再改，报价报的就是另一间办公室。
+
+## 询盘该附什么
+
+附五项事实：房间长宽、门窗位置、希望的席位数、每席的工作性质（看屏、纸面文件、接待访客），以及目的地城市与港口。有了这些，工厂能回复工位组布局、按席或按组的 BOM（写清包含与不包含）和集装箱包装体积。价格、MOQ 与交期随后按你的型号、数量与目的地书面确认，永不靠目录场景图假设。
+
+BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡（西樵工厂 10,000㎡ + 乐从展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修。我们的制造公司 Foshan BJ office furniture Co., Ltd. 已通过 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000），佳维认证（江苏）有限公司 2026-12-25 发证，有效至 2029-12-24；BG 板式办公家具由制造公司 Foshan BJ 在该认证管理体系下制造。我们是 Bureau Veritas 验厂供应商，报告号 MIC-ASR2611191（2026 年 10 月复审），这是供应商现场审核报告，不是产品认证。事实集中在本站核验页。
+
+## 工程买家常问我
+
+**用更窄的桌子能塞更多席位吗？**
+有时可以，但先查椅子区与通道。靠缩小桌面、工位组间距不变换来的席位，通常赔掉舒适与通行，屏风与储物一画进去，省下的就没了。
+
+**工位按席报价还是按组报价？**
+都可以，前提是 BOM 写明是哪种。布局固定适合按组；经销商要重组适合按席。关键是屏风、活动柜与五金在同一行写清包含还是不包含。
+
+好的布局是安静的算术：桌、椅、通道、储物、电源。把房间尺寸与目标席位数发到 [kun@fsbige.com](mailto:kun@fsbige.com)，回复就能从一张图开始，而不是从猜测开始。
+
 ### 西非经销商从佛山订办公家具，下单前该书面确认什么？ (https://www.bgxukun.com/zh/journal/west-africa-dealer-order-checklist-french-documents/)
 先确认文件和包装，再装柜：逐型号的法语物料清单（BOM）、与箱唛逐箱对应的装箱单、按潮湿沿海目的地写明的包装规格，以及按你的市场写明的每一件电气配件。阿比让、达喀尔或杜阿拉的经销商亏钱，很少亏在桌子的照片上，而是纸箱到了受潮或没标识、电源盒与本地插座对不上、安装队看不懂安装图。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；这份清单是我请法语经销商逐项书面确认的，无论他们向哪家工厂下单。
 
@@ -1317,6 +1380,33 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Сколько места нужно каждому рабочему месту в планировке офиса? (https://www.bgxukun.com/ru/journal/how-much-space-per-workstation-office-layout/)
+Сначала запланируйте пространство на место, потом считайте места: рабочее место — это не только столешница, а площадь стола плюс зона кресла за ним плюс доля прохода, по которому ходят люди. Дилеры, которые делят комнату только на площадь столешниц, получают планировку, которая помещается на бумаге и теснит в реальной жизни. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и это способ, которым я прошу проектных покупателей проверить планировку до цены любой модели, какая бы фабрика ни поставляла.
+
+## Три зоны на место
+
+Первое — **площадь стола**: ширина и глубина выбранной модели, подтверждённые по модели в предложении, потому что два рабочих места с одной фотографией могут отличаться глубиной. Второе — **зона кресла**: место сесть, откатиться и встать, не ударив кластер позади. Третье — **проходы**: общий запас на проход, чтобы люди достигали каждого места, двери и стены хранения. Простой тест — нарисовать один кластер в масштабе, например рабочее место на двоих BG-2572 с настольными экранами, показанное на рендере обложки, затем повторять этот блок с зонами кресел и проходами, пока комната не заполнится. Число мест, которое переживает этот чертёж, и есть настоящее; остальное — оптимизм.
+
+## Экраны, хранение и питание решаются в планировке
+
+Планировка также решает три вещи, которые покупатели добавляют слишком поздно. **Экраны**: настольные экраны меняют то, как кластеры могут стоять друг к другу, поэтому размер экрана и крепление принадлежат спецификации BOM, а не позднему сообщению. **Хранение**: тумбы, шкафы и книжные шкафы занимают площадь пола, поэтому отметьте их на плане до подсчёта мест — та же дисциплина по комнатам, что и в проектном BOQ. **Питание**: где находятся напольные лючки или настенные розетки, решает, идут ли кабели через настольные кабель-каналы или под столешницей, как в гиде о кабелях стола для переговоров. Если план меняется после фиксации BOM, предложение оценивает другой офис.
+
+## Что прислать с запросом
+
+Пришлите пять фактов: длину и ширину комнаты, положения дверей и окон, число мест, на которое надеетесь, работу каждого места (экранная работа, бумаги, посетители) и город и порт назначения. С ними фабрика может ответить планировкой кластеров, BOM за место или за кластер с включённым и не включённым и упакованным объёмом для контейнера. Цена, минимальный заказ и срок затем подтверждаются письменно под ваши модели, количества и назначение, а не предполагаются по сцене из каталога.
+
+BG Office Furniture основана в 2015 году в Фошане, 12 000 м² в общей сложности — фабрика 10 000 м² в Сицяо плюс шоурум 2 000 м² в Лэцуне, — экспорт в 50 стран, 300 контейнеров в год, плиты E0 и гарантия 5 лет. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), выданы 25 декабря 2026 года, действительны до 24 декабря 2029 года, орган — Jiawei Certification (Jiangsu) Co., Ltd.; корпусная офисная мебель BG производится компанией Foshan BJ в рамках этой сертифицированной системы менеджмента. Мы — Bureau Veritas Audited Supplier, отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года), отчёт о выездном аудите поставщика, а не сертификация продукции. Факты собраны на странице проверки этого сайта.
+
+## Вопросы проектных покупателей
+
+**Можно ли поместить больше мест более узкими столами?**
+Иногда, но сначала проверьте зону кресла и проход. Места, выигранные уменьшением стола при том же расстоянии между кластерами, обычно стоят комфорта и проходимости, а экономия исчезает, когда экраны и хранение нарисованы.
+
+**Рабочие места предлагать за место или за кластер?**
+Оба варианта работают, если BOM говорит, какой. За кластер подходит фиксированной планировке; за место — дилерам, которые перекомпоновывают. Важно, чтобы экраны, тумбы и фурнитура были названы включёнными или не включёнными в той же строке.
+
+Хорошая планировка — тихая арифметика: стол, кресло, проход, хранение, питание. Пришлите размеры комнаты и целевое число мест на [kun@fsbige.com](mailto:kun@fsbige.com), и ответ начнётся с чертежа, а не с догадки.
+
 ### Что дилеру из Западной Африки подтвердить письменно перед заказом офисной мебели из Фошаня? (https://www.bgxukun.com/ru/journal/west-africa-dealer-order-checklist-french-documents/)
 Сначала подтвердите бумагу и упаковку, потом контейнер: спецификацию BOM на французском по каждой модели, упаковочный лист, совпадающий с маркировкой коробка за коробкой, упаковку, указанную под влажное побережье, и каждую электрическую деталь, записанную под ваш рынок. Дилер в Абиджане, Дакаре или Дуале редко теряет деньги на фотографии стола; потеря приходит, когда коробки прибывают влажными или без маркировки, блок питания не подходит к местной розетке или монтажники не могут прочитать схемы сборки. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и это чек-лист, который я прошу франкоязычных дилеров зафиксировать письменно, у какой бы фабрики они ни заказывали.
 
