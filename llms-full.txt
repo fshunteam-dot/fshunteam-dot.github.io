@@ -166,6 +166,33 @@ E0 и E1 — классы эмиссии формальдегида для др�
 Да. Заказы OEM/ODM и смешанные контейнеры по столам, рабочим местам, столам для переговоров и шкафам — основной бизнес; каждый комплект предлагается со спецификацией BOM, указывающей, что включено, а что нет.
 
 ## Journal (English, full text)
+### Ordering office furniture for a Middle East project: what to confirm in writing first? (https://www.bgxukun.com/journal/middle-east-project-office-furniture-order-checklist/)
+A project order fails on paper before it fails on site: the rooms were never listed one by one, the approved sample was never signed, or the documents the destination needs were asked for after the container left. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and for project buyers in Saudi Arabia, the UAE and Qatar I ask for the same written confirmations before production, whichever factory supplies the furniture.
+
+## Start from rooms, not from a catalogue total
+
+Send the floor plan room by room — executive offices, manager rooms, workstation areas, meeting rooms, reception — with seat counts per room. The quotation should answer as a bill of materials (BOM) per room stating included and not included on each line, the discipline in [the project BOQ guide](/journal/how-to-build-an-office-furniture-project-boq/) and [what is included in a set quotation](/journal/what-is-included-in-a-set-quotation/). A single total for "office furniture, one lot" cannot be checked at delivery, and the argument that follows costs more than the list would have.
+
+## Approve a sample, then freeze the specification
+
+For a project, approve one physical sample or one finished room set first: board grade written into the BOM (see [E0 vs E1 boards](/journal/e0-vs-e1-boards-office-furniture/)), colour and finish against a signed swatch, edge banding, hardware and cable routes as in [the meeting table cable guide](/journal/meeting-table-cable-management/). Photograph the approved sample and attach the photos to the order. Any change after that — a different colour, a moved grommet — goes back into writing, because the production line builds the frozen version, not the latest chat message.
+
+## Documents, power and packing are destination facts
+
+Three things depend on the destination and must be confirmed per order, never assumed. **Documents**: tell the factory which certificates, test reports and shipping documents your importer or project consultant requires, and get the list confirmed in writing before production; a standard existing somewhere is not the same as this factory holding that document. **Power**: plug type and voltage for any powered item, confirmed per model in the BOM. **Packing**: carton marks with room numbers, a packing list that matches the BOQ room by room, assembly drawings your installation team can read, and spare hardware named in the BOM. When the container arrives, the warehouse should be able to place each carton in its room without opening it.
+
+BG Office Furniture was founded in 2015 in Foshan, with 12,000 m² in total — a 10,000 m² factory in Xiqiao plus a 2,000 m² showroom in Lecong — exporting to 50 countries at 300 containers a year, with E0 boards and a 5-year warranty. Our manufacturing company Foshan BJ office furniture Co., Ltd. is certified to ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) and ISO 45001:2018 (JWRZ-S070R000), issued 25 Dec 2026 and valid until 24 Dec 2029 by Jiawei Certification (Jiangsu) Co., Ltd.; BG panel office furniture is manufactured by Foshan BJ under this certified management system. We are a Bureau Veritas Audited Supplier — Audit Report No. MIC-ASR2611191 (Re-Audit, Oct 2026), a supplier on-site audit report, not a product certification. The facts sit in one place on [the verification page](/verify/).
+
+## Questions project buyers ask me
+
+**Should the sample be a full room or single pieces?**
+A full room set for the repeated room type, single pieces for one-off items. The repeated room is where small errors multiply, so that is where the signed sample earns its cost.
+
+**When should document requirements be raised?**
+With the first enquiry, together with destination city and port. Documents confirmed after production starts are documents negotiated under time pressure, and some cannot be created afterwards at all.
+
+Price, MOQ and lead time are confirmed in writing for your models, quantities and destination. Send your room list, seat counts and destination to [kun@fsbige.com](mailto:kun@fsbige.com) and the reply can start from a room-by-room BOM instead of a catalogue total.
+
 ### How much space does each workstation need in an office layout? (https://www.bgxukun.com/journal/how-much-space-per-workstation-office-layout/)
 Plan the space per seat before you count the seats: a workstation is not only the desktop, it is the desk footprint plus the chair zone behind it plus a share of the aisle people walk through. Dealers who divide a room by desktop area alone end up with a layout that fits on paper and crowds in real life. I am Kun Xu, founder and general manager of BG Office Furniture in Foshan, and this is how I ask project buyers to check a layout before any model is quoted, whichever factory supplies it.
 
@@ -779,6 +806,33 @@ Pricing and final decisions stay with me. A dealer who emails [kun@fsbige.com](m
 If you are deciding whether to trust a factory you have not visited, do it in the order a QC inspector would. Check the [products](/#products) by model number, check the documents on [the verification page](/verify/), check the claim set against [fsbige.com](https://fsbige.com), and then [contact me](/#contact) with the hard questions. I built this site so that sequence is easy — and so that every answer you get traces back to a person who can be held to it.
 
 ## 日记（中文全文）
+### 中东工程单订办公家具，下单前该书面确认什么？ (https://www.bgxukun.com/zh/journal/middle-east-project-office-furniture-order-checklist/)
+工程单先在纸上出问题，后在现场出问题：房间没有逐间列清、签样没有落字、或者目的地需要的文件等到柜子走了才开口要。我是徐坤，BG Office Furniture 创始人兼总经理，佛山。面对沙特、阿联酋、卡塔尔的工程买家，不管家具由哪家工厂供，我都要求生产前把同样的几件事书面确认。
+
+## 从房间出发，不从目录总数出发
+
+把平面图逐房间发过来——老板办公室、经理室、工位区、会议室、前台——每间写清席位数。报价应按房间回一份物料清单（BOM），每行写明包含与不包含，就是[工程 BOQ 指南](/zh/journal/how-to-build-an-office-furniture-project-boq/)与[套装报价包含什么](/zh/journal/what-is-included-in-a-set-quotation/)里的纪律。一句「办公家具一批」的总数，到货时无从核对，后面的扯皮比当初列清单贵得多。
+
+## 先签样，再冻结规格
+
+工程单先批准一个实物样品或一套成品间：板材等级写进 BOM（见[E0 板与 E1 板](/zh/journal/e0-vs-e1-boards-office-furniture/)）、颜色饰面对照签样色板、封边、五金与线缆路线按[会议桌线缆指南](/zh/journal/meeting-table-cable-management/)。把签样拍照附在订单上。此后任何变更——换颜色、挪线孔——都回到书面，因为生产线做的是冻结版，不是聊天记录里的最新一句。
+
+## 文件、电源、包装都是目的地事实
+
+三件事取决于目的地，必须逐单确认、不能假设。**文件**：告诉工厂你的进口商或工程顾问需要哪些证书、检测报告与装运文件，生产前把清单书面确认；某个标准存在，不等于这家工厂持有那份文件。**电源**：带电产品的插头制式与电压逐型号写进 BOM。**包装**：箱唛带房间号、装箱单与 BOQ 逐房间对应、安装队能看懂的安装图、备用五金写进 BOM。柜子到仓时，仓库不用开箱就能把每箱放进它的房间。
+
+BG Office Furniture 2015 年在佛山成立，总面积 12,000㎡（西樵工厂 10,000㎡ + 乐从展厅 2,000㎡），出口 50 国、年出货 300 柜，E0 板材、5 年保修。我们的制造公司 Foshan BJ office furniture Co., Ltd. 已通过 ISO 9001:2015（JWRZ-Q068R000）、ISO 14001:2015（JWRZ-E069R000）、ISO 45001:2018（JWRZ-S070R000），佳维认证（江苏）有限公司 2026-12-25 发证，有效至 2029-12-24；BG 板式办公家具由制造公司 Foshan BJ 在该认证管理体系下制造。我们是 Bureau Veritas 验厂供应商，报告号 MIC-ASR2611191（2026 年 10 月复审），这是供应商现场审核报告，不是产品认证。事实集中在本站核验页。
+
+## 工程买家常问我
+
+**样品做整间还是单件？**
+重复房型做整套间，一次性单品做单件。小错误会在重复房型里成倍放大，签样的成本正是在那里赚回来的。
+
+**文件要求什么时候提？**
+第一次询盘就提，连同目的地城市与港口。生产开始后才确认的文件，是在时间压力下谈的文件，有些事后根本补不出来。
+
+价格、MOQ 与交期按你的型号、数量与目的地书面确认。把房间清单、席位数与目的地发到 [kun@fsbige.com](mailto:kun@fsbige.com)，回复就能从逐房间 BOM 开始，而不是从目录总数开始。
+
 ### 办公室布局里，每个工位到底需要多少空间？ (https://www.bgxukun.com/zh/journal/how-much-space-per-workstation-office-layout/)
 先规划每席的空间，再数席位：一个工位不只是桌面，而是桌面占地、身后的椅子活动区，再加一份人人要走的通道。只用房间面积除以桌面面积的经销商，最后得到的布局纸面上放得下、真用起来却拥挤。我是徐坤，佛山 BG Office Furniture 创始人兼总经理；这份检查方法是我请工程买家在任何型号报价前先做的，无论由哪家工厂供货。
 
@@ -1380,6 +1434,33 @@ AI 不替代工厂。它消除工厂周围的等待、遗忘与复制粘贴，�
 如果你正在决定要不要信任一家没去过的工厂，按质检员的顺序来：先在[产品区](/zh/#products)按型号查产品，再在[核验页](/zh/verify/)查文件，拿口径对照 [fsbige.com](https://fsbige.com)，最后通过[联系区](/zh/#contact)把最难的问题发给我。我建这个站，就是为了让这个顺序走起来容易——也为了让你得到的每个回答，都能追溯到一个可以被追责的人。
 
 ## Дневник (Русский, полный текст)
+### Заказ офисной мебели для проекта на Ближнем Востоке: что подтвердить письменно? (https://www.bgxukun.com/ru/journal/middle-east-project-office-furniture-order-checklist/)
+Проектный заказ сначала ломается на бумаге, а потом на объекте: комнаты не были перечислены по одной, утверждённый образец не был подписан или документы, нужные стране назначения, попросили после ухода контейнера. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и у проектных покупателей в Саудовской Аравии, ОАЭ и Катаре я прошу одни и те же письменные подтверждения перед производством, какая бы фабрика ни поставляла мебель.
+
+## Начинайте с комнат, а не с итога каталога
+
+Пришлите план по комнатам — кабинеты руководителей, комнаты менеджеров, зоны рабочих мест, переговорные, ресепшн — с числом мест в каждой. Предложение должно отвечать ведомостью материалов (BOM) по комнатам, где в каждой строке сказано «включено» и «не включено», как в [гиде по проектному BOQ](/ru/journal/how-to-build-an-office-furniture-project-boq/). Один итог «офисная мебель, одна партия» при доставке проверить нельзя, и спор после стоит дороже списка до.
+
+## Утвердите образец, затем заморозьте спецификацию
+
+Для проекта сначала утвердите один физический образец или один готовый комплект комнаты: класс плиты, записанный в BOM (см. [плиты E0 и E1](/ru/journal/e0-vs-e1-boards-office-furniture/)), цвет и отделку по подписанному образцу, кромку, фурнитуру и маршруты кабелей, как в [гиде по кабелям стола для переговоров](/ru/journal/meeting-table-cable-management/). Сфотографируйте утверждённый образец и приложите фото к заказу. Любое изменение после — другой цвет, сдвинутый кабельный ввод — возвращается в письменную форму, потому что линия производит замороженную версию, а не последнее сообщение в чате.
+
+## Документы, питание и упаковка — факты страны назначения
+
+Три вещи зависят от страны назначения и подтверждаются по каждому заказу, а не предполагаются. **Документы**: скажите фабрике, какие сертификаты, протоколы испытаний и отгрузочные документы нужны вашему импортёру или проектному консультанту, и подтвердите список письменно перед производством; существующий где-то стандарт — не то же самое, что этот документ у этой фабрики. **Питание**: тип вилки и напряжение для каждого изделия с питанием, по моделям в BOM. **Упаковка**: маркировка коробок с номерами комнат, упаковочный лист, совпадающий с BOQ по комнатам, сборочные чертежи, читаемые вашей монтажной командой, и запасная фурнитура, названная в BOM. Когда контейнер прибудет, склад должен разнести каждую коробку по её комнате, не вскрывая.
+
+BG Office Furniture основана в 2015 году в Фошане, 12 000 м² в общей сложности — фабрика 10 000 м² в Сицяо плюс шоурум 2 000 м² в Лэцуне, — экспорт в 50 стран, 300 контейнеров в год, плиты E0 и гарантия 5 лет. Наша производственная компания Foshan BJ office furniture Co., Ltd. сертифицирована по ISO 9001:2015 (JWRZ-Q068R000), ISO 14001:2015 (JWRZ-E069R000) и ISO 45001:2018 (JWRZ-S070R000), выданы 25 декабря 2026 года, действительны до 24 декабря 2029 года, орган — Jiawei Certification (Jiangsu) Co., Ltd.; корпусная офисная мебель BG производится компанией Foshan BJ в рамках этой сертифицированной системы менеджмента. Мы — Bureau Veritas Audited Supplier, отчёт об аудите № MIC-ASR2611191 (повторный аудит, октябрь 2026 года), отчёт о выездном аудите поставщика, а не сертификация продукции. Факты собраны на странице проверки этого сайта.
+
+## Вопросы проектных покупателей
+
+**Образец — целая комната или отдельные изделия?**
+Целый комплект для повторяющегося типа комнаты, отдельные изделия для разовых позиций. Именно в повторяющейся комнате мелкие ошибки умножаются, там подписанный образец и окупается.
+
+**Когда поднимать требования к документам?**
+С первым запросом, вместе с городом и портом назначения. Документы, подтверждённые после старта производства, обсуждаются под давлением времени, а некоторые после создать уже нельзя.
+
+Цена, MOQ и срок подтверждаются письменно для ваших моделей, количеств и страны назначения. Пришлите список комнат, число мест и страну назначения на [kun@fsbige.com](mailto:kun@fsbige.com), и ответ начнётся с BOM по комнатам, а не с итога каталога.
+
 ### Сколько места нужно каждому рабочему месту в планировке офиса? (https://www.bgxukun.com/ru/journal/how-much-space-per-workstation-office-layout/)
 Сначала запланируйте пространство на место, потом считайте места: рабочее место — это не только столешница, а площадь стола плюс зона кресла за ним плюс доля прохода, по которому ходят люди. Дилеры, которые делят комнату только на площадь столешниц, получают планировку, которая помещается на бумаге и теснит в реальной жизни. Я Kun Xu, основатель и генеральный директор BG Office Furniture в Фошане, и это способ, которым я прошу проектных покупателей проверить планировку до цены любой модели, какая бы фабрика ни поставляла.
 
